@@ -1821,13 +1821,26 @@
   }
  },
  "commentary": {
-  "vi": "clicks 91 → 95; impressions 8959 → 9537; ctr_pct 1.0 → 1.0; avg_position 23.4 → 23.9; queries_with_impressions 588 → 609; brand_clicks 33 → 34; page_one_queries 178 → 186; ga4_sessions 1040 → 1062.",
-  "en": "clicks 91 → 95; impressions 8959 → 9537; ctr_pct 1.0 → 1.0; avg_position 23.4 → 23.9; queries_with_impressions 588 → 609; brand_clicks 33 → 34; page_one_queries 178 → 186; ga4_sessions 1040 → 1062.",
-  "by": "template"
+  "vi": "Click Google tăng từ 91 lên 95 và hiển thị từ 8.959 lên 9.537, số truy vấn trang 1 lên 186; nhưng vị trí trung bình trượt từ 23,4 xuống 23,9. 34/95 click là tìm thương hiệu. GA4 có 1.062 phiên và 10 key event, tỉ lệ tương tác giảm nhẹ còn 28,15%.",
+  "en": "Google clicks rose from 91 to 95 and impressions from 8,959 to 9,537, with page-one queries up to 186; average position slipped from 23.4 to 23.9. 34 of 95 clicks are brand searches. GA4 recorded 1,062 sessions and 10 key events, with engagement easing to 28.15%.",
+  "by": "Claude (Mac)",
+  "rating": "ok",
+  "verdict_vi": "FeelDX tăng nhẹ về click và hiển thị, chuyển đổi giữ ổn định ở 10 key event.",
+  "verdict_en": "FeelDX grew slightly in clicks and impressions, with conversions steady at 10 key events.",
+  "actions_vi": [
+   "Tối ưu nội dung cho các truy vấn phi thương hiệu như \"basis of schedule example\" để bớt phụ thuộc 34 click thương hiệu.",
+   "Củng cố 186 truy vấn trang 1 bằng link nội bộ để kéo vị trí trung bình về dưới 23,4.",
+   "Cải thiện trải nghiệm trang đích để tỉ lệ tương tác vượt lại 28,94%."
+  ],
+  "actions_en": [
+   "Optimise for non-brand queries such as \"basis of schedule example\" to rely less on the 34 brand clicks.",
+   "Strengthen the 186 page-one queries with internal links to bring average position back under 23.4.",
+   "Improve landing pages to lift engagement back above 28.94%."
+  ]
  },
  "notes": {
-  "vi": "clicks 91 → 95; impressions 8959 → 9537; ctr_pct 1.0 → 1.0; avg_position 23.4 → 23.9; queries_with_impressions 588 → 609; brand_clicks 33 → 34; page_one_queries 178 → 186; ga4_sessions 1040 → 1062.",
-  "en": "clicks 91 → 95; impressions 8959 → 9537; ctr_pct 1.0 → 1.0; avg_position 23.4 → 23.9; queries_with_impressions 588 → 609; brand_clicks 33 → 34; page_one_queries 178 → 186; ga4_sessions 1040 → 1062."
+  "vi": "Click Google tăng từ 91 lên 95 và hiển thị từ 8.959 lên 9.537, số truy vấn trang 1 lên 186; nhưng vị trí trung bình trượt từ 23,4 xuống 23,9. 34/95 click là tìm thương hiệu. GA4 có 1.062 phiên và 10 key event, tỉ lệ tương tác giảm nhẹ còn 28,15%.",
+  "en": "Google clicks rose from 91 to 95 and impressions from 8,959 to 9,537, with page-one queries up to 186; average position slipped from 23.4 to 23.9. 34 of 95 clicks are brand searches. GA4 recorded 1,062 sessions and 10 key events, with engagement easing to 28.15%."
  },
  "commentary_input": {
   "report": "SEO (GSC + GA4)",

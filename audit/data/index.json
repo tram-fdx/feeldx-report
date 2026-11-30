@@ -97,8 +97,8 @@
    "date": "2026-11-29",
    "data": "data/2026-11-29.json",
    "report": "archive/2026-11-29.html",
-   "label_vi": "Health 80 · 153 trang · TTFB TB 616 ms",
-   "label_en": "Health 80 · 153 pages · mean TTFB 616 ms"
+   "label_vi": "Sức khoẻ 80, performance tụt còn 69",
+   "label_en": "Health 80, performance down to 69"
   }
  ],
  "latest": "2026-11-29"
