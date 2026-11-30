@@ -7,7 +7,7 @@
   "window28": "A rolling 28-day window snapshot. Cannot be summed (days overlap) — compare start vs end and draw the trend."
  },
  "kind": "rollup",
- "scanned_count": 14,
+ "scanned_count": 15,
  "scanned_days": [
   "2026-11-16",
   "2026-11-17",
@@ -22,14 +22,15 @@
   "2026-11-26",
   "2026-11-27",
   "2026-11-28",
-  "2026-11-29"
+  "2026-11-29",
+  "2026-11-30"
  ],
  "series": {
   "content": {
    "grain": "state",
    "label": "Content",
-   "measured": 14,
-   "of_days": 14,
+   "measured": 15,
+   "of_days": 15,
    "points": [
     {
      "d": "2026-11-16",
@@ -85,6 +86,10 @@
     },
     {
      "d": "2026-11-29",
+     "v": 98
+    },
+    {
+     "d": "2026-11-30",
      "v": 98
     }
    ]
@@ -92,8 +97,8 @@
   "crawlability": {
    "grain": "state",
    "label": "Crawlability",
-   "measured": 14,
-   "of_days": 14,
+   "measured": 15,
+   "of_days": 15,
    "points": [
     {
      "d": "2026-11-16",
@@ -149,6 +154,10 @@
     },
     {
      "d": "2026-11-29",
+     "v": 98
+    },
+    {
+     "d": "2026-11-30",
      "v": 98
     }
    ]
@@ -156,8 +165,8 @@
   "health": {
    "grain": "state",
    "label": "Health score",
-   "measured": 14,
-   "of_days": 14,
+   "measured": 15,
+   "of_days": 15,
    "points": [
     {
      "d": "2026-11-16",
@@ -214,14 +223,18 @@
     {
      "d": "2026-11-29",
      "v": 80
+    },
+    {
+     "d": "2026-11-30",
+     "v": 85
     }
    ]
   },
   "onpage": {
    "grain": "state",
    "label": "On-page / Meta",
-   "measured": 14,
-   "of_days": 14,
+   "measured": 15,
+   "of_days": 15,
    "points": [
     {
      "d": "2026-11-16",
@@ -277,6 +290,10 @@
     },
     {
      "d": "2026-11-29",
+     "v": 80
+    },
+    {
+     "d": "2026-11-30",
      "v": 80
     }
    ]
@@ -284,8 +301,8 @@
   "pages_crawled": {
    "grain": "state",
    "label": "Pages crawled",
-   "measured": 14,
-   "of_days": 14,
+   "measured": 15,
+   "of_days": 15,
    "points": [
     {
      "d": "2026-11-16",
@@ -342,14 +359,18 @@
     {
      "d": "2026-11-29",
      "v": 153
+    },
+    {
+     "d": "2026-11-30",
+     "v": 153
     }
    ]
   },
   "performance": {
    "grain": "state",
    "label": "Performance / TTFB",
-   "measured": 14,
-   "of_days": 14,
+   "measured": 15,
+   "of_days": 15,
    "points": [
     {
      "d": "2026-11-16",
@@ -406,14 +427,18 @@
     {
      "d": "2026-11-29",
      "v": 69
+    },
+    {
+     "d": "2026-11-30",
+     "v": 86
     }
    ]
   },
   "sitemap_urls": {
    "grain": "state",
    "label": "Sitemap — URLs",
-   "measured": 14,
-   "of_days": 14,
+   "measured": 15,
+   "of_days": 15,
    "points": [
     {
      "d": "2026-11-16",
@@ -469,6 +494,10 @@
     },
     {
      "d": "2026-11-29",
+     "v": 153
+    },
+    {
+     "d": "2026-11-30",
      "v": 153
     }
    ]
@@ -476,8 +505,8 @@
   "structured_data": {
    "grain": "state",
    "label": "Structured data",
-   "measured": 14,
-   "of_days": 14,
+   "measured": 15,
+   "of_days": 15,
    "points": [
     {
      "d": "2026-11-16",
@@ -534,14 +563,18 @@
     {
      "d": "2026-11-29",
      "v": 60
+    },
+    {
+     "d": "2026-11-30",
+     "v": 60
     }
    ]
   },
   "ttfb_mean_ms": {
    "grain": "state",
    "label": "TTFB mean (ms)",
-   "measured": 14,
-   "of_days": 14,
+   "measured": 15,
+   "of_days": 15,
    "points": [
     {
      "d": "2026-11-16",
@@ -598,14 +631,18 @@
     {
      "d": "2026-11-29",
      "v": 616.5
+    },
+    {
+     "d": "2026-11-30",
+     "v": 484.9
     }
    ]
   },
   "ttfb_median_ms": {
    "grain": "state",
    "label": "TTFB median (ms)",
-   "measured": 14,
-   "of_days": 14,
+   "measured": 15,
+   "of_days": 15,
    "points": [
     {
      "d": "2026-11-16",
@@ -662,14 +699,18 @@
     {
      "d": "2026-11-29",
      "v": 601
+    },
+    {
+     "d": "2026-11-30",
+     "v": 478
     }
    ]
   },
   "words_total": {
    "grain": "state",
    "label": "Total words",
-   "measured": 14,
-   "of_days": 14,
+   "measured": 15,
+   "of_days": 15,
    "points": [
     {
      "d": "2026-11-16",
@@ -725,6 +766,10 @@
     },
     {
      "d": "2026-11-29",
+     "v": 177270
+    },
+    {
+     "d": "2026-11-30",
      "v": 177270
     }
    ]

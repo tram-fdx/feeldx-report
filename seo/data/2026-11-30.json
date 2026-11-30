@@ -1,0 +1,1969 @@
+{
+ "date": "2026-11-30",
+ "site": "feeldx.com",
+ "provenance": "Automated: Google Search Console API + GA4 Data API (GitHub Actions, pipeline v1).",
+ "windows": {
+  "gsc": "2026-11-01 → 2026-11-28",
+  "ga4": "2026-11-02 → 2026-11-29"
+ },
+ "gsc_28d": {
+  "clicks": 93,
+  "impressions": 9596,
+  "ctr_pct": 1.0,
+  "avg_position": 24.0,
+  "queries_with_impressions": 619,
+  "brand_clicks": 33,
+  "brand_clicks_share_pct": 35.5,
+  "clicked_queries": [
+   {
+    "q": "feeldx",
+    "clicks": 25,
+    "impressions": 68,
+    "ctr_pct": 36.76,
+    "position": 1.1
+   },
+   {
+    "q": "feeldx pty ltd",
+    "clicks": 7,
+    "impressions": 20,
+    "ctr_pct": 35.0,
+    "position": 1
+   },
+   {
+    "q": "3d visualisation",
+    "clicks": 1,
+    "impressions": 1,
+    "ctr_pct": 100,
+    "position": 20
+   },
+   {
+    "q": "basis of schedule example",
+    "clicks": 1,
+    "impressions": 5,
+    "ctr_pct": 20.0,
+    "position": 4.2
+   },
+   {
+    "q": "construction project life cycle",
+    "clicks": 1,
+    "impressions": 11,
+    "ctr_pct": 9.09,
+    "position": 63.5
+   },
+   {
+    "q": "feel dx",
+    "clicks": 1,
+    "impressions": 12,
+    "ctr_pct": 8.33,
+    "position": 1
+   },
+   {
+    "q": "project control manager",
+    "clicks": 1,
+    "impressions": 5,
+    "ctr_pct": 20.0,
+    "position": 15.2
+   },
+   {
+    "q": "visualisation 3d",
+    "clicks": 1,
+    "impressions": 2,
+    "ctr_pct": 50.0,
+    "position": 40
+   },
+   {
+    "q": "what is project control",
+    "clicks": 1,
+    "impressions": 29,
+    "ctr_pct": 3.45,
+    "position": 73.1
+   },
+   {
+    "q": "window analysis delay method",
+    "clicks": 1,
+    "impressions": 2,
+    "ctr_pct": 50.0,
+    "position": 6.5
+   }
+  ],
+  "top_queries": [
+   {
+    "q": "3d rendering",
+    "clicks": 0,
+    "impressions": 366,
+    "ctr_pct": 0,
+    "position": 40.9
+   },
+   {
+    "q": "4d coordination hyperscale construction",
+    "clicks": 0,
+    "impressions": 275,
+    "ctr_pct": 0,
+    "position": 53.5
+   },
+   {
+    "q": "5d bim",
+    "clicks": 0,
+    "impressions": 149,
+    "ctr_pct": 0,
+    "position": 36.1
+   },
+   {
+    "q": "defense bim software",
+    "clicks": 0,
+    "impressions": 145,
+    "ctr_pct": 0,
+    "position": 50.7
+   },
+   {
+    "q": "3d model rendering",
+    "clicks": 0,
+    "impressions": 141,
+    "ctr_pct": 0,
+    "position": 25.2
+   },
+   {
+    "q": "3d render",
+    "clicks": 0,
+    "impressions": 111,
+    "ctr_pct": 0,
+    "position": 40.8
+   },
+   {
+    "q": "military construction bim software",
+    "clicks": 0,
+    "impressions": 103,
+    "ctr_pct": 0,
+    "position": 50.2
+   },
+   {
+    "q": "construction project control",
+    "clicks": 0,
+    "impressions": 88,
+    "ctr_pct": 0,
+    "position": 46.3
+   },
+   {
+    "q": "5d bim software",
+    "clicks": 0,
+    "impressions": 83,
+    "ctr_pct": 0,
+    "position": 19.8
+   },
+   {
+    "q": "defense bim validation",
+    "clicks": 0,
+    "impressions": 71,
+    "ctr_pct": 0,
+    "position": 43.8
+   },
+   {
+    "q": "what is high-fidelity 3d rendering",
+    "clicks": 0,
+    "impressions": 71,
+    "ctr_pct": 0,
+    "position": 4.5
+   },
+   {
+    "q": "feeldx",
+    "clicks": 25,
+    "impressions": 68,
+    "ctr_pct": 36.76,
+    "position": 1.1
+   },
+   {
+    "q": "bim 5d",
+    "clicks": 0,
+    "impressions": 68,
+    "ctr_pct": 0,
+    "position": 32.5
+   },
+   {
+    "q": "4d bim",
+    "clicks": 0,
+    "impressions": 67,
+    "ctr_pct": 0,
+    "position": 41.1
+   },
+   {
+    "q": "5d bim services",
+    "clicks": 0,
+    "impressions": 60,
+    "ctr_pct": 0,
+    "position": 58.7
+   },
+   {
+    "q": "bim 5d software",
+    "clicks": 0,
+    "impressions": 59,
+    "ctr_pct": 0,
+    "position": 18.2
+   },
+   {
+    "q": "construction project controls",
+    "clicks": 0,
+    "impressions": 59,
+    "ctr_pct": 0,
+    "position": 43.9
+   },
+   {
+    "q": "project control",
+    "clicks": 0,
+    "impressions": 58,
+    "ctr_pct": 0,
+    "position": 54.2
+   },
+   {
+    "q": "apa itu pcm dalam proyek",
+    "clicks": 0,
+    "impressions": 55,
+    "ctr_pct": 0,
+    "position": 10.1
+   },
+   {
+    "q": "project control plan",
+    "clicks": 0,
+    "impressions": 55,
+    "ctr_pct": 0,
+    "position": 23.8
+   },
+   {
+    "q": "4d tender animation",
+    "clicks": 0,
+    "impressions": 51,
+    "ctr_pct": 0,
+    "position": 31.5
+   },
+   {
+    "q": "project controls",
+    "clicks": 0,
+    "impressions": 46,
+    "ctr_pct": 0,
+    "position": 42.2
+   },
+   {
+    "q": "gc21",
+    "clicks": 0,
+    "impressions": 45,
+    "ctr_pct": 0,
+    "position": 6.6
+   },
+   {
+    "q": "3d rendering techniques",
+    "clicks": 0,
+    "impressions": 43,
+    "ctr_pct": 0,
+    "position": 26.9
+   },
+   {
+    "q": "pcm proyek adalah",
+    "clicks": 0,
+    "impressions": 43,
+    "ctr_pct": 0,
+    "position": 13.1
+   }
+  ],
+  "top_pages": [
+   {
+    "page": "/",
+    "clicks": 54,
+    "impressions": 358,
+    "ctr_pct": 15.08,
+    "position": 5.8
+   },
+   {
+    "page": "/about-us",
+    "clicks": 6,
+    "impressions": 163,
+    "ctr_pct": 3.68,
+    "position": 2.7
+   },
+   {
+    "page": "/news/baseline-vs-current-programme-how-builders-manage-change-without-losing-the-evidence",
+    "clicks": 4,
+    "impressions": 279,
+    "ctr_pct": 1.43,
+    "position": 5.3
+   },
+   {
+    "page": "/news/the-art-of-rendering-a-3d-model",
+    "clicks": 3,
+    "impressions": 1509,
+    "ctr_pct": 0.2,
+    "position": 28.9
+   },
+   {
+    "page": "/news/4d-methodology-the-future-of-pre-construction-planning",
+    "clicks": 2,
+    "impressions": 13,
+    "ctr_pct": 15.38,
+    "position": 16.3
+   },
+   {
+    "page": "/news/4d-tender-animation-show-assessors-how-you-will-build",
+    "clicks": 2,
+    "impressions": 96,
+    "ctr_pct": 2.08,
+    "position": 8.1
+   },
+   {
+    "page": "/news/visualising-infrastructure-how-4d-bim-is-changing-road-and-rail-construction-in-australia",
+    "clicks": 2,
+    "impressions": 12,
+    "ctr_pct": 16.67,
+    "position": 13.2
+   },
+   {
+    "page": "/services",
+    "clicks": 2,
+    "impressions": 164,
+    "ctr_pct": 1.22,
+    "position": 2.7
+   },
+   {
+    "page": "/news/4d-construction-sequencing-in-sydney-a-2026-guide-for-tfnsw-contractors",
+    "clicks": 1,
+    "impressions": 60,
+    "ctr_pct": 1.67,
+    "position": 6.6
+   },
+   {
+    "page": "/news/basis-of-schedule-what-to-include-so-assessors-trust-your-dates",
+    "clicks": 1,
+    "impressions": 134,
+    "ctr_pct": 0.75,
+    "position": 6.4
+   },
+   {
+    "page": "/news/delay-analysis-methods-match-the-method-to-the-records-you-have",
+    "clicks": 1,
+    "impressions": 151,
+    "ctr_pct": 0.66,
+    "position": 21.3
+   },
+   {
+    "page": "/news/delayed-construction-programme-how-builders-recover-lost-time",
+    "clicks": 1,
+    "impressions": 66,
+    "ctr_pct": 1.52,
+    "position": 3.7
+   },
+   {
+    "page": "/news/delving-into-construction-project-life-cycle-phases",
+    "clicks": 1,
+    "impressions": 262,
+    "ctr_pct": 0.38,
+    "position": 48.7
+   },
+   {
+    "page": "/news/design-programme-vs-construction-programme-in-dc-contracts",
+    "clicks": 1,
+    "impressions": 12,
+    "ctr_pct": 8.33,
+    "position": 14.9
+   },
+   {
+    "page": "/news/gc21-programme-requirements-for-nsw-government-work",
+    "clicks": 1,
+    "impressions": 222,
+    "ctr_pct": 0.45,
+    "position": 7.0
+   },
+   {
+    "page": "/news/hard-constraints-in-a-construction-programme-why-they-break-your-dates",
+    "clicks": 1,
+    "impressions": 116,
+    "ctr_pct": 0.86,
+    "position": 7.6
+   },
+   {
+    "page": "/news/mastering-3d-model-rendering-techniques-a-comprehensive-guide",
+    "clicks": 1,
+    "impressions": 263,
+    "ctr_pct": 0.38,
+    "position": 18.6
+   },
+   {
+    "page": "/news/outsourcing-digital-engineering-the-complete-guide-to-4d-and-5d-bim-services-in-australia",
+    "clicks": 1,
+    "impressions": 38,
+    "ctr_pct": 2.63,
+    "position": 11.7
+   },
+   {
+    "page": "/news/planned-vs-actual-how-to-read-a-construction-programme-update",
+    "clicks": 1,
+    "impressions": 160,
+    "ctr_pct": 0.62,
+    "position": 5.0
+   },
+   {
+    "page": "/news/tender-programme-vs-contract-programme-what-changes-after-award",
+    "clicks": 1,
+    "impressions": 89,
+    "ctr_pct": 1.12,
+    "position": 5.5
+   },
+   {
+    "page": "/news/the-critical-role-of-project-controls-manager-in-construction",
+    "clicks": 1,
+    "impressions": 742,
+    "ctr_pct": 0.13,
+    "position": 22.5
+   },
+   {
+    "page": "/news/the-evolution-of-3d-architectural-visualisation",
+    "clicks": 1,
+    "impressions": 25,
+    "ctr_pct": 4.0,
+    "position": 24.9
+   },
+   {
+    "page": "/news/the-new-role-of-the-digital-project-controller-in-australian-construction",
+    "clicks": 1,
+    "impressions": 11,
+    "ctr_pct": 9.09,
+    "position": 4.9
+   },
+   {
+    "page": "/news/understanding-the-components-of-a-project-control-plan",
+    "clicks": 1,
+    "impressions": 573,
+    "ctr_pct": 0.17,
+    "position": 43.4
+   },
+   {
+    "page": "/news/work-breakdown-structure-in-construction-get-it-right-before-the-detail",
+    "clicks": 1,
+    "impressions": 307,
+    "ctr_pct": 0.33,
+    "position": 9.3
+   }
+  ],
+  "page_one_queries": 195,
+  "top3_queries": 40,
+  "daily": [
+   {
+    "d": "2026-11-01",
+    "clicks": 6,
+    "impressions": 320
+   },
+   {
+    "d": "2026-11-02",
+    "clicks": 0,
+    "impressions": 355
+   },
+   {
+    "d": "2026-11-03",
+    "clicks": 4,
+    "impressions": 491
+   },
+   {
+    "d": "2026-11-04",
+    "clicks": 7,
+    "impressions": 408
+   },
+   {
+    "d": "2026-11-05",
+    "clicks": 4,
+    "impressions": 260
+   },
+   {
+    "d": "2026-11-06",
+    "clicks": 3,
+    "impressions": 239
+   },
+   {
+    "d": "2026-11-07",
+    "clicks": 2,
+    "impressions": 233
+   },
+   {
+    "d": "2026-11-08",
+    "clicks": 5,
+    "impressions": 291
+   },
+   {
+    "d": "2026-11-09",
+    "clicks": 8,
+    "impressions": 385
+   },
+   {
+    "d": "2026-11-10",
+    "clicks": 4,
+    "impressions": 379
+   },
+   {
+    "d": "2026-11-11",
+    "clicks": 8,
+    "impressions": 344
+   },
+   {
+    "d": "2026-11-12",
+    "clicks": 2,
+    "impressions": 300
+   },
+   {
+    "d": "2026-11-13",
+    "clicks": 3,
+    "impressions": 291
+   },
+   {
+    "d": "2026-11-14",
+    "clicks": 0,
+    "impressions": 277
+   },
+   {
+    "d": "2026-11-15",
+    "clicks": 3,
+    "impressions": 368
+   },
+   {
+    "d": "2026-11-16",
+    "clicks": 4,
+    "impressions": 393
+   },
+   {
+    "d": "2026-11-17",
+    "clicks": 5,
+    "impressions": 510
+   },
+   {
+    "d": "2026-11-18",
+    "clicks": 1,
+    "impressions": 376
+   },
+   {
+    "d": "2026-11-19",
+    "clicks": 3,
+    "impressions": 319
+   },
+   {
+    "d": "2026-11-20",
+    "clicks": 1,
+    "impressions": 245
+   },
+   {
+    "d": "2026-11-21",
+    "clicks": 0,
+    "impressions": 207
+   },
+   {
+    "d": "2026-11-22",
+    "clicks": 2,
+    "impressions": 338
+   },
+   {
+    "d": "2026-11-23",
+    "clicks": 2,
+    "impressions": 390
+   },
+   {
+    "d": "2026-11-24",
+    "clicks": 4,
+    "impressions": 372
+   },
+   {
+    "d": "2026-11-25",
+    "clicks": 6,
+    "impressions": 406
+   },
+   {
+    "d": "2026-11-26",
+    "clicks": 5,
+    "impressions": 518
+   },
+   {
+    "d": "2026-11-27",
+    "clicks": 1,
+    "impressions": 294
+   },
+   {
+    "d": "2026-11-28",
+    "clicks": 0,
+    "impressions": 287
+   }
+  ]
+ },
+ "gsc_rank_movement": {
+  "tracked": {
+   "feeldx": {
+    "clicks": 25,
+    "impressions": 68,
+    "ctr_pct": 36.76,
+    "position": 1.1
+   },
+   "project controls consultants melbourne": null,
+   "construction project controls": {
+    "clicks": 0,
+    "impressions": 59,
+    "ctr_pct": 0,
+    "position": 43.9
+   },
+   "construction scheduling consultants": null,
+   "primavera p6 consultant": null,
+   "construction programming services": null,
+   "delay analysis construction": null,
+   "project controls australia": null
+  }
+ },
+ "ga4_28d": {
+  "sessions": 1084,
+  "engaged_sessions": 297,
+  "engagement_rate_pct": 27.4,
+  "key_events": 9,
+  "session_key_event_rate_pct": 0.83,
+  "users": 965,
+  "new_users": 948,
+  "returning_users": 44,
+  "avg_engagement_time": "0m 12s",
+  "events_per_session": 3.94,
+  "total_events": 4273,
+  "channel_breakdown": [
+   {
+    "name": "Direct",
+    "sessions": 620,
+    "engaged_sessions": 81,
+    "engagement_rate_pct": 13.1,
+    "key_events": 2
+   },
+   {
+    "name": "Paid Search",
+    "sessions": 148,
+    "engaged_sessions": 84,
+    "engagement_rate_pct": 56.8,
+    "key_events": 0
+   },
+   {
+    "name": "Organic Search",
+    "sessions": 140,
+    "engaged_sessions": 77,
+    "engagement_rate_pct": 55.0,
+    "key_events": 1
+   },
+   {
+    "name": "Display",
+    "sessions": 74,
+    "engaged_sessions": 20,
+    "engagement_rate_pct": 27.0,
+    "key_events": 0
+   },
+   {
+    "name": "Paid Video",
+    "sessions": 33,
+    "engaged_sessions": 7,
+    "engagement_rate_pct": 21.2,
+    "key_events": 0
+   },
+   {
+    "name": "Referral",
+    "sessions": 29,
+    "engaged_sessions": 17,
+    "engagement_rate_pct": 58.6,
+    "key_events": 6
+   },
+   {
+    "name": "Organic Social",
+    "sessions": 22,
+    "engaged_sessions": 7,
+    "engagement_rate_pct": 31.8,
+    "key_events": 0
+   },
+   {
+    "name": "Cross-network",
+    "sessions": 13,
+    "engaged_sessions": 4,
+    "engagement_rate_pct": 30.8,
+    "key_events": 0
+   },
+   {
+    "name": "Unassigned",
+    "sessions": 4,
+    "engaged_sessions": 0,
+    "engagement_rate_pct": 0.0,
+    "key_events": 0
+   }
+  ],
+  "source_medium_top": [
+   {
+    "name": "(direct) / (none)",
+    "sessions": 620,
+    "engaged_sessions": 81,
+    "engagement_rate_pct": 13.1,
+    "key_events": 2
+   },
+   {
+    "name": "google / cpc",
+    "sessions": 255,
+    "engaged_sessions": 111,
+    "engagement_rate_pct": 43.5,
+    "key_events": 0
+   },
+   {
+    "name": "google / organic",
+    "sessions": 122,
+    "engaged_sessions": 65,
+    "engagement_rate_pct": 53.3,
+    "key_events": 1
+   },
+   {
+    "name": "bing / organic",
+    "sessions": 18,
+    "engaged_sessions": 12,
+    "engagement_rate_pct": 66.7,
+    "key_events": 0
+   },
+   {
+    "name": "topcv.vn / referral",
+    "sessions": 15,
+    "engaged_sessions": 10,
+    "engagement_rate_pct": 66.7,
+    "key_events": 0
+   },
+   {
+    "name": "(data not available) / (data not available)",
+    "sessions": 13,
+    "engaged_sessions": 4,
+    "engagement_rate_pct": 30.8,
+    "key_events": 0
+   },
+   {
+    "name": "linkedin / social",
+    "sessions": 8,
+    "engaged_sessions": 1,
+    "engagement_rate_pct": 12.5,
+    "key_events": 0
+   },
+   {
+    "name": "facebook / social",
+    "sessions": 5,
+    "engaged_sessions": 0,
+    "engagement_rate_pct": 0.0,
+    "key_events": 0
+   },
+   {
+    "name": "(not set) / (not set)",
+    "sessions": 4,
+    "engaged_sessions": 0,
+    "engagement_rate_pct": 0.0,
+    "key_events": 0
+   },
+   {
+    "name": "aocr.org / referral",
+    "sessions": 3,
+    "engaged_sessions": 0,
+    "engagement_rate_pct": 0.0,
+    "key_events": 0
+   },
+   {
+    "name": "linkedin.com / referral",
+    "sessions": 3,
+    "engaged_sessions": 2,
+    "engagement_rate_pct": 66.7,
+    "key_events": 0
+   },
+   {
+    "name": "teams.public.onecdn.static.microsoft / referral",
+    "sessions": 3,
+    "engaged_sessions": 2,
+    "engagement_rate_pct": 66.7,
+    "key_events": 0
+   }
+  ],
+  "ai_assistant_channel": {
+   "sessions": 0,
+   "share_of_sessions_pct": 0.0,
+   "engaged_sessions": 0,
+   "engagement_rate_pct": null,
+   "key_events": 0,
+   "sources": []
+  },
+  "daily": [
+   {
+    "d": "2026-11-02",
+    "sessions": 48,
+    "users": 46
+   },
+   {
+    "d": "2026-11-03",
+    "sessions": 33,
+    "users": 33
+   },
+   {
+    "d": "2026-11-04",
+    "sessions": 26,
+    "users": 25
+   },
+   {
+    "d": "2026-11-05",
+    "sessions": 34,
+    "users": 30
+   },
+   {
+    "d": "2026-11-06",
+    "sessions": 46,
+    "users": 38
+   },
+   {
+    "d": "2026-11-07",
+    "sessions": 40,
+    "users": 37
+   },
+   {
+    "d": "2026-11-08",
+    "sessions": 28,
+    "users": 28
+   },
+   {
+    "d": "2026-11-09",
+    "sessions": 47,
+    "users": 45
+   },
+   {
+    "d": "2026-11-10",
+    "sessions": 40,
+    "users": 35
+   },
+   {
+    "d": "2026-11-11",
+    "sessions": 48,
+    "users": 47
+   },
+   {
+    "d": "2026-11-12",
+    "sessions": 34,
+    "users": 28
+   },
+   {
+    "d": "2026-11-13",
+    "sessions": 33,
+    "users": 30
+   },
+   {
+    "d": "2026-11-14",
+    "sessions": 24,
+    "users": 24
+   },
+   {
+    "d": "2026-11-15",
+    "sessions": 29,
+    "users": 29
+   },
+   {
+    "d": "2026-11-16",
+    "sessions": 29,
+    "users": 27
+   },
+   {
+    "d": "2026-11-17",
+    "sessions": 35,
+    "users": 34
+   },
+   {
+    "d": "2026-11-18",
+    "sessions": 33,
+    "users": 31
+   },
+   {
+    "d": "2026-11-19",
+    "sessions": 65,
+    "users": 62
+   },
+   {
+    "d": "2026-11-20",
+    "sessions": 42,
+    "users": 35
+   },
+   {
+    "d": "2026-11-21",
+    "sessions": 44,
+    "users": 44
+   },
+   {
+    "d": "2026-11-22",
+    "sessions": 24,
+    "users": 24
+   },
+   {
+    "d": "2026-11-23",
+    "sessions": 43,
+    "users": 43
+   },
+   {
+    "d": "2026-11-24",
+    "sessions": 58,
+    "users": 58
+   },
+   {
+    "d": "2026-11-25",
+    "sessions": 56,
+    "users": 56
+   },
+   {
+    "d": "2026-11-26",
+    "sessions": 33,
+    "users": 33
+   },
+   {
+    "d": "2026-11-27",
+    "sessions": 40,
+    "users": 36
+   },
+   {
+    "d": "2026-11-28",
+    "sessions": 32,
+    "users": 31
+   },
+   {
+    "d": "2026-11-29",
+    "sessions": 41,
+    "users": 40
+   }
+  ]
+ },
+ "ahrefs": null,
+ "ai_visibility": null,
+ "technical_health": {
+  "measured_at": "2026-11-30",
+  "source": "dxl-seo-audit",
+  "health": 85,
+  "pages_crawled": 153,
+  "ttfb_mean_ms": 484.9,
+  "response_times": {
+   "site_mean_ms": 484.9
+  },
+  "orphan_articles": 0,
+  "thin_pages": 7
+ },
+ "errors": [],
+ "previous": {
+  "date": "2026-11-29",
+  "gsc_28d": {
+   "clicks": 95,
+   "impressions": 9537,
+   "ctr_pct": 1.0,
+   "avg_position": 23.9,
+   "queries_with_impressions": 609,
+   "brand_clicks": 34,
+   "brand_clicks_share_pct": 35.8,
+   "clicked_queries": [
+    {
+     "q": "feeldx",
+     "clicks": 25,
+     "impressions": 68,
+     "ctr_pct": 36.76,
+     "position": 1.1
+    },
+    {
+     "q": "feeldx pty ltd",
+     "clicks": 7,
+     "impressions": 20,
+     "ctr_pct": 35.0,
+     "position": 1
+    },
+    {
+     "q": "feel dx",
+     "clicks": 2,
+     "impressions": 13,
+     "ctr_pct": 15.38,
+     "position": 1
+    },
+    {
+     "q": "3d visualisation",
+     "clicks": 1,
+     "impressions": 1,
+     "ctr_pct": 100,
+     "position": 20
+    },
+    {
+     "q": "basis of schedule example",
+     "clicks": 1,
+     "impressions": 6,
+     "ctr_pct": 16.67,
+     "position": 3.7
+    },
+    {
+     "q": "construction project life cycle",
+     "clicks": 1,
+     "impressions": 11,
+     "ctr_pct": 9.09,
+     "position": 63.5
+    },
+    {
+     "q": "project control manager",
+     "clicks": 1,
+     "impressions": 5,
+     "ctr_pct": 20.0,
+     "position": 15.2
+    },
+    {
+     "q": "visualisation 3d",
+     "clicks": 1,
+     "impressions": 2,
+     "ctr_pct": 50.0,
+     "position": 40
+    },
+    {
+     "q": "what is project control",
+     "clicks": 1,
+     "impressions": 30,
+     "ctr_pct": 3.33,
+     "position": 73.4
+    },
+    {
+     "q": "window analysis delay method",
+     "clicks": 1,
+     "impressions": 2,
+     "ctr_pct": 50.0,
+     "position": 6.5
+    }
+   ],
+   "top_queries": [
+    {
+     "q": "3d rendering",
+     "clicks": 0,
+     "impressions": 384,
+     "ctr_pct": 0,
+     "position": 41.3
+    },
+    {
+     "q": "4d coordination hyperscale construction",
+     "clicks": 0,
+     "impressions": 286,
+     "ctr_pct": 0,
+     "position": 53.2
+    },
+    {
+     "q": "5d bim",
+     "clicks": 0,
+     "impressions": 151,
+     "ctr_pct": 0,
+     "position": 34.7
+    },
+    {
+     "q": "defense bim software",
+     "clicks": 0,
+     "impressions": 143,
+     "ctr_pct": 0,
+     "position": 48.5
+    },
+    {
+     "q": "3d model rendering",
+     "clicks": 0,
+     "impressions": 141,
+     "ctr_pct": 0,
+     "position": 25.2
+    },
+    {
+     "q": "3d render",
+     "clicks": 0,
+     "impressions": 110,
+     "ctr_pct": 0,
+     "position": 41.0
+    },
+    {
+     "q": "military construction bim software",
+     "clicks": 0,
+     "impressions": 100,
+     "ctr_pct": 0,
+     "position": 49.4
+    },
+    {
+     "q": "construction project control",
+     "clicks": 0,
+     "impressions": 89,
+     "ctr_pct": 0,
+     "position": 45.7
+    },
+    {
+     "q": "5d bim software",
+     "clicks": 0,
+     "impressions": 85,
+     "ctr_pct": 0,
+     "position": 19.1
+    },
+    {
+     "q": "defense bim validation",
+     "clicks": 0,
+     "impressions": 73,
+     "ctr_pct": 0,
+     "position": 42.5
+    },
+    {
+     "q": "what is high-fidelity 3d rendering",
+     "clicks": 0,
+     "impressions": 73,
+     "ctr_pct": 0,
+     "position": 4.4
+    },
+    {
+     "q": "feeldx",
+     "clicks": 25,
+     "impressions": 68,
+     "ctr_pct": 36.76,
+     "position": 1.1
+    },
+    {
+     "q": "bim 5d",
+     "clicks": 0,
+     "impressions": 68,
+     "ctr_pct": 0,
+     "position": 31.6
+    },
+    {
+     "q": "bim 5d software",
+     "clicks": 0,
+     "impressions": 67,
+     "ctr_pct": 0,
+     "position": 17.6
+    },
+    {
+     "q": "4d bim",
+     "clicks": 0,
+     "impressions": 65,
+     "ctr_pct": 0,
+     "position": 40.1
+    },
+    {
+     "q": "5d bim services",
+     "clicks": 0,
+     "impressions": 59,
+     "ctr_pct": 0,
+     "position": 58.5
+    },
+    {
+     "q": "construction project controls",
+     "clicks": 0,
+     "impressions": 59,
+     "ctr_pct": 0,
+     "position": 44.0
+    },
+    {
+     "q": "project control",
+     "clicks": 0,
+     "impressions": 58,
+     "ctr_pct": 0,
+     "position": 54.2
+    },
+    {
+     "q": "project control plan",
+     "clicks": 0,
+     "impressions": 57,
+     "ctr_pct": 0,
+     "position": 23.3
+    },
+    {
+     "q": "apa itu pcm dalam proyek",
+     "clicks": 0,
+     "impressions": 56,
+     "ctr_pct": 0,
+     "position": 10.1
+    },
+    {
+     "q": "4d tender animation",
+     "clicks": 0,
+     "impressions": 48,
+     "ctr_pct": 0,
+     "position": 31.8
+    },
+    {
+     "q": "project controls",
+     "clicks": 0,
+     "impressions": 48,
+     "ctr_pct": 0,
+     "position": 39.5
+    },
+    {
+     "q": "3d rendering techniques",
+     "clicks": 0,
+     "impressions": 45,
+     "ctr_pct": 0,
+     "position": 27.9
+    },
+    {
+     "q": "gc21",
+     "clicks": 0,
+     "impressions": 44,
+     "ctr_pct": 0,
+     "position": 6.5
+    },
+    {
+     "q": "rendering 3d",
+     "clicks": 0,
+     "impressions": 43,
+     "ctr_pct": 0,
+     "position": 20.2
+    }
+   ],
+   "top_pages": [
+    {
+     "page": "/",
+     "clicks": 55,
+     "impressions": 356,
+     "ctr_pct": 15.45,
+     "position": 5.8
+    },
+    {
+     "page": "/about-us",
+     "clicks": 7,
+     "impressions": 167,
+     "ctr_pct": 4.19,
+     "position": 2.7
+    },
+    {
+     "page": "/news/baseline-vs-current-programme-how-builders-manage-change-without-losing-the-evidence",
+     "clicks": 4,
+     "impressions": 262,
+     "ctr_pct": 1.53,
+     "position": 4.9
+    },
+    {
+     "page": "/news/the-art-of-rendering-a-3d-model",
+     "clicks": 3,
+     "impressions": 1534,
+     "ctr_pct": 0.2,
+     "position": 29.3
+    },
+    {
+     "page": "/news/4d-methodology-the-future-of-pre-construction-planning",
+     "clicks": 2,
+     "impressions": 13,
+     "ctr_pct": 15.38,
+     "position": 16.3
+    },
+    {
+     "page": "/news/4d-tender-animation-show-assessors-how-you-will-build",
+     "clicks": 2,
+     "impressions": 91,
+     "ctr_pct": 2.2,
+     "position": 7.3
+    },
+    {
+     "page": "/news/visualising-infrastructure-how-4d-bim-is-changing-road-and-rail-construction-in-australia",
+     "clicks": 2,
+     "impressions": 14,
+     "ctr_pct": 14.29,
+     "position": 12.1
+    },
+    {
+     "page": "/services",
+     "clicks": 2,
+     "impressions": 167,
+     "ctr_pct": 1.2,
+     "position": 2.7
+    },
+    {
+     "page": "/news/4d-construction-sequencing-in-sydney-a-2026-guide-for-tfnsw-contractors",
+     "clicks": 1,
+     "impressions": 60,
+     "ctr_pct": 1.67,
+     "position": 6.6
+    },
+    {
+     "page": "/news/basis-of-schedule-what-to-include-so-assessors-trust-your-dates",
+     "clicks": 1,
+     "impressions": 140,
+     "ctr_pct": 0.71,
+     "position": 6.2
+    },
+    {
+     "page": "/news/delay-analysis-methods-match-the-method-to-the-records-you-have",
+     "clicks": 1,
+     "impressions": 149,
+     "ctr_pct": 0.67,
+     "position": 20.5
+    },
+    {
+     "page": "/news/delayed-construction-programme-how-builders-recover-lost-time",
+     "clicks": 1,
+     "impressions": 66,
+     "ctr_pct": 1.52,
+     "position": 3.7
+    },
+    {
+     "page": "/news/delving-into-construction-project-life-cycle-phases",
+     "clicks": 1,
+     "impressions": 255,
+     "ctr_pct": 0.39,
+     "position": 50.2
+    },
+    {
+     "page": "/news/design-programme-vs-construction-programme-in-dc-contracts",
+     "clicks": 1,
+     "impressions": 11,
+     "ctr_pct": 9.09,
+     "position": 8.1
+    },
+    {
+     "page": "/news/gc21-programme-requirements-for-nsw-government-work",
+     "clicks": 1,
+     "impressions": 214,
+     "ctr_pct": 0.47,
+     "position": 6.9
+    },
+    {
+     "page": "/news/hard-constraints-in-a-construction-programme-why-they-break-your-dates",
+     "clicks": 1,
+     "impressions": 110,
+     "ctr_pct": 0.91,
+     "position": 6.4
+    },
+    {
+     "page": "/news/mastering-3d-model-rendering-techniques-a-comprehensive-guide",
+     "clicks": 1,
+     "impressions": 266,
+     "ctr_pct": 0.38,
+     "position": 18.1
+    },
+    {
+     "page": "/news/outsourcing-digital-engineering-the-complete-guide-to-4d-and-5d-bim-services-in-australia",
+     "clicks": 1,
+     "impressions": 37,
+     "ctr_pct": 2.7,
+     "position": 11.9
+    },
+    {
+     "page": "/news/planned-vs-actual-how-to-read-a-construction-programme-update",
+     "clicks": 1,
+     "impressions": 157,
+     "ctr_pct": 0.64,
+     "position": 4.9
+    },
+    {
+     "page": "/news/tender-programme-vs-contract-programme-what-changes-after-award",
+     "clicks": 1,
+     "impressions": 85,
+     "ctr_pct": 1.18,
+     "position": 4.8
+    },
+    {
+     "page": "/news/the-critical-role-of-project-controls-manager-in-construction",
+     "clicks": 1,
+     "impressions": 742,
+     "ctr_pct": 0.13,
+     "position": 21.9
+    },
+    {
+     "page": "/news/the-evolution-of-3d-architectural-visualisation",
+     "clicks": 1,
+     "impressions": 24,
+     "ctr_pct": 4.17,
+     "position": 25.7
+    },
+    {
+     "page": "/news/the-new-role-of-the-digital-project-controller-in-australian-construction",
+     "clicks": 1,
+     "impressions": 11,
+     "ctr_pct": 9.09,
+     "position": 4.9
+    },
+    {
+     "page": "/news/understanding-the-components-of-a-project-control-plan",
+     "clicks": 1,
+     "impressions": 579,
+     "ctr_pct": 0.17,
+     "position": 43.5
+    },
+    {
+     "page": "/news/work-breakdown-structure-in-construction-get-it-right-before-the-detail",
+     "clicks": 1,
+     "impressions": 299,
+     "ctr_pct": 0.33,
+     "position": 8.4
+    }
+   ],
+   "page_one_queries": 186,
+   "top3_queries": 38,
+   "daily": [
+    {
+     "d": "2026-10-31",
+     "clicks": 2,
+     "impressions": 228
+    },
+    {
+     "d": "2026-11-01",
+     "clicks": 6,
+     "impressions": 320
+    },
+    {
+     "d": "2026-11-02",
+     "clicks": 0,
+     "impressions": 355
+    },
+    {
+     "d": "2026-11-03",
+     "clicks": 4,
+     "impressions": 491
+    },
+    {
+     "d": "2026-11-04",
+     "clicks": 7,
+     "impressions": 408
+    },
+    {
+     "d": "2026-11-05",
+     "clicks": 4,
+     "impressions": 260
+    },
+    {
+     "d": "2026-11-06",
+     "clicks": 3,
+     "impressions": 239
+    },
+    {
+     "d": "2026-11-07",
+     "clicks": 2,
+     "impressions": 233
+    },
+    {
+     "d": "2026-11-08",
+     "clicks": 5,
+     "impressions": 291
+    },
+    {
+     "d": "2026-11-09",
+     "clicks": 8,
+     "impressions": 385
+    },
+    {
+     "d": "2026-11-10",
+     "clicks": 4,
+     "impressions": 379
+    },
+    {
+     "d": "2026-11-11",
+     "clicks": 8,
+     "impressions": 344
+    },
+    {
+     "d": "2026-11-12",
+     "clicks": 2,
+     "impressions": 300
+    },
+    {
+     "d": "2026-11-13",
+     "clicks": 3,
+     "impressions": 291
+    },
+    {
+     "d": "2026-11-14",
+     "clicks": 0,
+     "impressions": 277
+    },
+    {
+     "d": "2026-11-15",
+     "clicks": 3,
+     "impressions": 368
+    },
+    {
+     "d": "2026-11-16",
+     "clicks": 4,
+     "impressions": 393
+    },
+    {
+     "d": "2026-11-17",
+     "clicks": 5,
+     "impressions": 510
+    },
+    {
+     "d": "2026-11-18",
+     "clicks": 1,
+     "impressions": 376
+    },
+    {
+     "d": "2026-11-19",
+     "clicks": 3,
+     "impressions": 319
+    },
+    {
+     "d": "2026-11-20",
+     "clicks": 1,
+     "impressions": 245
+    },
+    {
+     "d": "2026-11-21",
+     "clicks": 0,
+     "impressions": 207
+    },
+    {
+     "d": "2026-11-22",
+     "clicks": 2,
+     "impressions": 338
+    },
+    {
+     "d": "2026-11-23",
+     "clicks": 2,
+     "impressions": 390
+    },
+    {
+     "d": "2026-11-24",
+     "clicks": 4,
+     "impressions": 372
+    },
+    {
+     "d": "2026-11-25",
+     "clicks": 6,
+     "impressions": 406
+    },
+    {
+     "d": "2026-11-26",
+     "clicks": 5,
+     "impressions": 518
+    },
+    {
+     "d": "2026-11-27",
+     "clicks": 1,
+     "impressions": 294
+    }
+   ]
+  },
+  "ga4_28d": {
+   "sessions": 1062,
+   "engaged_sessions": 299,
+   "engagement_rate_pct": 28.15,
+   "key_events": 10,
+   "session_key_event_rate_pct": 0.94,
+   "users": 949,
+   "new_users": 933,
+   "returning_users": 45,
+   "avg_engagement_time": "0m 12s",
+   "events_per_session": 3.98,
+   "total_events": 4231,
+   "channel_breakdown": [
+    {
+     "name": "Direct",
+     "sessions": 597,
+     "engaged_sessions": 80,
+     "engagement_rate_pct": 13.4,
+     "key_events": 2
+    },
+    {
+     "name": "Paid Search",
+     "sessions": 145,
+     "engaged_sessions": 82,
+     "engagement_rate_pct": 56.6,
+     "key_events": 0
+    },
+    {
+     "name": "Organic Search",
+     "sessions": 141,
+     "engaged_sessions": 79,
+     "engagement_rate_pct": 56.0,
+     "key_events": 2
+    },
+    {
+     "name": "Display",
+     "sessions": 82,
+     "engaged_sessions": 24,
+     "engagement_rate_pct": 29.3,
+     "key_events": 0
+    },
+    {
+     "name": "Paid Video",
+     "sessions": 33,
+     "engaged_sessions": 7,
+     "engagement_rate_pct": 21.2,
+     "key_events": 0
+    },
+    {
+     "name": "Referral",
+     "sessions": 28,
+     "engaged_sessions": 16,
+     "engagement_rate_pct": 57.1,
+     "key_events": 6
+    },
+    {
+     "name": "Organic Social",
+     "sessions": 20,
+     "engaged_sessions": 7,
+     "engagement_rate_pct": 35.0,
+     "key_events": 0
+    },
+    {
+     "name": "Cross-network",
+     "sessions": 13,
+     "engaged_sessions": 4,
+     "engagement_rate_pct": 30.8,
+     "key_events": 0
+    },
+    {
+     "name": "Unassigned",
+     "sessions": 4,
+     "engaged_sessions": 0,
+     "engagement_rate_pct": 0.0,
+     "key_events": 0
+    }
+   ],
+   "source_medium_top": [
+    {
+     "name": "(direct) / (none)",
+     "sessions": 597,
+     "engaged_sessions": 80,
+     "engagement_rate_pct": 13.4,
+     "key_events": 2
+    },
+    {
+     "name": "google / cpc",
+     "sessions": 260,
+     "engaged_sessions": 113,
+     "engagement_rate_pct": 43.5,
+     "key_events": 0
+    },
+    {
+     "name": "google / organic",
+     "sessions": 123,
+     "engaged_sessions": 67,
+     "engagement_rate_pct": 54.5,
+     "key_events": 2
+    },
+    {
+     "name": "bing / organic",
+     "sessions": 18,
+     "engaged_sessions": 12,
+     "engagement_rate_pct": 66.7,
+     "key_events": 0
+    },
+    {
+     "name": "topcv.vn / referral",
+     "sessions": 14,
+     "engaged_sessions": 9,
+     "engagement_rate_pct": 64.3,
+     "key_events": 0
+    },
+    {
+     "name": "(data not available) / (data not available)",
+     "sessions": 13,
+     "engaged_sessions": 4,
+     "engagement_rate_pct": 30.8,
+     "key_events": 0
+    },
+    {
+     "name": "linkedin / social",
+     "sessions": 7,
+     "engaged_sessions": 1,
+     "engagement_rate_pct": 14.3,
+     "key_events": 0
+    },
+    {
+     "name": "facebook / social",
+     "sessions": 5,
+     "engaged_sessions": 0,
+     "engagement_rate_pct": 0.0,
+     "key_events": 0
+    },
+    {
+     "name": "(not set) / (not set)",
+     "sessions": 4,
+     "engaged_sessions": 0,
+     "engagement_rate_pct": 0.0,
+     "key_events": 0
+    },
+    {
+     "name": "aocr.org / referral",
+     "sessions": 3,
+     "engaged_sessions": 0,
+     "engagement_rate_pct": 0.0,
+     "key_events": 0
+    },
+    {
+     "name": "teams.public.onecdn.static.microsoft / referral",
+     "sessions": 3,
+     "engaged_sessions": 2,
+     "engagement_rate_pct": 66.7,
+     "key_events": 0
+    },
+    {
+     "name": "facebook.com / referral",
+     "sessions": 2,
+     "engaged_sessions": 1,
+     "engagement_rate_pct": 50.0,
+     "key_events": 0
+    }
+   ],
+   "ai_assistant_channel": {
+    "sessions": 0,
+    "share_of_sessions_pct": 0.0,
+    "engaged_sessions": 0,
+    "engagement_rate_pct": null,
+    "key_events": 0,
+    "sources": []
+   },
+   "daily": [
+    {
+     "d": "2026-11-01",
+     "sessions": 22,
+     "users": 22
+    },
+    {
+     "d": "2026-11-02",
+     "sessions": 48,
+     "users": 46
+    },
+    {
+     "d": "2026-11-03",
+     "sessions": 33,
+     "users": 33
+    },
+    {
+     "d": "2026-11-04",
+     "sessions": 26,
+     "users": 25
+    },
+    {
+     "d": "2026-11-05",
+     "sessions": 34,
+     "users": 30
+    },
+    {
+     "d": "2026-11-06",
+     "sessions": 46,
+     "users": 38
+    },
+    {
+     "d": "2026-11-07",
+     "sessions": 40,
+     "users": 37
+    },
+    {
+     "d": "2026-11-08",
+     "sessions": 28,
+     "users": 28
+    },
+    {
+     "d": "2026-11-09",
+     "sessions": 47,
+     "users": 45
+    },
+    {
+     "d": "2026-11-10",
+     "sessions": 40,
+     "users": 35
+    },
+    {
+     "d": "2026-11-11",
+     "sessions": 48,
+     "users": 47
+    },
+    {
+     "d": "2026-11-12",
+     "sessions": 34,
+     "users": 28
+    },
+    {
+     "d": "2026-11-13",
+     "sessions": 33,
+     "users": 30
+    },
+    {
+     "d": "2026-11-14",
+     "sessions": 24,
+     "users": 24
+    },
+    {
+     "d": "2026-11-15",
+     "sessions": 29,
+     "users": 29
+    },
+    {
+     "d": "2026-11-16",
+     "sessions": 29,
+     "users": 27
+    },
+    {
+     "d": "2026-11-17",
+     "sessions": 35,
+     "users": 34
+    },
+    {
+     "d": "2026-11-18",
+     "sessions": 33,
+     "users": 31
+    },
+    {
+     "d": "2026-11-19",
+     "sessions": 65,
+     "users": 62
+    },
+    {
+     "d": "2026-11-20",
+     "sessions": 42,
+     "users": 35
+    },
+    {
+     "d": "2026-11-21",
+     "sessions": 44,
+     "users": 44
+    },
+    {
+     "d": "2026-11-22",
+     "sessions": 24,
+     "users": 24
+    },
+    {
+     "d": "2026-11-23",
+     "sessions": 43,
+     "users": 43
+    },
+    {
+     "d": "2026-11-24",
+     "sessions": 58,
+     "users": 58
+    },
+    {
+     "d": "2026-11-25",
+     "sessions": 56,
+     "users": 56
+    },
+    {
+     "d": "2026-11-26",
+     "sessions": 33,
+     "users": 33
+    },
+    {
+     "d": "2026-11-27",
+     "sessions": 40,
+     "users": 36
+    },
+    {
+     "d": "2026-11-28",
+     "sessions": 32,
+     "users": 31
+    }
+   ]
+  }
+ },
+ "commentary": {
+  "vi": "clicks 95 → 93; impressions 9537 → 9596; ctr_pct 1.0 → 1.0; avg_position 23.9 → 24.0; queries_with_impressions 609 → 619; brand_clicks 34 → 33; page_one_queries 186 → 195; ga4_sessions 1062 → 1084.",
+  "en": "clicks 95 → 93; impressions 9537 → 9596; ctr_pct 1.0 → 1.0; avg_position 23.9 → 24.0; queries_with_impressions 609 → 619; brand_clicks 34 → 33; page_one_queries 186 → 195; ga4_sessions 1062 → 1084.",
+  "by": "template"
+ },
+ "notes": {
+  "vi": "clicks 95 → 93; impressions 9537 → 9596; ctr_pct 1.0 → 1.0; avg_position 23.9 → 24.0; queries_with_impressions 609 → 619; brand_clicks 34 → 33; page_one_queries 186 → 195; ga4_sessions 1062 → 1084.",
+  "en": "clicks 95 → 93; impressions 9537 → 9596; ctr_pct 1.0 → 1.0; avg_position 23.9 → 24.0; queries_with_impressions 609 → 619; brand_clicks 34 → 33; page_one_queries 186 → 195; ga4_sessions 1062 → 1084."
+ },
+ "commentary_input": {
+  "report": "SEO (GSC + GA4)",
+  "summary": {
+   "today": {
+    "clicks": 93,
+    "impressions": 9596,
+    "ctr_pct": 1.0,
+    "avg_position": 24.0,
+    "queries_with_impressions": 619,
+    "brand_clicks": 33,
+    "page_one_queries": 195,
+    "ga4_sessions": 1084,
+    "ga4_users": 965,
+    "ga4_engagement_rate_pct": 27.4,
+    "ga4_key_events": 9,
+    "ai_sessions": 0,
+    "top_channels": [
+     [
+      "Direct",
+      620
+     ],
+     [
+      "Paid Search",
+      148
+     ],
+     [
+      "Organic Search",
+      140
+     ],
+     [
+      "Display",
+      74
+     ],
+     [
+      "Paid Video",
+      33
+     ]
+    ],
+    "top_clicked": [
+     [
+      "feeldx",
+      25
+     ],
+     [
+      "feeldx pty ltd",
+      7
+     ],
+     [
+      "3d visualisation",
+      1
+     ],
+     [
+      "basis of schedule example",
+      1
+     ],
+     [
+      "construction project life cycle",
+      1
+     ]
+    ]
+   },
+   "previous": {
+    "clicks": 95,
+    "impressions": 9537,
+    "ctr_pct": 1.0,
+    "avg_position": 23.9,
+    "queries_with_impressions": 609,
+    "brand_clicks": 34,
+    "page_one_queries": 186,
+    "ga4_sessions": 1062,
+    "ga4_users": 949,
+    "ga4_engagement_rate_pct": 28.15,
+    "ga4_key_events": 10,
+    "ai_sessions": 0,
+    "top_channels": [
+     [
+      "Direct",
+      597
+     ],
+     [
+      "Paid Search",
+      145
+     ],
+     [
+      "Organic Search",
+      141
+     ],
+     [
+      "Display",
+      82
+     ],
+     [
+      "Paid Video",
+      33
+     ]
+    ],
+    "top_clicked": [
+     [
+      "feeldx",
+      25
+     ],
+     [
+      "feeldx pty ltd",
+      7
+     ],
+     [
+      "feel dx",
+      2
+     ],
+     [
+      "3d visualisation",
+      1
+     ],
+     [
+      "basis of schedule example",
+      1
+     ]
+    ]
+   },
+   "windows": {
+    "gsc": "2026-11-01 → 2026-11-28",
+    "ga4": "2026-11-02 → 2026-11-29"
+   }
+  }
+ }
+}
