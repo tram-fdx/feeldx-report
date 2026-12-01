@@ -105,7 +105,14 @@
    "report": "archive/2026-11-30.html",
    "label_vi": "Trang 1 lên 195 truy vấn, click đứng yên",
    "label_en": "Page-one queries up to 195, clicks flat"
+  },
+  {
+   "date": "2026-12-01",
+   "data": "data/2026-12-01.json",
+   "report": "archive/2026-12-01.html",
+   "label_vi": "GSC 89 click, 9,670 hiển thị · GA4 1068 session",
+   "label_en": "GSC 89 clicks, 9,670 impressions · GA4 1068 sessions"
   }
  ],
- "latest": "2026-11-30"
+ "latest": "2026-12-01"
 }
