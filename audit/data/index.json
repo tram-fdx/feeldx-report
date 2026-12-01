@@ -104,8 +104,8 @@
    "date": "2026-11-30",
    "data": "data/2026-11-30.json",
    "report": "archive/2026-11-30.html",
-   "label_vi": "Health 85 · 153 trang · TTFB TB 485 ms",
-   "label_en": "Health 85 · 153 pages · mean TTFB 485 ms"
+   "label_vi": "Sức khoẻ lên 85, còn 3.140 ảnh thiếu alt",
+   "label_en": "Health up to 85, 3,140 images lack alt"
   }
  ],
  "latest": "2026-11-30"

@@ -1833,13 +1833,26 @@
   }
  },
  "commentary": {
-  "vi": "clicks 95 → 93; impressions 9537 → 9596; ctr_pct 1.0 → 1.0; avg_position 23.9 → 24.0; queries_with_impressions 609 → 619; brand_clicks 34 → 33; page_one_queries 186 → 195; ga4_sessions 1062 → 1084.",
-  "en": "clicks 95 → 93; impressions 9537 → 9596; ctr_pct 1.0 → 1.0; avg_position 23.9 → 24.0; queries_with_impressions 609 → 619; brand_clicks 34 → 33; page_one_queries 186 → 195; ga4_sessions 1062 → 1084.",
-  "by": "template"
+  "vi": "Click GSC gần như đứng yên (95 xuống 93), hiển thị tăng từ 9.537 lên 9.596, truy vấn trang 1 tăng từ 186 lên 195. GA4 tăng lên 1.084 phiên nhưng key event giảm từ 10 xuống 9, tỷ lệ tương tác giảm từ 28,15% xuống 27,4%. Click vẫn chủ yếu từ tên thương hiệu.",
+  "en": "GSC clicks were flat (95 to 93) while impressions rose from 9,537 to 9,596 and page-one queries from 186 to 195. GA4 sessions rose to 1,084 but key events slipped from 10 to 9 and engagement from 28.15% to 27.4%. Clicks still come mostly from the brand name.",
+  "by": "Claude (Mac)",
+  "rating": "ok",
+  "verdict_vi": "Độ phủ tìm kiếm tăng nhẹ nhưng chưa chuyển thành click hay chuyển đổi.",
+  "verdict_en": "Search visibility grew slightly but has not turned into clicks or conversions.",
+  "actions_vi": [
+   "Tối ưu title/meta cho 195 truy vấn trang 1 để nâng CTR 1,0%.",
+   "Rà trang đích Paid Search (148 phiên) để kéo key event lên lại trên 10.",
+   "Viết thêm nội dung quanh \"basis of schedule\" và \"construction project life cycle\" đã có click."
+  ],
+  "actions_en": [
+   "Optimise titles/meta for the 195 page-one queries to lift the 1.0% CTR.",
+   "Review Paid Search landing pages (148 sessions) to get key events back above 10.",
+   "Expand content around \"basis of schedule\" and \"construction project life cycle\", which already earn clicks."
+  ]
  },
  "notes": {
-  "vi": "clicks 95 → 93; impressions 9537 → 9596; ctr_pct 1.0 → 1.0; avg_position 23.9 → 24.0; queries_with_impressions 609 → 619; brand_clicks 34 → 33; page_one_queries 186 → 195; ga4_sessions 1062 → 1084.",
-  "en": "clicks 95 → 93; impressions 9537 → 9596; ctr_pct 1.0 → 1.0; avg_position 23.9 → 24.0; queries_with_impressions 609 → 619; brand_clicks 34 → 33; page_one_queries 186 → 195; ga4_sessions 1062 → 1084."
+  "vi": "Click GSC gần như đứng yên (95 xuống 93), hiển thị tăng từ 9.537 lên 9.596, truy vấn trang 1 tăng từ 186 lên 195. GA4 tăng lên 1.084 phiên nhưng key event giảm từ 10 xuống 9, tỷ lệ tương tác giảm từ 28,15% xuống 27,4%. Click vẫn chủ yếu từ tên thương hiệu.",
+  "en": "GSC clicks were flat (95 to 93) while impressions rose from 9,537 to 9,596 and page-one queries from 186 to 195. GA4 sessions rose to 1,084 but key events slipped from 10 to 9 and engagement from 28.15% to 27.4%. Clicks still come mostly from the brand name."
  },
  "commentary_input": {
   "report": "SEO (GSC + GA4)",
