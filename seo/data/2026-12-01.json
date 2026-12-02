@@ -1833,13 +1833,26 @@
   }
  },
  "commentary": {
-  "vi": "clicks 93 → 89; impressions 9596 → 9670; ctr_pct 1.0 → 0.9; avg_position 24.0 → 23.8; queries_with_impressions 619 → 621; brand_clicks 33 → 34; page_one_queries 195 → 192; ga4_sessions 1084 → 1068.",
-  "en": "clicks 93 → 89; impressions 9596 → 9670; ctr_pct 1.0 → 0.9; avg_position 24.0 → 23.8; queries_with_impressions 619 → 621; brand_clicks 33 → 34; page_one_queries 195 → 192; ga4_sessions 1084 → 1068.",
-  "by": "template"
+  "vi": "GSC 28 ngày: 89 click (trước 93), hiển thị tăng nhẹ lên 9.670, vị trí trung bình 23,8; CTR giảm còn 0,9%. GA4 có 1.068 phiên (trước 1.084), 9 key event giữ nguyên, Paid Search đóng góp 149 phiên. Click thương hiệu tăng từ 33 lên 34.",
+  "en": "GSC 28 days: 89 clicks (vs 93), impressions up slightly to 9,670, average position 23.8; CTR dipped to 0.9%. GA4 logged 1,068 sessions (vs 1,084) with key events steady at 9, and Paid Search drove 149 sessions. Brand clicks rose from 33 to 34.",
+  "by": "Claude (Mac)",
+  "rating": "ok",
+  "verdict_vi": "SEO đi ngang: hiển thị tăng nhưng click và phiên giảm nhẹ.",
+  "verdict_en": "SEO is flat: impressions grew while clicks and sessions slipped slightly.",
+  "actions_vi": [
+   "Tối ưu 192 truy vấn trang 1 để kéo vị trí trung bình 23,8 lên",
+   "Viết lại title/meta để nâng CTR 0,9%",
+   "Theo dõi chuyển đổi từ 149 phiên Paid Search so với 9 key event"
+  ],
+  "actions_en": [
+   "Optimise the 192 page-one queries to improve the 23.8 average position",
+   "Rewrite titles and metas to lift the 0.9% CTR",
+   "Track conversions from the 149 Paid Search sessions against the 9 key events"
+  ]
  },
  "notes": {
-  "vi": "clicks 93 → 89; impressions 9596 → 9670; ctr_pct 1.0 → 0.9; avg_position 24.0 → 23.8; queries_with_impressions 619 → 621; brand_clicks 33 → 34; page_one_queries 195 → 192; ga4_sessions 1084 → 1068.",
-  "en": "clicks 93 → 89; impressions 9596 → 9670; ctr_pct 1.0 → 0.9; avg_position 24.0 → 23.8; queries_with_impressions 619 → 621; brand_clicks 33 → 34; page_one_queries 195 → 192; ga4_sessions 1084 → 1068."
+  "vi": "GSC 28 ngày: 89 click (trước 93), hiển thị tăng nhẹ lên 9.670, vị trí trung bình 23,8; CTR giảm còn 0,9%. GA4 có 1.068 phiên (trước 1.084), 9 key event giữ nguyên, Paid Search đóng góp 149 phiên. Click thương hiệu tăng từ 33 lên 34.",
+  "en": "GSC 28 days: 89 clicks (vs 93), impressions up slightly to 9,670, average position 23.8; CTR dipped to 0.9%. GA4 logged 1,068 sessions (vs 1,084) with key events steady at 9, and Paid Search drove 149 sessions. Brand clicks rose from 33 to 34."
  },
  "commentary_input": {
   "report": "SEO (GSC + GA4)",

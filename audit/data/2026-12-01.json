@@ -4096,9 +4096,22 @@
   }
  ],
  "commentary": {
-  "vi": "health 85 → 83; ttfb_mean 484.9 → 633.5; pages_crawled 153 → 153; words_total 177270 → 177270; orphans 0; thin_pages 7; images_without_alt 3140.",
-  "en": "health 85 → 83; ttfb_mean 484.9 → 633.5; pages_crawled 153 → 153; words_total 177270 → 177270; orphans 0; thin_pages 7; images_without_alt 3140.",
-  "by": "template"
+  "vi": "Điểm sức khoẻ giảm từ 85 xuống 83 do hiệu năng tụt từ 86 xuống 78; TTFB trung bình tăng từ 484,9 ms lên 633,5 ms. /faq vẫn trả về 404, 3.140 ảnh thiếu alt và dữ liệu có cấu trúc chỉ đạt 60.",
+  "en": "Health slipped from 85 to 83 as performance fell from 86 to 78; mean TTFB rose from 484.9 ms to 633.5 ms. /faq still returns 404, 3,140 images lack alt text and structured data scores only 60.",
+  "by": "Claude (Mac)",
+  "rating": "bad",
+  "verdict_vi": "Kỹ thuật đi xuống vì máy chủ phản hồi chậm hơn rõ rệt.",
+  "verdict_en": "Technical health declined as server response got noticeably slower.",
+  "actions_vi": [
+   "Kiểm tra hosting/cache để đưa TTFB 633,5 ms về dưới 500 ms",
+   "Khôi phục hoặc redirect trang /faq đang 404",
+   "Bổ sung schema để nâng điểm dữ liệu có cấu trúc 60 và thêm alt cho ảnh"
+  ],
+  "actions_en": [
+   "Check hosting and caching to bring the 633.5 ms TTFB under 500 ms",
+   "Restore or redirect the /faq page that returns 404",
+   "Add schema to lift the structured-data score of 60 and add alt text to images"
+  ]
  },
  "commentary_input": {
   "report": "Website technical SEO audit",
@@ -4144,5 +4157,5 @@
    }
   }
  },
- "score_rationale": "health 85 → 83; ttfb_mean 484.9 → 633.5; pages_crawled 153 → 153; words_total 177270 → 177270; orphans 0; thin_pages 7; images_without_alt 3140."
+ "score_rationale": "Health slipped from 85 to 83 as performance fell from 86 to 78; mean TTFB rose from 484.9 ms to 633.5 ms. /faq still returns 404, 3,140 images lack alt text and structured data scores only 60."
 }

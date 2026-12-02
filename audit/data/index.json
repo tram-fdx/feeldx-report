@@ -111,8 +111,8 @@
    "date": "2026-12-01",
    "data": "data/2026-12-01.json",
    "report": "archive/2026-12-01.html",
-   "label_vi": "Health 83 · 153 trang · TTFB TB 634 ms",
-   "label_en": "Health 83 · 153 pages · mean TTFB 634 ms"
+   "label_vi": "Sức khoẻ 83, máy chủ chậm hơn, /faq vẫn 404",
+   "label_en": "Health 83, slower server, /faq still 404"
   }
  ],
  "latest": "2026-12-01"

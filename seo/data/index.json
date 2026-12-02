@@ -110,8 +110,8 @@
    "date": "2026-12-01",
    "data": "data/2026-12-01.json",
    "report": "archive/2026-12-01.html",
-   "label_vi": "GSC 89 click, 9,670 hiển thị · GA4 1068 session",
-   "label_en": "GSC 89 clicks, 9,670 impressions · GA4 1068 sessions"
+   "label_vi": "Click giảm nhẹ, key event giữ 9, vị trí 23,8",
+   "label_en": "Clicks dip slightly, key events steady at 9"
   }
  ],
  "latest": "2026-12-01"
