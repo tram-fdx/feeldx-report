@@ -119,7 +119,14 @@
    "report": "archive/2026-12-03.html",
    "label_vi": "Key events tăng lên 11, hiển thị giảm nhẹ",
    "label_en": "Key events up to 11, impressions dip slightly"
+  },
+  {
+   "date": "2026-12-04",
+   "data": "data/2026-12-04.json",
+   "report": "archive/2026-12-04.html",
+   "label_vi": "GSC 86 click, 9,407 hiển thị · GA4 1077 session",
+   "label_en": "GSC 86 clicks, 9,407 impressions · GA4 1077 sessions"
   }
  ],
- "latest": "2026-12-03"
+ "latest": "2026-12-04"
 }

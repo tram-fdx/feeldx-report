@@ -120,7 +120,14 @@
    "report": "archive/2026-12-03.html",
    "label_vi": "Health 83 đứng yên, TTFB 641 ms vẫn chậm",
    "label_en": "Health flat at 83, TTFB still slow at 641 ms"
+  },
+  {
+   "date": "2026-12-04",
+   "data": "data/2026-12-04.json",
+   "report": "archive/2026-12-04.html",
+   "label_vi": "Health 77 · 153 trang · TTFB TB 709 ms",
+   "label_en": "Health 77 · 153 pages · mean TTFB 709 ms"
   }
  ],
- "latest": "2026-12-03"
+ "latest": "2026-12-04"
 }
