@@ -1821,13 +1821,26 @@
   }
  },
  "commentary": {
-  "vi": "clicks 89 → 89; impressions 9670 → 9295; ctr_pct 0.9 → 1.0; avg_position 23.8 → 23.5; queries_with_impressions 621 → 619; brand_clicks 34 → 35; page_one_queries 192 → 191; ga4_sessions 1068 → 1073.",
-  "en": "clicks 89 → 89; impressions 9670 → 9295; ctr_pct 0.9 → 1.0; avg_position 23.8 → 23.5; queries_with_impressions 621 → 619; brand_clicks 34 → 35; page_one_queries 192 → 191; ga4_sessions 1068 → 1073.",
-  "by": "template"
+  "vi": "GSC giữ 89 click nhưng hiển thị giảm 9.670→9.295; CTR nhích lên 1,0% và vị trí trung bình 23,8→23,5. GA4 có 1.073 phiên, key events tăng 9→11; Organic Search tăng 139→149 phiên. Click vẫn chủ yếu là từ khoá thương hiệu (35/89). Nên đẩy các truy vấn chuyên môn lên trang 1.",
+  "en": "GSC holds at 89 clicks while impressions fell 9,670→9,295; CTR edged up to 1.0% and average position to 23.5 (from 23.8). GA4 logged 1,073 sessions with key events up 9→11, and Organic Search rose 139→149 sessions. Clicks remain mostly branded (35 of 89). Push non-brand topic queries onto page one.",
+  "by": "Claude (Mac)",
+  "rating": "ok",
+  "verdict_vi": "SEO FeelDX ổn: chuyển đổi và organic tăng nhẹ nhưng hiển thị giảm và vị trí còn thấp (23,5).",
+  "verdict_en": "FeelDX SEO is okay: conversions and organic sessions rose slightly, but impressions dipped and position is still low (23.5).",
+  "actions_vi": [
+   "Tối ưu bài cho truy vấn chuyên môn (vd. \"construction project life cycle\") để giảm phụ thuộc vào click thương hiệu (35/89).",
+   "Thêm internal link tới trang dịch vụ để nâng vị trí trung bình 23,5.",
+   "Theo dõi nguồn của 11 key events để dồn ngân sách Paid Search (150 phiên) vào kênh hiệu quả."
+  ],
+  "actions_en": [
+   "Optimise for topic queries (e.g. \"construction project life cycle\") to reduce reliance on branded clicks (35/89).",
+   "Add internal links to service pages to improve the 23.5 average position.",
+   "Track the source of the 11 key events to focus Paid Search budget (150 sessions) on what converts."
+  ]
  },
  "notes": {
-  "vi": "clicks 89 → 89; impressions 9670 → 9295; ctr_pct 0.9 → 1.0; avg_position 23.8 → 23.5; queries_with_impressions 621 → 619; brand_clicks 34 → 35; page_one_queries 192 → 191; ga4_sessions 1068 → 1073.",
-  "en": "clicks 89 → 89; impressions 9670 → 9295; ctr_pct 0.9 → 1.0; avg_position 23.8 → 23.5; queries_with_impressions 621 → 619; brand_clicks 34 → 35; page_one_queries 192 → 191; ga4_sessions 1068 → 1073."
+  "vi": "GSC giữ 89 click nhưng hiển thị giảm 9.670→9.295; CTR nhích lên 1,0% và vị trí trung bình 23,8→23,5. GA4 có 1.073 phiên, key events tăng 9→11; Organic Search tăng 139→149 phiên. Click vẫn chủ yếu là từ khoá thương hiệu (35/89). Nên đẩy các truy vấn chuyên môn lên trang 1.",
+  "en": "GSC holds at 89 clicks while impressions fell 9,670→9,295; CTR edged up to 1.0% and average position to 23.5 (from 23.8). GA4 logged 1,073 sessions with key events up 9→11, and Organic Search rose 139→149 sessions. Clicks remain mostly branded (35 of 89). Push non-brand topic queries onto page one."
  },
  "commentary_input": {
   "report": "SEO (GSC + GA4)",

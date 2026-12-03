@@ -4096,9 +4096,22 @@
   }
  ],
  "commentary": {
-  "vi": "health 83 → 83; ttfb_mean 633.5 → 641.5; pages_crawled 153 → 153; words_total 177270 → 177270; orphans 0; thin_pages 7; images_without_alt 3140.",
-  "en": "health 83 → 83; ttfb_mean 633.5 → 641.5; pages_crawled 153 → 153; words_total 177270 → 177270; orphans 0; thin_pages 7; images_without_alt 3140.",
-  "by": "template"
+  "vi": "Health giữ 83/100 trên 153 trang, các điểm thành phần không đổi. TTFB trung bình vẫn chậm và tăng nhẹ 633,5→641,5 ms, kéo performance ở mức 78. Vẫn còn 3.140 ảnh thiếu alt và trang /faq trả về 404. Nên ưu tiên giảm TTFB và bổ sung structured data (60 điểm).",
+  "en": "Health holds at 83/100 across 153 pages with unchanged sub-scores. Mean TTFB is still slow and rose slightly 633.5→641.5 ms, keeping performance at 78. There are still 3,140 images without alt text and /faq returns 404. Prioritise cutting TTFB and adding structured data (score 60).",
+  "by": "Claude (Mac)",
+  "rating": "ok",
+  "verdict_vi": "Website FeelDX ổn định nhưng chưa cải thiện; tốc độ và schema vẫn là điểm yếu.",
+  "verdict_en": "The FeelDX site is stable but not improving; speed and schema remain the weak points.",
+  "actions_vi": [
+   "Giảm TTFB 641 ms (cache trang/CDN) để nâng điểm performance 78.",
+   "Thêm schema Organization/Service/FAQ để kéo structured data khỏi 60.",
+   "Sửa hoặc redirect /faq (404) và bổ sung alt cho 3.140 ảnh."
+  ],
+  "actions_en": [
+   "Cut the 641 ms TTFB (page cache/CDN) to raise performance from 78.",
+   "Add Organization/Service/FAQ schema to lift structured data above 60.",
+   "Fix or redirect /faq (404) and add alt text to the 3,140 images."
+  ]
  },
  "commentary_input": {
   "report": "Website technical SEO audit",
@@ -4144,5 +4157,5 @@
    }
   }
  },
- "score_rationale": "health 83 → 83; ttfb_mean 633.5 → 641.5; pages_crawled 153 → 153; words_total 177270 → 177270; orphans 0; thin_pages 7; images_without_alt 3140."
+ "score_rationale": "Health holds at 83/100 across 153 pages with unchanged sub-scores. Mean TTFB is still slow and rose slightly 633.5→641.5 ms, keeping performance at 78. There are still 3,140 images without alt text and /faq returns 404. Prioritise cutting TTFB and adding structured data (score 60)."
 }
