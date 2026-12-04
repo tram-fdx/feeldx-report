@@ -125,8 +125,8 @@
    "date": "2026-12-04",
    "data": "data/2026-12-04.json",
    "report": "archive/2026-12-04.html",
-   "label_vi": "Health 77 · 153 trang · TTFB TB 709 ms",
-   "label_en": "Health 77 · 153 pages · mean TTFB 709 ms"
+   "label_vi": "Sức khoẻ giảm còn 77, hiệu năng rơi mạnh",
+   "label_en": "Health down to 77, performance drop"
   }
  ],
  "latest": "2026-12-04"

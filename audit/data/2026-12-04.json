@@ -4096,9 +4096,22 @@
   }
  ],
  "commentary": {
-  "vi": "health 83 → 77; ttfb_mean 641.5 → 709.4; pages_crawled 153 → 153; words_total 177270 → 177270; orphans 0; thin_pages 7; images_without_alt 3140.",
-  "en": "health 83 → 77; ttfb_mean 641.5 → 709.4; pages_crawled 153 → 153; words_total 177270 → 177270; orphans 0; thin_pages 7; images_without_alt 3140.",
-  "by": "template"
+  "vi": "Điểm sức khoẻ FeelDX giảm từ 83 xuống 77, chủ yếu vì hiệu năng rơi từ 78 xuống 55 và TTFB tăng từ 642 lên 709 ms. Trang /faq vẫn trả 404 và còn 3.140 ảnh thiếu alt. Dữ liệu có cấu trúc dừng ở 60 điểm.",
+  "en": "FeelDX health fell from 83 to 77, mainly because performance dropped from 78 to 55 and TTFB rose from 642 to 709 ms. /faq still returns 404 and 3,140 images lack alt text. Structured data is stuck at 60.",
+  "by": "Claude (Mac)",
+  "rating": "bad",
+  "verdict_vi": "Website FeelDX đi xuống rõ do tốc độ, cần xử lý hiệu năng ngay.",
+  "verdict_en": "The FeelDX site is clearly declining due to speed and needs performance work now.",
+  "actions_vi": [
+   "Kiểm tra hosting/cache để đưa TTFB từ 709 ms về dưới 500 ms",
+   "Sửa hoặc redirect trang /faq đang 404",
+   "Thêm alt cho 3.140 ảnh và bổ sung schema để nâng điểm structured data 60"
+  ],
+  "actions_en": [
+   "Check hosting/caching to bring TTFB from 709 ms under 500 ms",
+   "Fix or redirect the 404 /faq page",
+   "Add alt text to the 3,140 images and add schema to lift structured data from 60"
+  ]
  },
  "commentary_input": {
   "report": "Website technical SEO audit",
@@ -4144,5 +4157,5 @@
    }
   }
  },
- "score_rationale": "health 83 → 77; ttfb_mean 641.5 → 709.4; pages_crawled 153 → 153; words_total 177270 → 177270; orphans 0; thin_pages 7; images_without_alt 3140."
+ "score_rationale": "FeelDX health fell from 83 to 77, mainly because performance dropped from 78 to 55 and TTFB rose from 642 to 709 ms. /faq still returns 404 and 3,140 images lack alt text. Structured data is stuck at 60."
 }

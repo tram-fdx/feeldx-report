@@ -1795,13 +1795,26 @@
   }
  },
  "commentary": {
-  "vi": "clicks 89 → 86; impressions 9295 → 9407; ctr_pct 1.0 → 0.9; avg_position 23.5 → 23.3; queries_with_impressions 619 → 627; brand_clicks 35 → 36; page_one_queries 191 → 193; ga4_sessions 1073 → 1077.",
-  "en": "clicks 89 → 86; impressions 9295 → 9407; ctr_pct 1.0 → 0.9; avg_position 23.5 → 23.3; queries_with_impressions 619 → 627; brand_clicks 35 → 36; page_one_queries 191 → 193; ga4_sessions 1073 → 1077.",
-  "by": "template"
+  "vi": "Hiển thị tăng từ 9.295 lên 9.407 và truy vấn trang 1 từ 191 lên 193, nhưng click giảm từ 89 xuống 86 và CTR từ 1,0% còn 0,9%. Organic Search tăng từ 149 lên 154 phiên, vượt Paid Search. Key events giảm từ 11 xuống 7.",
+  "en": "Impressions rose from 9,295 to 9,407 and page-one queries from 191 to 193, but clicks fell from 89 to 86 and CTR from 1.0% to 0.9%. Organic Search sessions grew from 149 to 154, overtaking Paid Search. Key events dropped from 11 to 7.",
+  "by": "Claude (Mac)",
+  "rating": "ok",
+  "verdict_vi": "Lượng hiển thị và organic ổn, nhưng chuyển đổi đang giảm.",
+  "verdict_en": "Visibility and organic traffic are steady, but conversions are falling.",
+  "actions_vi": [
+   "Kiểm tra form/CTA vì key events giảm từ 11 xuống 7",
+   "Tối ưu title/meta để kéo CTR trở lại 1,0%",
+   "Vị trí trung bình 23,3: thêm nội dung cho các truy vấn project controls ngoài thương hiệu"
+  ],
+  "actions_en": [
+   "Check forms/CTAs as key events fell from 11 to 7",
+   "Optimise titles/meta to bring CTR back to 1.0%",
+   "Average position is 23.3: build content for non-brand project controls queries"
+  ]
  },
  "notes": {
-  "vi": "clicks 89 → 86; impressions 9295 → 9407; ctr_pct 1.0 → 0.9; avg_position 23.5 → 23.3; queries_with_impressions 619 → 627; brand_clicks 35 → 36; page_one_queries 191 → 193; ga4_sessions 1073 → 1077.",
-  "en": "clicks 89 → 86; impressions 9295 → 9407; ctr_pct 1.0 → 0.9; avg_position 23.5 → 23.3; queries_with_impressions 619 → 627; brand_clicks 35 → 36; page_one_queries 191 → 193; ga4_sessions 1073 → 1077."
+  "vi": "Hiển thị tăng từ 9.295 lên 9.407 và truy vấn trang 1 từ 191 lên 193, nhưng click giảm từ 89 xuống 86 và CTR từ 1,0% còn 0,9%. Organic Search tăng từ 149 lên 154 phiên, vượt Paid Search. Key events giảm từ 11 xuống 7.",
+  "en": "Impressions rose from 9,295 to 9,407 and page-one queries from 191 to 193, but clicks fell from 89 to 86 and CTR from 1.0% to 0.9%. Organic Search sessions grew from 149 to 154, overtaking Paid Search. Key events dropped from 11 to 7."
  },
  "commentary_input": {
   "report": "SEO (GSC + GA4)",
