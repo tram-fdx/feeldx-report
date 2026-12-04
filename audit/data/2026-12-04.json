@@ -3,13 +3,13 @@
  "site": "www.feeldx.com",
  "crawl": "Automated crawl (GitHub Actions, pipeline v1) on 2026-12-04 UTC",
  "method": "Sequential urllib fetch of every sitemap URL, 15 s timeout. TTFB = time to response headers. Sub-scores use fixed formulas (see pipeline README), not manual judgement.",
- "health": 77,
- "raw_score": 77.0,
+ "health": 85,
+ "raw_score": 84.6,
  "sub_scores": {
   "crawlability": 98,
-  "performance": 55,
+  "performance": 85,
   "structured_data": 60,
-  "onpage": 80,
+  "onpage": 81,
   "content": 98
  },
  "weights": {
@@ -53,36 +53,36 @@
   "bytes": 67
  },
  "ttfb_ms": {
-  "all": 709.4,
-  "median": 682,
-  "core": 741.9,
-  "articles": 705.0,
+  "all": 492.2,
+  "median": 482,
+  "core": 510.8,
+  "articles": 489.7,
   "projects": null,
-  "min": 575,
-  "max": 1145,
-  "under_1s": 148,
-  "1s_to_3s": 4,
+  "min": 463,
+  "max": 660,
+  "under_1s": 152,
+  "1s_to_3s": 0,
   "over_3s": 0,
   "slowest": [
    {
-    "url": "/news/exploring-the-benefits-of-3d-architectural-visualisation-services",
-    "ms": 1145
+    "url": "/",
+    "ms": 660
    },
    {
-    "url": "/about-us",
-    "ms": 1049
+    "url": "/news/architectural-visualisation-from-concept-to-reality",
+    "ms": 603
    },
    {
-    "url": "/news/exploring-render-services-what-to-look-for",
-    "ms": 1037
+    "url": "/news/missile-factories-and-drone-facilities-australias-high-tech-defence-build-up",
+    "ms": 603
    },
    {
-    "url": "/news/how-4d-bim-services-streamline-construction-projects",
-    "ms": 1008
+    "url": "/contact-us",
+    "ms": 571
    },
    {
-    "url": "/news/extension-of-time-claims-turn-your-programme-into-evidence",
-    "ms": 978
+    "url": "/news/how-feeldx-works-from-tender-documents-to-a-programme-you-can-defend",
+    "ms": 569
    }
   ]
  },
@@ -249,8 +249,8 @@
  "onpage": {
   "exactly_one_h1": 150,
   "title": 152,
-  "meta_description": 145,
-  "meta_description_70_170": 144,
+  "meta_description": 152,
+  "meta_description_70_170": 151,
   "canonical": 152,
   "self_canonical": 152,
   "heading_skips": 152,
@@ -277,7 +277,7 @@
    "url": "/",
    "group": "core",
    "status": 200,
-   "ttfb_ms": 874,
+   "ttfb_ms": 660,
    "words": 1174,
    "schema_blocks": 1,
    "schema_types": [
@@ -288,7 +288,7 @@
    "internal_links": 20,
    "faqpage": false,
    "h1": 1,
-   "title_len": 89,
+   "title_len": 58,
    "meta_description_len": 113,
    "canonical": "https://feeldx.com/",
    "self_canonical": true,
@@ -302,7 +302,7 @@
    "url": "/about-us",
    "group": "core",
    "status": 200,
-   "ttfb_ms": 1049,
+   "ttfb_ms": 557,
    "words": 1066,
    "schema_blocks": 1,
    "schema_types": [
@@ -313,7 +313,7 @@
    "internal_links": 14,
    "faqpage": false,
    "h1": 1,
-   "title_len": 73,
+   "title_len": 58,
    "meta_description_len": 137,
    "canonical": "https://feeldx.com/about-us",
    "self_canonical": true,
@@ -327,7 +327,7 @@
    "url": "/aec",
    "group": "core",
    "status": 200,
-   "ttfb_ms": 686,
+   "ttfb_ms": 501,
    "words": 1084,
    "schema_blocks": 1,
    "schema_types": [
@@ -352,7 +352,7 @@
    "url": "/capability-statement",
    "group": "core",
    "status": 200,
-   "ttfb_ms": 723,
+   "ttfb_ms": 497,
    "words": 844,
    "schema_blocks": 1,
    "schema_types": [
@@ -377,7 +377,7 @@
    "url": "/contact-us",
    "group": "core",
    "status": 200,
-   "ttfb_ms": 814,
+   "ttfb_ms": 571,
    "words": 298,
    "schema_blocks": 1,
    "schema_types": [
@@ -388,7 +388,7 @@
    "internal_links": 11,
    "faqpage": false,
    "h1": 0,
-   "title_len": 88,
+   "title_len": 58,
    "meta_description_len": 158,
    "canonical": "https://feeldx.com/contact-us",
    "self_canonical": true,
@@ -402,7 +402,7 @@
    "url": "/faq",
    "group": "core",
    "status": 404,
-   "ttfb_ms": 776,
+   "ttfb_ms": 531,
    "words": 0,
    "schema_blocks": 0,
    "schema_types": [],
@@ -423,7 +423,7 @@
    "url": "/news",
    "group": "core",
    "status": 200,
-   "ttfb_ms": 842,
+   "ttfb_ms": 526,
    "words": 3060,
    "schema_blocks": 1,
    "schema_types": [
@@ -434,7 +434,7 @@
    "internal_links": 145,
    "faqpage": false,
    "h1": 1,
-   "title_len": 86,
+   "title_len": 53,
    "meta_description_len": 122,
    "canonical": "https://feeldx.com/news",
    "self_canonical": true,
@@ -448,7 +448,7 @@
    "url": "/news/3d-visualisations-and-4d-5d-bim",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 771,
+   "ttfb_ms": 482,
    "words": 670,
    "schema_blocks": 1,
    "schema_types": [
@@ -473,7 +473,7 @@
    "url": "/news/4d-bim-services-in-australia-what-they-are-and-who-delivers-them",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 934,
+   "ttfb_ms": 473,
    "words": 1356,
    "schema_blocks": 1,
    "schema_types": [
@@ -498,7 +498,7 @@
    "url": "/news/4d-bim-vs-5d-bim-understanding-the-key-differences",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 792,
+   "ttfb_ms": 497,
    "words": 1064,
    "schema_blocks": 1,
    "schema_types": [
@@ -523,7 +523,7 @@
    "url": "/news/4d-construction-sequencing-in-sydney-a-2026-guide-for-tfnsw-contractors",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 632,
+   "ttfb_ms": 468,
    "words": 2422,
    "schema_blocks": 1,
    "schema_types": [
@@ -534,7 +534,7 @@
    "internal_links": 13,
    "faqpage": false,
    "h1": 1,
-   "title_len": 72,
+   "title_len": 60,
    "meta_description_len": 131,
    "canonical": "https://feeldx.com/news/4d-construction-sequencing-in-sydney-a-2026-guide-for-tfnsw-contractors",
    "self_canonical": true,
@@ -548,7 +548,7 @@
    "url": "/news/4d-interactive-letting-clients-explore-the-programme",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 616,
+   "ttfb_ms": 476,
    "words": 1162,
    "schema_blocks": 1,
    "schema_types": [
@@ -573,7 +573,7 @@
    "url": "/news/4d-methodology-the-future-of-pre-construction-planning",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 778,
+   "ttfb_ms": 466,
    "words": 802,
    "schema_blocks": 1,
    "schema_types": [
@@ -598,7 +598,7 @@
    "url": "/news/4d-tender-animation-show-assessors-how-you-will-build",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 688,
+   "ttfb_ms": 538,
    "words": 1237,
    "schema_blocks": 1,
    "schema_types": [
@@ -623,7 +623,7 @@
    "url": "/news/5d-bim-services-explained-improving-accuracy-in-cost-estimation",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 630,
+   "ttfb_ms": 504,
    "words": 1113,
    "schema_blocks": 1,
    "schema_types": [
@@ -648,7 +648,7 @@
    "url": "/news/a-comprehensive-guide-to-construction-project-planning",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 871,
+   "ttfb_ms": 480,
    "words": 879,
    "schema_blocks": 1,
    "schema_types": [
@@ -673,7 +673,7 @@
    "url": "/news/acceleration-in-construction-what-the-programme-must-prove-before-you-claim",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 799,
+   "ttfb_ms": 506,
    "words": 1240,
    "schema_blocks": 1,
    "schema_types": [
@@ -698,7 +698,7 @@
    "url": "/news/architectural-visualisation-from-concept-to-reality",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 693,
+   "ttfb_ms": 603,
    "words": 872,
    "schema_blocks": 1,
    "schema_types": [
@@ -723,7 +723,7 @@
    "url": "/news/as-4000-programme-requirements-what-builders-must-submit",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 710,
+   "ttfb_ms": 490,
    "words": 1113,
    "schema_blocks": 1,
    "schema_types": [
@@ -748,7 +748,7 @@
    "url": "/news/as-iso-19650-in-a-construction-programme-where-information-delivery-fits",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 662,
+   "ttfb_ms": 491,
    "words": 1207,
    "schema_blocks": 1,
    "schema_types": [
@@ -773,7 +773,7 @@
    "url": "/news/baseline-vs-current-programme-how-builders-manage-change-without-losing-the-evidence",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 679,
+   "ttfb_ms": 477,
    "words": 1144,
    "schema_blocks": 1,
    "schema_types": [
@@ -798,7 +798,7 @@
    "url": "/news/basis-of-schedule-what-to-include-so-assessors-trust-your-dates",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 637,
+   "ttfb_ms": 466,
    "words": 2055,
    "schema_blocks": 1,
    "schema_types": [
@@ -823,7 +823,7 @@
    "url": "/news/beyond-the-green-star-rating-using-bim-to-calculate-and-reduce-embodied-carbon",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 695,
+   "ttfb_ms": 469,
    "words": 1249,
    "schema_blocks": 1,
    "schema_types": [
@@ -834,7 +834,7 @@
    "internal_links": 12,
    "faqpage": false,
    "h1": 1,
-   "title_len": 79,
+   "title_len": 58,
    "meta_description_len": 120,
    "canonical": "https://feeldx.com/news/beyond-the-green-star-rating-using-bim-to-calculate-and-reduce-embodied-carbon",
    "self_canonical": true,
@@ -848,7 +848,7 @@
    "url": "/news/beyond-the-model-deploying-4d-bim-as-a-strategic-weapon-in-australian-aged-care-construction",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 607,
+   "ttfb_ms": 493,
    "words": 1043,
    "schema_blocks": 1,
    "schema_types": [
@@ -859,7 +859,7 @@
    "internal_links": 12,
    "faqpage": false,
    "h1": 1,
-   "title_len": 93,
+   "title_len": 52,
    "meta_description_len": 149,
    "canonical": "https://feeldx.com/news/beyond-the-model-deploying-4d-bim-as-a-strategic-weapon-in-australian-aged-care-construction",
    "self_canonical": true,
@@ -873,7 +873,7 @@
    "url": "/news/bim-and-4d-modelling-revolutionise-australian-defence-construction",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 675,
+   "ttfb_ms": 476,
    "words": 936,
    "schema_blocks": 1,
    "schema_types": [
@@ -898,7 +898,7 @@
    "url": "/news/bim-execution-plans-and-the-construction-programme",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 610,
+   "ttfb_ms": 469,
    "words": 851,
    "schema_blocks": 1,
    "schema_types": [
@@ -923,7 +923,7 @@
    "url": "/news/capitalising-on-nsws-transport-oriented-development-tod-boom-using-4d-bim-logistics-to-win-high-density-metro-corridor-tenders",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 744,
+   "ttfb_ms": 474,
    "words": 1230,
    "schema_blocks": 1,
    "schema_types": [
@@ -934,7 +934,7 @@
    "internal_links": 12,
    "faqpage": false,
    "h1": 1,
-   "title_len": 130,
+   "title_len": 55,
    "meta_description_len": 142,
    "canonical": "https://feeldx.com/news/capitalising-on-nsws-transport-oriented-development-tod-boom-using-4d-bim-logistics-to-win-high-density-metro-corridor-tenders",
    "self_canonical": true,
@@ -948,7 +948,7 @@
    "url": "/news/cashflow-forecasting-from-the-construction-programme-how-builders-link-time-to-money",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 655,
+   "ttfb_ms": 482,
    "words": 1175,
    "schema_blocks": 1,
    "schema_types": [
@@ -973,7 +973,7 @@
    "url": "/news/concurrent-delay-in-construction-what-builders-need-to-prove",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 909,
+   "ttfb_ms": 481,
    "words": 1230,
    "schema_blocks": 1,
    "schema_types": [
@@ -998,7 +998,7 @@
    "url": "/news/construction-consultant-for-a-tender-when-it-pays-off",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 612,
+   "ttfb_ms": 465,
    "words": 941,
    "schema_blocks": 1,
    "schema_types": [
@@ -1023,7 +1023,7 @@
    "url": "/news/construction-planning-for-builders-programme-sequence-logistics-and-risk",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 657,
+   "ttfb_ms": 476,
    "words": 1015,
    "schema_blocks": 1,
    "schema_types": [
@@ -1048,7 +1048,7 @@
    "url": "/news/construction-programme-critical-path-how-to-build-one-that-holds-up",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 643,
+   "ttfb_ms": 482,
    "words": 1660,
    "schema_blocks": 1,
    "schema_types": [
@@ -1073,7 +1073,7 @@
    "url": "/news/construction-programme-from-tender-drawings-what-to-extract-first",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 575,
+   "ttfb_ms": 494,
    "words": 1334,
    "schema_blocks": 1,
    "schema_types": [
@@ -1098,7 +1098,7 @@
    "url": "/news/construction-programme-review-what-an-independent-reviewer-checks-before-you-commit-to-dates",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 593,
+   "ttfb_ms": 501,
    "words": 1026,
    "schema_blocks": 1,
    "schema_types": [
@@ -1123,7 +1123,7 @@
    "url": "/news/construction-programme-updates-fortnightly-or-monthly-for-your-job",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 596,
+   "ttfb_ms": 482,
    "words": 1083,
    "schema_blocks": 1,
    "schema_types": [
@@ -1148,7 +1148,7 @@
    "url": "/news/cracking-victorias-direction-37-how-4d-visualisation-proves-construction-methodology-and-capacity-in-public-tenders",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 618,
+   "ttfb_ms": 516,
    "words": 1327,
    "schema_blocks": 1,
    "schema_types": [
@@ -1159,7 +1159,7 @@
    "internal_links": 12,
    "faqpage": false,
    "h1": 1,
-   "title_len": 120,
+   "title_len": 53,
    "meta_description_len": 138,
    "canonical": "https://feeldx.com/news/cracking-victorias-direction-37-how-4d-visualisation-proves-construction-methodology-and-capacity-in-public-tenders",
    "self_canonical": true,
@@ -1173,7 +1173,7 @@
    "url": "/news/de-risking-complex-aviation-infrastructure-using-4d-visual-methodology-to-plan-live-airside-and-landside-staging",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 662,
+   "ttfb_ms": 493,
    "words": 1554,
    "schema_blocks": 1,
    "schema_types": [
@@ -1184,7 +1184,7 @@
    "internal_links": 12,
    "faqpage": false,
    "h1": 1,
-   "title_len": 113,
+   "title_len": 53,
    "meta_description_len": 130,
    "canonical": "https://feeldx.com/news/de-risking-complex-aviation-infrastructure-using-4d-visual-methodology-to-plan-live-airside-and-landside-staging",
    "self_canonical": true,
@@ -1198,7 +1198,7 @@
    "url": "/news/delay-analysis-methods-match-the-method-to-the-records-you-have",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 874,
+   "ttfb_ms": 506,
    "words": 1627,
    "schema_blocks": 1,
    "schema_types": [
@@ -1223,7 +1223,7 @@
    "url": "/news/delay-notices-programme-evidence-to-send-on-time",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 970,
+   "ttfb_ms": 481,
    "words": 1572,
    "schema_blocks": 1,
    "schema_types": [
@@ -1248,7 +1248,7 @@
    "url": "/news/delayed-construction-programme-how-builders-recover-lost-time",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 639,
+   "ttfb_ms": 479,
    "words": 1270,
    "schema_blocks": 1,
    "schema_types": [
@@ -1273,7 +1273,7 @@
    "url": "/news/delivering-the-vertical-campus-coordinating-complex-education-projects-for-semester-one-deadlines",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 607,
+   "ttfb_ms": 472,
    "words": 1347,
    "schema_blocks": 1,
    "schema_types": [
@@ -1284,7 +1284,7 @@
    "internal_links": 12,
    "faqpage": false,
    "h1": 1,
-   "title_len": 98,
+   "title_len": 56,
    "meta_description_len": 151,
    "canonical": "https://feeldx.com/news/delivering-the-vertical-campus-coordinating-complex-education-projects-for-semester-one-deadlines",
    "self_canonical": true,
@@ -1298,7 +1298,7 @@
    "url": "/news/delving-into-construction-project-life-cycle-phases",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 765,
+   "ttfb_ms": 463,
    "words": 819,
    "schema_blocks": 1,
    "schema_types": [
@@ -1323,7 +1323,7 @@
    "url": "/news/demystifying-4d-bim-construction-planning-reinvented",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 659,
+   "ttfb_ms": 496,
    "words": 1761,
    "schema_blocks": 1,
    "schema_types": [
@@ -1348,7 +1348,7 @@
    "url": "/news/demystifying-project-control-services",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 721,
+   "ttfb_ms": 473,
    "words": 826,
    "schema_blocks": 1,
    "schema_types": [
@@ -1373,7 +1373,7 @@
    "url": "/news/design-programme-vs-construction-programme-in-dc-contracts",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 742,
+   "ttfb_ms": 473,
    "words": 975,
    "schema_blocks": 1,
    "schema_types": [
@@ -1398,7 +1398,7 @@
    "url": "/news/designing-for-dignity-the-nuances-of-sensory-design-in-dementia-friendly-environments",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 702,
+   "ttfb_ms": 470,
    "words": 862,
    "schema_blocks": 1,
    "schema_types": [
@@ -1409,7 +1409,7 @@
    "internal_links": 12,
    "faqpage": false,
    "h1": 1,
-   "title_len": 86,
+   "title_len": 55,
    "meta_description_len": 148,
    "canonical": "https://feeldx.com/news/designing-for-dignity-the-nuances-of-sensory-design-in-dementia-friendly-environments",
    "self_canonical": true,
@@ -1423,7 +1423,7 @@
    "url": "/news/early-contractor-involvement-eci-how-planning-reduces-risk",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 855,
+   "ttfb_ms": 484,
    "words": 997,
    "schema_blocks": 1,
    "schema_types": [
@@ -1448,7 +1448,7 @@
    "url": "/news/earned-value-in-construction-is-it-worth-it-for-builders",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 712,
+   "ttfb_ms": 467,
    "words": 1126,
    "schema_blocks": 1,
    "schema_types": [
@@ -1473,7 +1473,7 @@
    "url": "/news/enhancing-construction-project-control-with-technology-a-path-to-excellence",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 683,
+   "ttfb_ms": 464,
    "words": 1805,
    "schema_blocks": 1,
    "schema_types": [
@@ -1484,7 +1484,7 @@
    "internal_links": 12,
    "faqpage": false,
    "h1": 1,
-   "title_len": 76,
+   "title_len": 48,
    "meta_description_len": 155,
    "canonical": "https://feeldx.com/news/enhancing-construction-project-control-with-technology-a-path-to-excellence",
    "self_canonical": true,
@@ -1498,7 +1498,7 @@
    "url": "/news/enhancing-project-efficiency-with-4d-bim-modelling-services",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 645,
+   "ttfb_ms": 463,
    "words": 1177,
    "schema_blocks": 1,
    "schema_types": [
@@ -1523,7 +1523,7 @@
    "url": "/news/exploring-5d-bim-software-solutions",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 666,
+   "ttfb_ms": 482,
    "words": 985,
    "schema_blocks": 1,
    "schema_types": [
@@ -1548,7 +1548,7 @@
    "url": "/news/exploring-project-planning-scheduling-and-control-frameworks",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 761,
+   "ttfb_ms": 493,
    "words": 777,
    "schema_blocks": 1,
    "schema_types": [
@@ -1573,7 +1573,7 @@
    "url": "/news/exploring-render-services-what-to-look-for",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 1037,
+   "ttfb_ms": 475,
    "words": 911,
    "schema_blocks": 1,
    "schema_types": [
@@ -1598,7 +1598,7 @@
    "url": "/news/exploring-the-added-value-of-5d-bim-in-construction",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 721,
+   "ttfb_ms": 470,
    "words": 872,
    "schema_blocks": 1,
    "schema_types": [
@@ -1623,7 +1623,7 @@
    "url": "/news/exploring-the-benefits-of-3d-architectural-visualisation-services",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 1145,
+   "ttfb_ms": 479,
    "words": 895,
    "schema_blocks": 1,
    "schema_types": [
@@ -1648,7 +1648,7 @@
    "url": "/news/extension-of-time-claims-turn-your-programme-into-evidence",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 978,
+   "ttfb_ms": 473,
    "words": 1608,
    "schema_blocks": 1,
    "schema_types": [
@@ -1673,7 +1673,7 @@
    "url": "/news/float-in-a-construction-programme-who-owns-it",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 714,
+   "ttfb_ms": 477,
    "words": 1624,
    "schema_blocks": 1,
    "schema_types": [
@@ -1698,7 +1698,7 @@
    "url": "/news/future-proofing-australian-aged-care-facilities-integrating-bim-visualisation-with-adaptive-design-principles",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 654,
+   "ttfb_ms": 467,
    "words": 896,
    "schema_blocks": 1,
    "schema_types": [
@@ -1709,7 +1709,7 @@
    "internal_links": 12,
    "faqpage": false,
    "h1": 1,
-   "title_len": 110,
+   "title_len": 54,
    "meta_description_len": 149,
    "canonical": "https://feeldx.com/news/future-proofing-australian-aged-care-facilities-integrating-bim-visualisation-with-adaptive-design-principles",
    "self_canonical": true,
@@ -1723,7 +1723,7 @@
    "url": "/news/gc21-programme-requirements-for-nsw-government-work",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 738,
+   "ttfb_ms": 466,
    "words": 943,
    "schema_blocks": 1,
    "schema_types": [
@@ -1748,7 +1748,7 @@
    "url": "/news/hard-constraints-in-a-construction-programme-why-they-break-your-dates",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 654,
+   "ttfb_ms": 478,
    "words": 1374,
    "schema_blocks": 1,
    "schema_types": [
@@ -1773,7 +1773,7 @@
    "url": "/news/harnessing-5d-bim-services-for-efficient-project-control",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 658,
+   "ttfb_ms": 473,
    "words": 1219,
    "schema_blocks": 1,
    "schema_types": [
@@ -1798,7 +1798,7 @@
    "url": "/news/how-4d-bim-services-streamline-construction-projects",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 1008,
+   "ttfb_ms": 495,
    "words": 806,
    "schema_blocks": 1,
    "schema_types": [
@@ -1823,7 +1823,7 @@
    "url": "/news/how-5d-bim-modelling-services-in-australia-are-replacing-manual-quantity-takeoffs",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 728,
+   "ttfb_ms": 481,
    "words": 1030,
    "schema_blocks": 1,
    "schema_types": [
@@ -1834,7 +1834,7 @@
    "internal_links": 12,
    "faqpage": false,
    "h1": 1,
-   "title_len": 81,
+   "title_len": 56,
    "meta_description_len": 150,
    "canonical": "https://feeldx.com/news/how-5d-bim-modelling-services-in-australia-are-replacing-manual-quantity-takeoffs",
    "self_canonical": true,
@@ -1848,7 +1848,7 @@
    "url": "/news/how-architects-can-use-ai-powered-architectural-rendering-for-smarter-design-decisions",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 663,
+   "ttfb_ms": 526,
    "words": 1717,
    "schema_blocks": 1,
    "schema_types": [
@@ -1859,7 +1859,7 @@
    "internal_links": 12,
    "faqpage": false,
    "h1": 1,
-   "title_len": 86,
+   "title_len": 55,
    "meta_description_len": 155,
    "canonical": "https://feeldx.com/news/how-architects-can-use-ai-powered-architectural-rendering-for-smarter-design-decisions",
    "self_canonical": true,
@@ -1873,7 +1873,7 @@
    "url": "/news/how-feeldx-works-from-tender-documents-to-a-programme-you-can-defend",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 640,
+   "ttfb_ms": 569,
    "words": 1318,
    "schema_blocks": 1,
    "schema_types": [
@@ -1898,7 +1898,7 @@
    "url": "/news/how-high-fidelity-3d-architectural-renders-and-flythroughs-improve-pre-tender-planning",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 817,
+   "ttfb_ms": 523,
    "words": 874,
    "schema_blocks": 1,
    "schema_types": [
@@ -1909,7 +1909,7 @@
    "internal_links": 12,
    "faqpage": false,
    "h1": 1,
-   "title_len": 86,
+   "title_len": 59,
    "meta_description_len": 149,
    "canonical": "https://feeldx.com/news/how-high-fidelity-3d-architectural-renders-and-flythroughs-improve-pre-tender-planning",
    "self_canonical": true,
@@ -1923,7 +1923,7 @@
    "url": "/news/how-tier-2-builders-are-using-bim-to-compete-with-industry-giants",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 785,
+   "ttfb_ms": 488,
    "words": 1198,
    "schema_blocks": 1,
    "schema_types": [
@@ -1948,7 +1948,7 @@
    "url": "/news/how-to-choose-a-project-controls-consultant-in-australia",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 670,
+   "ttfb_ms": 475,
    "words": 1741,
    "schema_blocks": 1,
    "schema_types": [
@@ -1973,7 +1973,7 @@
    "url": "/news/how-to-write-a-construction-methodology-statement-for-a-tender",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 669,
+   "ttfb_ms": 471,
    "words": 951,
    "schema_blocks": 1,
    "schema_types": [
@@ -1998,7 +1998,7 @@
    "url": "/news/implementing-5d-bim-technology-for-project-success",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 921,
+   "ttfb_ms": 476,
    "words": 857,
    "schema_blocks": 1,
    "schema_types": [
@@ -2023,7 +2023,7 @@
    "url": "/news/implementing-project-controls-plans-for-success",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 706,
+   "ttfb_ms": 476,
    "words": 905,
    "schema_blocks": 1,
    "schema_types": [
@@ -2048,7 +2048,7 @@
    "url": "/news/in-house-vs-outsourced-project-controls-know-where-the-risk-sits",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 759,
+   "ttfb_ms": 470,
    "words": 2022,
    "schema_blocks": 1,
    "schema_types": [
@@ -2073,7 +2073,7 @@
    "url": "/news/integrating-technology-into-project-planning-and-control",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 662,
+   "ttfb_ms": 468,
    "words": 999,
    "schema_blocks": 1,
    "schema_types": [
@@ -2098,7 +2098,7 @@
    "url": "/news/leveraging-4d-bim-for-enhanced-construction-scheduling",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 675,
+   "ttfb_ms": 472,
    "words": 792,
    "schema_blocks": 1,
    "schema_types": [
@@ -2123,7 +2123,7 @@
    "url": "/news/long-lead-procurement-on-the-critical-path-protect-the-date-before-orders-slip",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 694,
+   "ttfb_ms": 493,
    "words": 1152,
    "schema_blocks": 1,
    "schema_types": [
@@ -2148,7 +2148,7 @@
    "url": "/news/look-ahead-programme-in-construction-keep-the-next-six-weeks-under-control",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 674,
+   "ttfb_ms": 558,
    "words": 1283,
    "schema_blocks": 1,
    "schema_types": [
@@ -2173,7 +2173,7 @@
    "url": "/news/managing-brownfield-healthcare-upgrades-integrating-basis-of-schedule-and-4d-staging-to-protect-live-operational-environments",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 629,
+   "ttfb_ms": 467,
    "words": 1507,
    "schema_blocks": 1,
    "schema_types": [
@@ -2184,7 +2184,7 @@
    "internal_links": 12,
    "faqpage": false,
    "h1": 1,
-   "title_len": 126,
+   "title_len": 55,
    "meta_description_len": 153,
    "canonical": "https://feeldx.com/news/managing-brownfield-healthcare-upgrades-integrating-basis-of-schedule-and-4d-staging-to-protect-live-operational-environments",
    "self_canonical": true,
@@ -2198,7 +2198,7 @@
    "url": "/news/master-planning-for-architects-balancing-creativity-with-feasibility",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 692,
+   "ttfb_ms": 480,
    "words": 761,
    "schema_blocks": 1,
    "schema_types": [
@@ -2209,7 +2209,7 @@
    "internal_links": 12,
    "faqpage": false,
    "h1": 1,
-   "title_len": 69,
+   "title_len": 57,
    "meta_description_len": 148,
    "canonical": "https://feeldx.com/news/master-planning-for-architects-balancing-creativity-with-feasibility",
    "self_canonical": true,
@@ -2223,7 +2223,7 @@
    "url": "/news/mastering-3d-model-rendering-techniques-a-comprehensive-guide",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 739,
+   "ttfb_ms": 466,
    "words": 875,
    "schema_blocks": 1,
    "schema_types": [
@@ -2248,7 +2248,7 @@
    "url": "/news/maximising-project-efficiency-with-advanced-modelling-and-rendering",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 591,
+   "ttfb_ms": 520,
    "words": 810,
    "schema_blocks": 1,
    "schema_types": [
@@ -2259,7 +2259,7 @@
    "internal_links": 12,
    "faqpage": false,
    "h1": 1,
-   "title_len": 67,
+   "title_len": 56,
    "meta_description_len": 155,
    "canonical": "https://feeldx.com/news/maximising-project-efficiency-with-advanced-modelling-and-rendering",
    "self_canonical": true,
@@ -2273,7 +2273,7 @@
    "url": "/news/microsoft-project-training-for-construction-teams-what-to-cover",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 679,
+   "ttfb_ms": 479,
    "words": 1029,
    "schema_blocks": 1,
    "schema_types": [
@@ -2298,7 +2298,7 @@
    "url": "/news/microsoft-project-vs-primavera-p6-for-builders-which-fits-your-jobs",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 613,
+   "ttfb_ms": 546,
    "words": 1129,
    "schema_blocks": 1,
    "schema_types": [
@@ -2323,7 +2323,7 @@
    "url": "/news/missile-factories-and-drone-facilities-australias-high-tech-defence-build-up",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 726,
+   "ttfb_ms": 603,
    "words": 1116,
    "schema_blocks": 1,
    "schema_types": [
@@ -2334,7 +2334,7 @@
    "internal_links": 12,
    "faqpage": false,
    "h1": 1,
-   "title_len": 78,
+   "title_len": 56,
    "meta_description_len": 154,
    "canonical": "https://feeldx.com/news/missile-factories-and-drone-facilities-australias-high-tech-defence-build-up",
    "self_canonical": true,
@@ -2348,7 +2348,7 @@
    "url": "/news/mitigating-industrial-manslaughter-risks-how-4d-bim-is-revolutionising-site-safety-protocols",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 660,
+   "ttfb_ms": 490,
    "words": 1304,
    "schema_blocks": 1,
    "schema_types": [
@@ -2359,7 +2359,7 @@
    "internal_links": 12,
    "faqpage": false,
    "h1": 1,
-   "title_len": 93,
+   "title_len": 52,
    "meta_description_len": 145,
    "canonical": "https://feeldx.com/news/mitigating-industrial-manslaughter-risks-how-4d-bim-is-revolutionising-site-safety-protocols",
    "self_canonical": true,
@@ -2373,7 +2373,7 @@
    "url": "/news/monthly-report-programme-section-what-builders-should-show-the-client",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 820,
+   "ttfb_ms": 471,
    "words": 1219,
    "schema_blocks": 1,
    "schema_types": [
@@ -2398,7 +2398,7 @@
    "url": "/news/navigating-regional-megaprojects-how-2d-smps-and-3d-logistics-visualisation-resolve-heavy-haulage-and-site-establishment-bottlenecks",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 692,
+   "ttfb_ms": 476,
    "words": 1531,
    "schema_blocks": 1,
    "schema_types": [
@@ -2409,7 +2409,7 @@
    "internal_links": 12,
    "faqpage": false,
    "h1": 1,
-   "title_len": 133,
+   "title_len": 53,
    "meta_description_len": 155,
    "canonical": "https://feeldx.com/news/navigating-regional-megaprojects-how-2d-smps-and-3d-logistics-visualisation-resolve-heavy-haulage-and-site-establishment-bottlenecks",
    "self_canonical": true,
@@ -2423,7 +2423,7 @@
    "url": "/news/navigating-the-complexities-of-construction-site-management-plans",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 674,
+   "ttfb_ms": 482,
    "words": 1446,
    "schema_blocks": 1,
    "schema_types": [
@@ -2448,7 +2448,7 @@
    "url": "/news/navigating-the-world-of-4d-construction-modelling",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 654,
+   "ttfb_ms": 481,
    "words": 988,
    "schema_blocks": 1,
    "schema_types": [
@@ -2473,7 +2473,7 @@
    "url": "/news/optimising-construction-project-planning-with-bim",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 675,
+   "ttfb_ms": 498,
    "words": 844,
    "schema_blocks": 1,
    "schema_types": [
@@ -2498,7 +2498,7 @@
    "url": "/news/outsourcing-4d-bim-in-australia-costs-benefits-and-implementation-strategies",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 604,
+   "ttfb_ms": 483,
    "words": 1100,
    "schema_blocks": 1,
    "schema_types": [
@@ -2509,7 +2509,7 @@
    "internal_links": 12,
    "faqpage": false,
    "h1": 1,
-   "title_len": 79,
+   "title_len": 60,
    "meta_description_len": 153,
    "canonical": "https://feeldx.com/news/outsourcing-4d-bim-in-australia-costs-benefits-and-implementation-strategies",
    "self_canonical": true,
@@ -2523,7 +2523,7 @@
    "url": "/news/outsourcing-digital-engineering-the-complete-guide-to-4d-and-5d-bim-services-in-australia",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 634,
+   "ttfb_ms": 475,
    "words": 2206,
    "schema_blocks": 1,
    "schema_types": [
@@ -2548,7 +2548,7 @@
    "url": "/news/planned-vs-actual-how-to-read-a-construction-programme-update",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 621,
+   "ttfb_ms": 507,
    "words": 997,
    "schema_blocks": 1,
    "schema_types": [
@@ -2573,7 +2573,7 @@
    "url": "/news/programme-logic-in-construction-finish-to-start-lags-and-constraints-explained",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 693,
+   "ttfb_ms": 509,
    "words": 1036,
    "schema_blocks": 1,
    "schema_types": [
@@ -2598,7 +2598,7 @@
    "url": "/news/programme-narrative-in-construction-what-clients-ask-for-and-why",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 715,
+   "ttfb_ms": 502,
    "words": 1256,
    "schema_blocks": 1,
    "schema_types": [
@@ -2623,7 +2623,7 @@
    "url": "/news/project-controls-for-council-and-government-clients-what-builders-must-show",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 660,
+   "ttfb_ms": 473,
    "words": 1182,
    "schema_blocks": 1,
    "schema_types": [
@@ -2648,7 +2648,7 @@
    "url": "/news/project-controls-for-developers-what-to-ask-your-builder",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 708,
+   "ttfb_ms": 497,
    "words": 889,
    "schema_blocks": 1,
    "schema_types": [
@@ -2673,7 +2673,7 @@
    "url": "/news/project-controls-kpis-for-builders-the-measures-that-flag-delay-before-the-date-moves",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 737,
+   "ttfb_ms": 485,
    "words": 1476,
    "schema_blocks": 1,
    "schema_types": [
@@ -2698,7 +2698,7 @@
    "url": "/news/project-controls-vs-project-management-who-owns-the-programme-on-your-job",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 675,
+   "ttfb_ms": 514,
    "words": 1059,
    "schema_blocks": 1,
    "schema_types": [
@@ -2723,7 +2723,7 @@
    "url": "/news/project-planning-for-the-construction-of-data-centres",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 657,
+   "ttfb_ms": 532,
    "words": 408,
    "schema_blocks": 1,
    "schema_types": [
@@ -2748,7 +2748,7 @@
    "url": "/news/remote-bases-and-outposts-strategic-planning-and-resilient-design-for-defence-infrastructure",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 631,
+   "ttfb_ms": 539,
    "words": 920,
    "schema_blocks": 1,
    "schema_types": [
@@ -2759,7 +2759,7 @@
    "internal_links": 12,
    "faqpage": false,
    "h1": 1,
-   "title_len": 93,
+   "title_len": 60,
    "meta_description_len": 153,
    "canonical": "https://feeldx.com/news/remote-bases-and-outposts-strategic-planning-and-resilient-design-for-defence-infrastructure",
    "self_canonical": true,
@@ -2773,7 +2773,7 @@
    "url": "/news/resource-levelling-a-construction-programme-smooth-the-peaks-keep-the-date",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 720,
+   "ttfb_ms": 504,
    "words": 1552,
    "schema_blocks": 1,
    "schema_types": [
@@ -2798,7 +2798,7 @@
    "url": "/news/resource-load-histogram-prove-your-tender-programme-is-buildable",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 678,
+   "ttfb_ms": 566,
    "words": 1530,
    "schema_blocks": 1,
    "schema_types": [
@@ -2823,7 +2823,7 @@
    "url": "/news/schedule-risk-analysis-for-builders-how-to-read-the-odds-behind-your-date",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 654,
+   "ttfb_ms": 541,
    "words": 1194,
    "schema_blocks": 1,
    "schema_types": [
@@ -2848,7 +2848,7 @@
    "url": "/news/securing-construction-finance-in-2026-how-5d-bim-cost-certainty-satisfies-tier-1-lenders",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 640,
+   "ttfb_ms": 485,
    "words": 1923,
    "schema_blocks": 1,
    "schema_types": [
@@ -2859,7 +2859,7 @@
    "internal_links": 12,
    "faqpage": false,
    "h1": 1,
-   "title_len": 89,
+   "title_len": 55,
    "meta_description_len": 100,
    "canonical": "https://feeldx.com/news/securing-construction-finance-in-2026-how-5d-bim-cost-certainty-satisfies-tier-1-lenders",
    "self_canonical": true,
@@ -2873,7 +2873,7 @@
    "url": "/news/smart-training-ranges-modernising-adf-training-areas-with-4d-simulation",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 626,
+   "ttfb_ms": 483,
    "words": 931,
    "schema_blocks": 1,
    "schema_types": [
@@ -2884,7 +2884,7 @@
    "internal_links": 12,
    "faqpage": false,
    "h1": 1,
-   "title_len": 72,
+   "title_len": 59,
    "meta_description_len": 146,
    "canonical": "https://feeldx.com/news/smart-training-ranges-modernising-adf-training-areas-with-4d-simulation",
    "self_canonical": true,
@@ -2898,7 +2898,7 @@
    "url": "/news/subcontractor-programme-integration-how-builders-keep-the-master-programme-in-control",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 670,
+   "ttfb_ms": 527,
    "words": 1168,
    "schema_blocks": 1,
    "schema_types": [
@@ -2923,7 +2923,7 @@
    "url": "/news/tender-evaluation-criteria-how-builders-win-the-non-price-points",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 654,
+   "ttfb_ms": 524,
    "words": 923,
    "schema_blocks": 1,
    "schema_types": [
@@ -2948,7 +2948,7 @@
    "url": "/news/tender-programme-vs-contract-programme-what-changes-after-award",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 686,
+   "ttfb_ms": 530,
    "words": 2091,
    "schema_blocks": 1,
    "schema_types": [
@@ -2973,7 +2973,7 @@
    "url": "/news/tender-programme-what-assessors-check-and-why-builders-lose-points",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 769,
+   "ttfb_ms": 485,
    "words": 1475,
    "schema_blocks": 1,
    "schema_types": [
@@ -2998,7 +2998,7 @@
    "url": "/news/tender-qualifications-and-programme-assumptions-what-to-state-before-you-submit",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 763,
+   "ttfb_ms": 480,
    "words": 1095,
    "schema_blocks": 1,
    "schema_types": [
@@ -3023,7 +3023,7 @@
    "url": "/news/the-71b-olympic-sprint-winning-complex-qld-government-tenders-with-4d-bim",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 691,
+   "ttfb_ms": 494,
    "words": 1417,
    "schema_blocks": 1,
    "schema_types": [
@@ -3048,7 +3048,7 @@
    "url": "/news/the-art-of-rendering-a-3d-model",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 690,
+   "ttfb_ms": 468,
    "words": 1020,
    "schema_blocks": 1,
    "schema_types": [
@@ -3073,7 +3073,7 @@
    "url": "/news/the-aukus-infrastructure-surge-using-4d-sequencing-to-win-high-security-defence-tenders-in-wa-and-sa",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 667,
+   "ttfb_ms": 480,
    "words": 2374,
    "schema_blocks": 1,
    "schema_types": [
@@ -3084,7 +3084,7 @@
    "internal_links": 13,
    "faqpage": false,
    "h1": 1,
-   "title_len": 101,
+   "title_len": 55,
    "meta_description_len": 144,
    "canonical": "https://feeldx.com/news/the-aukus-infrastructure-surge-using-4d-sequencing-to-win-high-security-defence-tenders-in-wa-and-sa",
    "self_canonical": true,
@@ -3098,7 +3098,7 @@
    "url": "/news/the-complete-guide-to-5d-bim-modelling-in-australia-costs-implementation-and-roi",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 580,
+   "ttfb_ms": 479,
    "words": 1132,
    "schema_blocks": 1,
    "schema_types": [
@@ -3109,7 +3109,7 @@
    "internal_links": 12,
    "faqpage": false,
    "h1": 1,
-   "title_len": 83,
+   "title_len": 53,
    "meta_description_len": 160,
    "canonical": "https://feeldx.com/news/the-complete-guide-to-5d-bim-modelling-in-australia-costs-implementation-and-roi",
    "self_canonical": true,
@@ -3123,7 +3123,7 @@
    "url": "/news/the-critical-role-of-project-controls-manager-in-construction",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 601,
+   "ttfb_ms": 470,
    "words": 1222,
    "schema_blocks": 1,
    "schema_types": [
@@ -3148,7 +3148,7 @@
    "url": "/news/the-evolution-of-3d-architectural-visualisation",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 602,
+   "ttfb_ms": 483,
    "words": 1758,
    "schema_blocks": 1,
    "schema_types": [
@@ -3173,7 +3173,7 @@
    "url": "/news/the-impact-of-bim-4d-modelling-services-on-project-management",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 639,
+   "ttfb_ms": 492,
    "words": 900,
    "schema_blocks": 1,
    "schema_types": [
@@ -3198,7 +3198,7 @@
    "url": "/news/the-intersection-of-bim-and-construction-project-management",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 610,
+   "ttfb_ms": 474,
    "words": 1164,
    "schema_blocks": 1,
    "schema_types": [
@@ -3223,7 +3223,7 @@
    "url": "/news/the-new-role-of-the-digital-project-controller-in-australian-construction",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 633,
+   "ttfb_ms": 477,
    "words": 2328,
    "schema_blocks": 1,
    "schema_types": [
@@ -3234,7 +3234,7 @@
    "internal_links": 12,
    "faqpage": false,
    "h1": 1,
-   "title_len": 73,
+   "title_len": 57,
    "meta_description_len": 150,
    "canonical": "https://feeldx.com/news/the-new-role-of-the-digital-project-controller-in-australian-construction",
    "self_canonical": true,
@@ -3248,7 +3248,7 @@
    "url": "/news/the-power-of-bim-4d-planning-in-construction-projects",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 590,
+   "ttfb_ms": 491,
    "words": 1197,
    "schema_blocks": 1,
    "schema_types": [
@@ -3273,7 +3273,7 @@
    "url": "/news/the-rise-of-ai-driven-bim-what-it-means-for-project-planning-in-australia",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 679,
+   "ttfb_ms": 470,
    "words": 2098,
    "schema_blocks": 1,
    "schema_types": [
@@ -3284,7 +3284,7 @@
    "internal_links": 12,
    "faqpage": false,
    "h1": 1,
-   "title_len": 74,
+   "title_len": 58,
    "meta_description_len": 152,
    "canonical": "https://feeldx.com/news/the-rise-of-ai-driven-bim-what-it-means-for-project-planning-in-australia",
    "self_canonical": true,
@@ -3298,7 +3298,7 @@
    "url": "/news/the-role-of-4d-simulation-in-bim-projects",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 637,
+   "ttfb_ms": 484,
    "words": 1020,
    "schema_blocks": 1,
    "schema_types": [
@@ -3323,7 +3323,7 @@
    "url": "/news/the-role-of-digital-twin-technology-in-modern-architecture",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 734,
+   "ttfb_ms": 470,
    "words": 898,
    "schema_blocks": 1,
    "schema_types": [
@@ -3348,7 +3348,7 @@
    "url": "/news/the-role-of-project-control-specialists-in-complex-projects",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 744,
+   "ttfb_ms": 491,
    "words": 1164,
    "schema_blocks": 1,
    "schema_types": [
@@ -3373,7 +3373,7 @@
    "url": "/news/tips-for-high-quality-3d-model-rendering",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 676,
+   "ttfb_ms": 481,
    "words": 954,
    "schema_blocks": 1,
    "schema_types": [
@@ -3398,7 +3398,7 @@
    "url": "/news/understanding-the-components-of-a-project-control-plan",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 626,
+   "ttfb_ms": 494,
    "words": 1319,
    "schema_blocks": 1,
    "schema_types": [
@@ -3423,7 +3423,7 @@
    "url": "/news/understanding-the-importance-of-project-control-specialists",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 650,
+   "ttfb_ms": 471,
    "words": 814,
    "schema_blocks": 1,
    "schema_types": [
@@ -3448,7 +3448,7 @@
    "url": "/news/understanding-the-process-of-3d-modelling-rendering",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 689,
+   "ttfb_ms": 483,
    "words": 794,
    "schema_blocks": 1,
    "schema_types": [
@@ -3473,7 +3473,7 @@
    "url": "/news/unravelling-the-benefits-of-architectural-visualisations",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 706,
+   "ttfb_ms": 473,
    "words": 1167,
    "schema_blocks": 1,
    "schema_types": [
@@ -3498,7 +3498,7 @@
    "url": "/news/unveiling-the-magic-of-3d-visualisations",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 585,
+   "ttfb_ms": 501,
    "words": 818,
    "schema_blocks": 1,
    "schema_types": [
@@ -3523,7 +3523,7 @@
    "url": "/news/use-of-4d-methodology-in-construction-industry",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 589,
+   "ttfb_ms": 482,
    "words": 398,
    "schema_blocks": 1,
    "schema_types": [
@@ -3548,7 +3548,7 @@
    "url": "/news/using-3d-flythroughs-and-4d-sequencing-to-win-defence-tenders-and-engage-stakeholders",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 720,
+   "ttfb_ms": 482,
    "words": 1063,
    "schema_blocks": 1,
    "schema_types": [
@@ -3559,7 +3559,7 @@
    "internal_links": 13,
    "faqpage": false,
    "h1": 1,
-   "title_len": 90,
+   "title_len": 52,
    "meta_description_len": 145,
    "canonical": "https://feeldx.com/news/using-3d-flythroughs-and-4d-sequencing-to-win-defence-tenders-and-engage-stakeholders",
    "self_canonical": true,
@@ -3573,7 +3573,7 @@
    "url": "/news/variations-and-the-construction-programme-show-the-time-impact-before-you-price-it",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 690,
+   "ttfb_ms": 480,
    "words": 1042,
    "schema_blocks": 1,
    "schema_types": [
@@ -3598,7 +3598,7 @@
    "url": "/news/vetting-4d-bim-companies-in-melbourne-a-2026-buyers-guide-for-victorian-builders",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 716,
+   "ttfb_ms": 521,
    "words": 2802,
    "schema_blocks": 1,
    "schema_types": [
@@ -3609,7 +3609,7 @@
    "internal_links": 13,
    "faqpage": false,
    "h1": 1,
-   "title_len": 82,
+   "title_len": 55,
    "meta_description_len": 153,
    "canonical": "https://feeldx.com/news/vetting-4d-bim-companies-in-melbourne-a-2026-buyers-guide-for-victorian-builders",
    "self_canonical": true,
@@ -3623,7 +3623,7 @@
    "url": "/news/vetting-bim-companies-in-perth-4d-logistics-for-wa-mining-and-infrastructure-projects",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 950,
+   "ttfb_ms": 469,
    "words": 2175,
    "schema_blocks": 1,
    "schema_types": [
@@ -3634,7 +3634,7 @@
    "internal_links": 13,
    "faqpage": false,
    "h1": 1,
-   "title_len": 86,
+   "title_len": 59,
    "meta_description_len": 138,
    "canonical": "https://feeldx.com/news/vetting-bim-companies-in-perth-4d-logistics-for-wa-mining-and-infrastructure-projects",
    "self_canonical": true,
@@ -3648,7 +3648,7 @@
    "url": "/news/visual-risk-planning-for-explosive-ordnance-and-munitions-storage-facilities",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 684,
+   "ttfb_ms": 469,
    "words": 1153,
    "schema_blocks": 1,
    "schema_types": [
@@ -3659,7 +3659,7 @@
    "internal_links": 12,
    "faqpage": false,
    "h1": 1,
-   "title_len": 76,
+   "title_len": 60,
    "meta_description_len": 152,
    "canonical": "https://feeldx.com/news/visual-risk-planning-for-explosive-ordnance-and-munitions-storage-facilities",
    "self_canonical": true,
@@ -3673,7 +3673,7 @@
    "url": "/news/visualising-infrastructure-how-4d-bim-is-changing-road-and-rail-construction-in-australia",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 670,
+   "ttfb_ms": 487,
    "words": 1372,
    "schema_blocks": 1,
    "schema_types": [
@@ -3684,7 +3684,7 @@
    "internal_links": 12,
    "faqpage": false,
    "h1": 1,
-   "title_len": 90,
+   "title_len": 58,
    "meta_description_len": 141,
    "canonical": "https://feeldx.com/news/visualising-infrastructure-how-4d-bim-is-changing-road-and-rail-construction-in-australia",
    "self_canonical": true,
@@ -3698,7 +3698,7 @@
    "url": "/news/why-6-out-of-10-construction-projects-face-delays-and-how-builders-can-overcome-them",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 838,
+   "ttfb_ms": 488,
    "words": 888,
    "schema_blocks": 1,
    "schema_types": [
@@ -3709,7 +3709,7 @@
    "internal_links": 12,
    "faqpage": false,
    "h1": 1,
-   "title_len": 86,
+   "title_len": 51,
    "meta_description_len": 121,
    "canonical": "https://feeldx.com/news/why-6-out-of-10-construction-projects-face-delays-and-how-builders-can-overcome-them",
    "self_canonical": true,
@@ -3723,7 +3723,7 @@
    "url": "/news/why-outsourcing-4d-bim-services-is-cost-effective",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 764,
+   "ttfb_ms": 493,
    "words": 1301,
    "schema_blocks": 1,
    "schema_types": [
@@ -3748,7 +3748,7 @@
    "url": "/news/work-breakdown-structure-in-construction-get-it-right-before-the-detail",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 920,
+   "ttfb_ms": 510,
    "words": 1423,
    "schema_blocks": 1,
    "schema_types": [
@@ -3773,7 +3773,7 @@
    "url": "/news/working-calendars-rdos-and-public-holidays-in-a-construction-programme",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 751,
+   "ttfb_ms": 479,
    "words": 1220,
    "schema_blocks": 1,
    "schema_types": [
@@ -3798,7 +3798,7 @@
    "url": "/our-work",
    "group": "core",
    "status": 200,
-   "ttfb_ms": 812,
+   "ttfb_ms": 499,
    "words": 319,
    "schema_blocks": 1,
    "schema_types": [
@@ -3809,7 +3809,7 @@
    "internal_links": 14,
    "faqpage": false,
    "h1": 1,
-   "title_len": 84,
+   "title_len": 60,
    "meta_description_len": 151,
    "canonical": "https://feeldx.com/our-work",
    "self_canonical": true,
@@ -3823,7 +3823,7 @@
    "url": "/privacy-policy",
    "group": "core",
    "status": 200,
-   "ttfb_ms": 688,
+   "ttfb_ms": 504,
    "words": 965,
    "schema_blocks": 1,
    "schema_types": [
@@ -3835,7 +3835,7 @@
    "faqpage": false,
    "h1": 0,
    "title_len": 14,
-   "meta_description_len": 0,
+   "meta_description_len": 151,
    "canonical": "https://feeldx.com/privacy-policy",
    "self_canonical": true,
    "heading_skip": true,
@@ -3848,7 +3848,7 @@
    "url": "/project-control",
    "group": "core",
    "status": 200,
-   "ttfb_ms": 785,
+   "ttfb_ms": 509,
    "words": 796,
    "schema_blocks": 1,
    "schema_types": [
@@ -3873,7 +3873,7 @@
    "url": "/services",
    "group": "core",
    "status": 200,
-   "ttfb_ms": 790,
+   "ttfb_ms": 482,
    "words": 1386,
    "schema_blocks": 1,
    "schema_types": [
@@ -3884,7 +3884,7 @@
    "internal_links": 14,
    "faqpage": false,
    "h1": 1,
-   "title_len": 82,
+   "title_len": 54,
    "meta_description_len": 150,
    "canonical": "https://feeldx.com/services",
    "self_canonical": true,
@@ -3898,7 +3898,7 @@
    "url": "/studio",
    "group": "core",
    "status": 200,
-   "ttfb_ms": 680,
+   "ttfb_ms": 501,
    "words": 701,
    "schema_blocks": 1,
    "schema_types": [
@@ -3923,7 +3923,7 @@
    "url": "/studio/brighton-grammar-school",
    "group": "core",
    "status": 200,
-   "ttfb_ms": 675,
+   "ttfb_ms": 499,
    "words": 245,
    "schema_blocks": 1,
    "schema_types": [
@@ -3934,8 +3934,8 @@
    "internal_links": 14,
    "faqpage": false,
    "h1": 1,
-   "title_len": 23,
-   "meta_description_len": 0,
+   "title_len": 54,
+   "meta_description_len": 148,
    "canonical": "https://feeldx.com/studio/brighton-grammar-school",
    "self_canonical": true,
    "heading_skip": true,
@@ -3948,7 +3948,7 @@
    "url": "/studio/cdu-blue-8-centre-for-better-health-futures",
    "group": "core",
    "status": 200,
-   "ttfb_ms": 618,
+   "ttfb_ms": 472,
    "words": 263,
    "schema_blocks": 1,
    "schema_types": [
@@ -3959,8 +3959,8 @@
    "internal_links": 14,
    "faqpage": false,
    "h1": 1,
-   "title_len": 43,
-   "meta_description_len": 0,
+   "title_len": 52,
+   "meta_description_len": 142,
    "canonical": "https://feeldx.com/studio/cdu-blue-8-centre-for-better-health-futures",
    "self_canonical": true,
    "heading_skip": true,
@@ -3973,7 +3973,7 @@
    "url": "/studio/fogo-food-organics-and-garden-organics-newcastle",
    "group": "core",
    "status": 200,
-   "ttfb_ms": 612,
+   "ttfb_ms": 484,
    "words": 246,
    "schema_blocks": 1,
    "schema_types": [
@@ -3984,8 +3984,8 @@
    "internal_links": 13,
    "faqpage": false,
    "h1": 1,
-   "title_len": 50,
-   "meta_description_len": 0,
+   "title_len": 48,
+   "meta_description_len": 145,
    "canonical": "https://feeldx.com/studio/fogo-food-organics-and-garden-organics-newcastle",
    "self_canonical": true,
    "heading_skip": true,
@@ -3998,7 +3998,7 @@
    "url": "/studio/material-recovery-facility-mrf-newcastle",
    "group": "core",
    "status": 200,
-   "ttfb_ms": 684,
+   "ttfb_ms": 475,
    "words": 226,
    "schema_blocks": 1,
    "schema_types": [
@@ -4009,8 +4009,8 @@
    "internal_links": 12,
    "faqpage": false,
    "h1": 1,
-   "title_len": 42,
-   "meta_description_len": 0,
+   "title_len": 51,
+   "meta_description_len": 146,
    "canonical": "https://feeldx.com/studio/material-recovery-facility-mrf-newcastle",
    "self_canonical": true,
    "heading_skip": true,
@@ -4023,7 +4023,7 @@
    "url": "/studio/simplot-bathurst",
    "group": "core",
    "status": 200,
-   "ttfb_ms": 684,
+   "ttfb_ms": 499,
    "words": 266,
    "schema_blocks": 1,
    "schema_types": [
@@ -4034,8 +4034,8 @@
    "internal_links": 14,
    "faqpage": false,
    "h1": 1,
-   "title_len": 16,
-   "meta_description_len": 0,
+   "title_len": 57,
+   "meta_description_len": 147,
    "canonical": "https://feeldx.com/studio/simplot-bathurst",
    "self_canonical": true,
    "heading_skip": true,
@@ -4048,7 +4048,7 @@
    "url": "/studio/university-of-newcastle-central-coast-campus-uon",
    "group": "core",
    "status": 200,
-   "ttfb_ms": 681,
+   "ttfb_ms": 468,
    "words": 267,
    "schema_blocks": 1,
    "schema_types": [
@@ -4059,8 +4059,8 @@
    "internal_links": 14,
    "faqpage": false,
    "h1": 1,
-   "title_len": 50,
-   "meta_description_len": 0,
+   "title_len": 55,
+   "meta_description_len": 146,
    "canonical": "https://feeldx.com/studio/university-of-newcastle-central-coast-campus-uon",
    "self_canonical": true,
    "heading_skip": true,
@@ -4073,7 +4073,7 @@
    "url": "/technology",
    "group": "core",
    "status": 200,
-   "ttfb_ms": 657,
+   "ttfb_ms": 491,
    "words": 796,
    "schema_blocks": 1,
    "schema_types": [
@@ -4084,7 +4084,7 @@
    "internal_links": 14,
    "faqpage": false,
    "h1": 1,
-   "title_len": 79,
+   "title_len": 55,
    "meta_description_len": 141,
    "canonical": "https://feeldx.com/technology",
    "self_canonical": true,
@@ -4096,37 +4096,24 @@
   }
  ],
  "commentary": {
-  "vi": "Điểm sức khoẻ FeelDX giảm từ 83 xuống 77, chủ yếu vì hiệu năng rơi từ 78 xuống 55 và TTFB tăng từ 642 lên 709 ms. Trang /faq vẫn trả 404 và còn 3.140 ảnh thiếu alt. Dữ liệu có cấu trúc dừng ở 60 điểm.",
-  "en": "FeelDX health fell from 83 to 77, mainly because performance dropped from 78 to 55 and TTFB rose from 642 to 709 ms. /faq still returns 404 and 3,140 images lack alt text. Structured data is stuck at 60.",
-  "by": "Claude (Mac)",
-  "rating": "bad",
-  "verdict_vi": "Website FeelDX đi xuống rõ do tốc độ, cần xử lý hiệu năng ngay.",
-  "verdict_en": "The FeelDX site is clearly declining due to speed and needs performance work now.",
-  "actions_vi": [
-   "Kiểm tra hosting/cache để đưa TTFB từ 709 ms về dưới 500 ms",
-   "Sửa hoặc redirect trang /faq đang 404",
-   "Thêm alt cho 3.140 ảnh và bổ sung schema để nâng điểm structured data 60"
-  ],
-  "actions_en": [
-   "Check hosting/caching to bring TTFB from 709 ms under 500 ms",
-   "Fix or redirect the 404 /faq page",
-   "Add alt text to the 3,140 images and add schema to lift structured data from 60"
-  ]
+  "vi": "health 83 → 85; ttfb_mean 641.5 → 492.2; pages_crawled 153 → 153; words_total 177270 → 177270; orphans 0; thin_pages 7; images_without_alt 3140.",
+  "en": "health 83 → 85; ttfb_mean 641.5 → 492.2; pages_crawled 153 → 153; words_total 177270 → 177270; orphans 0; thin_pages 7; images_without_alt 3140.",
+  "by": "template"
  },
  "commentary_input": {
   "report": "Website technical SEO audit",
   "summary": {
    "today": {
     "date": "2026-12-04",
-    "health": 77,
+    "health": 85,
     "sub_scores": {
      "crawlability": 98,
-     "performance": 55,
+     "performance": 85,
      "structured_data": 60,
-     "onpage": 80,
+     "onpage": 81,
      "content": 98
     },
-    "ttfb_mean": 709.4,
+    "ttfb_mean": 492.2,
     "pages_crawled": 153,
     "words_total": 177270,
     "non_200": [
@@ -4157,5 +4144,5 @@
    }
   }
  },
- "score_rationale": "FeelDX health fell from 83 to 77, mainly because performance dropped from 78 to 55 and TTFB rose from 642 to 709 ms. /faq still returns 404 and 3,140 images lack alt text. Structured data is stuck at 60."
+ "score_rationale": "health 83 → 85; ttfb_mean 641.5 → 492.2; pages_crawled 153 → 153; words_total 177270 → 177270; orphans 0; thin_pages 7; images_without_alt 3140."
 }

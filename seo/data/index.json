@@ -124,8 +124,8 @@
    "date": "2026-12-04",
    "data": "data/2026-12-04.json",
    "report": "archive/2026-12-04.html",
-   "label_vi": "Hiển thị tăng, key events giảm còn 7",
-   "label_en": "Impressions up, key events down to 7"
+   "label_vi": "GSC 93 click, 9,865 hiển thị · GA4 1076 session",
+   "label_en": "GSC 93 clicks, 9,865 impressions · GA4 1076 sessions"
   }
  ],
  "latest": "2026-12-04"

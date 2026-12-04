@@ -7,26 +7,26 @@
   "ga4": "2026-11-06 → 2026-12-03"
  },
  "gsc_28d": {
-  "clicks": 86,
-  "impressions": 9407,
+  "clicks": 93,
+  "impressions": 9865,
   "ctr_pct": 0.9,
-  "avg_position": 23.3,
-  "queries_with_impressions": 627,
-  "brand_clicks": 36,
-  "brand_clicks_share_pct": 41.9,
+  "avg_position": 23.2,
+  "queries_with_impressions": 665,
+  "brand_clicks": 40,
+  "brand_clicks_share_pct": 43.0,
   "clicked_queries": [
    {
     "q": "feeldx",
-    "clicks": 27,
-    "impressions": 75,
-    "ctr_pct": 36.0,
+    "clicks": 28,
+    "impressions": 76,
+    "ctr_pct": 36.84,
     "position": 1.0
    },
    {
     "q": "feeldx pty ltd",
-    "clicks": 8,
-    "impressions": 23,
-    "ctr_pct": 34.78,
+    "clicks": 11,
+    "impressions": 26,
+    "ctr_pct": 42.31,
     "position": 1
    },
    {
@@ -39,15 +39,15 @@
    {
     "q": "basis of schedule",
     "clicks": 1,
-    "impressions": 27,
-    "ctr_pct": 3.7,
-    "position": 5.6
+    "impressions": 32,
+    "ctr_pct": 3.12,
+    "position": 4.8
    },
    {
     "q": "feel dx",
     "clicks": 1,
-    "impressions": 12,
-    "ctr_pct": 8.33,
+    "impressions": 13,
+    "ctr_pct": 7.69,
     "position": 1
    },
    {
@@ -60,53 +60,53 @@
    {
     "q": "window analysis delay method",
     "clicks": 1,
-    "impressions": 3,
-    "ctr_pct": 33.33,
-    "position": 6.7
+    "impressions": 5,
+    "ctr_pct": 20.0,
+    "position": 7.2
    }
   ],
   "top_queries": [
    {
     "q": "3d rendering",
     "clicks": 0,
-    "impressions": 290,
+    "impressions": 293,
     "ctr_pct": 0,
-    "position": 39.9
+    "position": 39.7
    },
    {
     "q": "4d coordination hyperscale construction",
     "clicks": 0,
-    "impressions": 228,
+    "impressions": 230,
     "ctr_pct": 0,
-    "position": 53.7
+    "position": 53.8
    },
    {
     "q": "defense bim software",
     "clicks": 0,
-    "impressions": 165,
+    "impressions": 177,
     "ctr_pct": 0,
-    "position": 54.3
+    "position": 55.4
    },
    {
     "q": "5d bim",
     "clicks": 0,
-    "impressions": 136,
+    "impressions": 139,
     "ctr_pct": 0,
-    "position": 40.1
+    "position": 40.8
    },
    {
     "q": "3d model rendering",
     "clicks": 0,
-    "impressions": 130,
+    "impressions": 132,
     "ctr_pct": 0,
-    "position": 25.6
+    "position": 25.3
    },
    {
     "q": "military construction bim software",
     "clicks": 0,
-    "impressions": 106,
+    "impressions": 108,
     "ctr_pct": 0,
-    "position": 53.7
+    "position": 54.2
    },
    {
     "q": "3d render",
@@ -118,65 +118,72 @@
    {
     "q": "construction project control",
     "clicks": 0,
-    "impressions": 78,
+    "impressions": 81,
     "ctr_pct": 0,
-    "position": 52.7
+    "position": 53.5
    },
    {
     "q": "feeldx",
-    "clicks": 27,
-    "impressions": 75,
-    "ctr_pct": 36.0,
+    "clicks": 28,
+    "impressions": 76,
+    "ctr_pct": 36.84,
     "position": 1.0
    },
    {
     "q": "5d bim software",
     "clicks": 0,
-    "impressions": 72,
+    "impressions": 76,
     "ctr_pct": 0,
     "position": 20.4
    },
    {
-    "q": "bim 5d",
-    "clicks": 0,
-    "impressions": 70,
-    "ctr_pct": 0,
-    "position": 36.5
-   },
-   {
     "q": "4d bim",
     "clicks": 0,
-    "impressions": 69,
+    "impressions": 73,
     "ctr_pct": 0,
-    "position": 41.3
+    "position": 42.5
+   },
+   {
+    "q": "bim 5d",
+    "clicks": 0,
+    "impressions": 72,
+    "ctr_pct": 0,
+    "position": 36.9
    },
    {
     "q": "gc21",
     "clicks": 0,
-    "impressions": 62,
+    "impressions": 67,
     "ctr_pct": 0,
-    "position": 7.0
-   },
-   {
-    "q": "project control",
-    "clicks": 0,
-    "impressions": 60,
-    "ctr_pct": 0,
-    "position": 54.5
+    "position": 7.1
    },
    {
     "q": "4d tender animation",
     "clicks": 0,
-    "impressions": 59,
+    "impressions": 62,
     "ctr_pct": 0,
-    "position": 31.6
+    "position": 31.4
    },
    {
     "q": "defense bim validation",
     "clicks": 0,
-    "impressions": 59,
+    "impressions": 61,
     "ctr_pct": 0,
-    "position": 50
+    "position": 51.2
+   },
+   {
+    "q": "project control",
+    "clicks": 0,
+    "impressions": 61,
+    "ctr_pct": 0,
+    "position": 54.7
+   },
+   {
+    "q": "bim 5d software",
+    "clicks": 0,
+    "impressions": 57,
+    "ctr_pct": 0,
+    "position": 20.0
    },
    {
     "q": "what is high-fidelity 3d rendering",
@@ -186,25 +193,32 @@
     "position": 4.9
    },
    {
-    "q": "bim 5d software",
-    "clicks": 0,
-    "impressions": 55,
-    "ctr_pct": 0,
-    "position": 20.1
-   },
-   {
     "q": "5d bim services",
     "clicks": 0,
-    "impressions": 53,
+    "impressions": 54,
     "ctr_pct": 0,
-    "position": 59.6
+    "position": 60.1
    },
    {
     "q": "gc21 contract",
     "clicks": 0,
-    "impressions": 51,
+    "impressions": 54,
     "ctr_pct": 0,
-    "position": 9.3
+    "position": 9.4
+   },
+   {
+    "q": "3d rendering optimal 3d",
+    "clicks": 0,
+    "impressions": 49,
+    "ctr_pct": 0,
+    "position": 8.8
+   },
+   {
+    "q": "construction project controls",
+    "clicks": 0,
+    "impressions": 48,
+    "ctr_pct": 0,
+    "position": 50.6
    },
    {
     "q": "apa itu pcm dalam proyek",
@@ -214,75 +228,68 @@
     "position": 10.1
    },
    {
-    "q": "3d rendering optimal 3d",
-    "clicks": 0,
-    "impressions": 46,
-    "ctr_pct": 0,
-    "position": 8.8
-   },
-   {
-    "q": "construction project controls",
-    "clicks": 0,
-    "impressions": 46,
-    "ctr_pct": 0,
-    "position": 50.3
-   },
-   {
     "q": "project control plan",
     "clicks": 0,
-    "impressions": 46,
+    "impressions": 47,
     "ctr_pct": 0,
-    "position": 26.6
+    "position": 27.7
    },
    {
-    "q": "3d rendering techniques",
+    "q": "project controls",
     "clicks": 0,
-    "impressions": 44,
+    "impressions": 47,
     "ctr_pct": 0,
-    "position": 27.1
+    "position": 51.5
    }
   ],
   "top_pages": [
    {
     "page": "/",
-    "clicks": 53,
-    "impressions": 381,
-    "ctr_pct": 13.91,
-    "position": 6.0
+    "clicks": 57,
+    "impressions": 392,
+    "ctr_pct": 14.54,
+    "position": 5.9
    },
    {
     "page": "/about-us",
     "clicks": 5,
-    "impressions": 187,
-    "ctr_pct": 2.67,
-    "position": 2.7
+    "impressions": 194,
+    "ctr_pct": 2.58,
+    "position": 2.6
    },
    {
     "page": "/news/baseline-vs-current-programme-how-builders-manage-change-without-losing-the-evidence",
     "clicks": 4,
-    "impressions": 363,
-    "ctr_pct": 1.1,
+    "impressions": 386,
+    "ctr_pct": 1.04,
     "position": 5.2
    },
    {
     "page": "/news/the-art-of-rendering-a-3d-model",
     "clicks": 3,
-    "impressions": 1387,
-    "ctr_pct": 0.22,
-    "position": 27.2
+    "impressions": 1413,
+    "ctr_pct": 0.21,
+    "position": 26.9
    },
    {
     "page": "/news/4d-tender-animation-show-assessors-how-you-will-build",
     "clicks": 2,
-    "impressions": 98,
-    "ctr_pct": 2.04,
-    "position": 8.9
+    "impressions": 104,
+    "ctr_pct": 1.92,
+    "position": 9.7
+   },
+   {
+    "page": "/news/float-in-a-construction-programme-who-owns-it",
+    "clicks": 2,
+    "impressions": 300,
+    "ctr_pct": 0.67,
+    "position": 10.7
    },
    {
     "page": "/services",
     "clicks": 2,
-    "impressions": 181,
-    "ctr_pct": 1.1,
+    "impressions": 189,
+    "ctr_pct": 1.06,
     "position": 2.6
    },
    {
@@ -302,16 +309,16 @@
    {
     "page": "/news/basis-of-schedule-what-to-include-so-assessors-trust-your-dates",
     "clicks": 1,
-    "impressions": 125,
-    "ctr_pct": 0.8,
-    "position": 6.2
+    "impressions": 139,
+    "ctr_pct": 0.72,
+    "position": 6.1
    },
    {
     "page": "/news/delay-analysis-methods-match-the-method-to-the-records-you-have",
     "clicks": 1,
-    "impressions": 123,
-    "ctr_pct": 0.81,
-    "position": 19.4
+    "impressions": 132,
+    "ctr_pct": 0.76,
+    "position": 18.5
    },
    {
     "page": "/news/delayed-construction-programme-how-builders-recover-lost-time",
@@ -328,60 +335,67 @@
     "position": 14.9
    },
    {
-    "page": "/news/float-in-a-construction-programme-who-owns-it",
-    "clicks": 1,
-    "impressions": 278,
-    "ctr_pct": 0.36,
-    "position": 11.1
-   },
-   {
     "page": "/news/gc21-programme-requirements-for-nsw-government-work",
     "clicks": 1,
-    "impressions": 334,
-    "ctr_pct": 0.3,
+    "impressions": 360,
+    "ctr_pct": 0.28,
     "position": 7.8
    },
    {
     "page": "/news/hard-constraints-in-a-construction-programme-why-they-break-your-dates",
     "clicks": 1,
-    "impressions": 149,
-    "ctr_pct": 0.67,
-    "position": 7.4
+    "impressions": 171,
+    "ctr_pct": 0.58,
+    "position": 7.9
    },
    {
     "page": "/news/how-to-choose-a-project-controls-consultant-in-australia",
     "clicks": 1,
-    "impressions": 22,
-    "ctr_pct": 4.55,
-    "position": 21
+    "impressions": 25,
+    "ctr_pct": 4.0,
+    "position": 19.5
+   },
+   {
+    "page": "/news/how-to-write-a-construction-methodology-statement-for-a-tender",
+    "clicks": 1,
+    "impressions": 82,
+    "ctr_pct": 1.22,
+    "position": 4.5
+   },
+   {
+    "page": "/news/managing-brownfield-healthcare-upgrades-integrating-basis-of-schedule-and-4d-staging-to-protect-live-operational-environments",
+    "clicks": 1,
+    "impressions": 53,
+    "ctr_pct": 1.89,
+    "position": 21.8
    },
    {
     "page": "/news/outsourcing-digital-engineering-the-complete-guide-to-4d-and-5d-bim-services-in-australia",
     "clicks": 1,
-    "impressions": 32,
-    "ctr_pct": 3.12,
-    "position": 12.1
+    "impressions": 33,
+    "ctr_pct": 3.03,
+    "position": 11.9
    },
    {
     "page": "/news/planned-vs-actual-how-to-read-a-construction-programme-update",
     "clicks": 1,
-    "impressions": 147,
-    "ctr_pct": 0.68,
-    "position": 5.1
+    "impressions": 153,
+    "ctr_pct": 0.65,
+    "position": 5.6
    },
    {
     "page": "/news/the-evolution-of-3d-architectural-visualisation",
     "clicks": 1,
-    "impressions": 22,
-    "ctr_pct": 4.55,
-    "position": 31
+    "impressions": 25,
+    "ctr_pct": 4.0,
+    "position": 31.6
    },
    {
     "page": "/news/the-new-role-of-the-digital-project-controller-in-australian-construction",
     "clicks": 1,
-    "impressions": 11,
-    "ctr_pct": 9.09,
-    "position": 8.2
+    "impressions": 12,
+    "ctr_pct": 8.33,
+    "position": 7.6
    },
    {
     "page": "/news/visualising-infrastructure-how-4d-bim-is-changing-road-and-rail-construction-in-australia",
@@ -393,34 +407,20 @@
    {
     "page": "/news/work-breakdown-structure-in-construction-get-it-right-before-the-detail",
     "clicks": 1,
-    "impressions": 284,
-    "ctr_pct": 0.35,
-    "position": 10.7
+    "impressions": 302,
+    "ctr_pct": 0.33,
+    "position": 10.8
    },
    {
     "page": "/our-work",
     "clicks": 1,
-    "impressions": 127,
-    "ctr_pct": 0.79,
+    "impressions": 134,
+    "ctr_pct": 0.75,
     "position": 3.0
-   },
-   {
-    "page": "/studio/university-of-newcastle-central-coast-campus-uon",
-    "clicks": 1,
-    "impressions": 4,
-    "ctr_pct": 25.0,
-    "position": 19.5
-   },
-   {
-    "page": "/aec",
-    "clicks": 0,
-    "impressions": 54,
-    "ctr_pct": 0,
-    "position": 24.5
    }
   ],
-  "page_one_queries": 193,
-  "top3_queries": 33,
+  "page_one_queries": 206,
+  "top3_queries": 35,
   "daily": [
    {
     "d": "2026-11-05",
@@ -556,23 +556,28 @@
     "d": "2026-12-01",
     "clicks": 4,
     "impressions": 520
+   },
+   {
+    "d": "2026-12-02",
+    "clicks": 7,
+    "impressions": 458
    }
   ]
  },
  "gsc_rank_movement": {
   "tracked": {
    "feeldx": {
-    "clicks": 27,
-    "impressions": 75,
-    "ctr_pct": 36.0,
+    "clicks": 28,
+    "impressions": 76,
+    "ctr_pct": 36.84,
     "position": 1.0
    },
    "project controls consultants melbourne": null,
    "construction project controls": {
     "clicks": 0,
-    "impressions": 46,
+    "impressions": 48,
     "ctr_pct": 0,
-    "position": 50.3
+    "position": 50.6
    },
    "construction scheduling consultants": null,
    "primavera p6 consultant": null,
@@ -582,9 +587,9 @@
   }
  },
  "ga4_28d": {
-  "sessions": 1077,
+  "sessions": 1076,
   "engaged_sessions": 299,
-  "engagement_rate_pct": 27.76,
+  "engagement_rate_pct": 27.79,
   "key_events": 7,
   "session_key_event_rate_pct": 0.65,
   "users": 950,
@@ -596,7 +601,7 @@
   "channel_breakdown": [
    {
     "name": "Direct",
-    "sessions": 611,
+    "sessions": 610,
     "engaged_sessions": 83,
     "engagement_rate_pct": 13.6,
     "key_events": 4
@@ -661,7 +666,7 @@
   "source_medium_top": [
    {
     "name": "(direct) / (none)",
-    "sessions": 611,
+    "sessions": 610,
     "engaged_sessions": 83,
     "engagement_rate_pct": 13.6,
     "key_events": 4
@@ -900,11 +905,11 @@
  "technical_health": {
   "measured_at": "2026-12-04",
   "source": "dxl-seo-audit",
-  "health": 77,
+  "health": 85,
   "pages_crawled": 153,
-  "ttfb_mean_ms": 709.4,
+  "ttfb_mean_ms": 492.2,
   "response_times": {
-   "site_mean_ms": 709.4
+   "site_mean_ms": 492.2
   },
   "orphan_articles": 0,
   "thin_pages": 7
@@ -1795,47 +1800,34 @@
   }
  },
  "commentary": {
-  "vi": "Hiển thị tăng từ 9.295 lên 9.407 và truy vấn trang 1 từ 191 lên 193, nhưng click giảm từ 89 xuống 86 và CTR từ 1,0% còn 0,9%. Organic Search tăng từ 149 lên 154 phiên, vượt Paid Search. Key events giảm từ 11 xuống 7.",
-  "en": "Impressions rose from 9,295 to 9,407 and page-one queries from 191 to 193, but clicks fell from 89 to 86 and CTR from 1.0% to 0.9%. Organic Search sessions grew from 149 to 154, overtaking Paid Search. Key events dropped from 11 to 7.",
-  "by": "Claude (Mac)",
-  "rating": "ok",
-  "verdict_vi": "Lượng hiển thị và organic ổn, nhưng chuyển đổi đang giảm.",
-  "verdict_en": "Visibility and organic traffic are steady, but conversions are falling.",
-  "actions_vi": [
-   "Kiểm tra form/CTA vì key events giảm từ 11 xuống 7",
-   "Tối ưu title/meta để kéo CTR trở lại 1,0%",
-   "Vị trí trung bình 23,3: thêm nội dung cho các truy vấn project controls ngoài thương hiệu"
-  ],
-  "actions_en": [
-   "Check forms/CTAs as key events fell from 11 to 7",
-   "Optimise titles/meta to bring CTR back to 1.0%",
-   "Average position is 23.3: build content for non-brand project controls queries"
-  ]
+  "vi": "clicks 89 → 93; impressions 9295 → 9865; ctr_pct 1.0 → 0.9; avg_position 23.5 → 23.2; queries_with_impressions 619 → 665; brand_clicks 35 → 40; page_one_queries 191 → 206; ga4_sessions 1073 → 1076.",
+  "en": "clicks 89 → 93; impressions 9295 → 9865; ctr_pct 1.0 → 0.9; avg_position 23.5 → 23.2; queries_with_impressions 619 → 665; brand_clicks 35 → 40; page_one_queries 191 → 206; ga4_sessions 1073 → 1076.",
+  "by": "template"
  },
  "notes": {
-  "vi": "Hiển thị tăng từ 9.295 lên 9.407 và truy vấn trang 1 từ 191 lên 193, nhưng click giảm từ 89 xuống 86 và CTR từ 1,0% còn 0,9%. Organic Search tăng từ 149 lên 154 phiên, vượt Paid Search. Key events giảm từ 11 xuống 7.",
-  "en": "Impressions rose from 9,295 to 9,407 and page-one queries from 191 to 193, but clicks fell from 89 to 86 and CTR from 1.0% to 0.9%. Organic Search sessions grew from 149 to 154, overtaking Paid Search. Key events dropped from 11 to 7."
+  "vi": "clicks 89 → 93; impressions 9295 → 9865; ctr_pct 1.0 → 0.9; avg_position 23.5 → 23.2; queries_with_impressions 619 → 665; brand_clicks 35 → 40; page_one_queries 191 → 206; ga4_sessions 1073 → 1076.",
+  "en": "clicks 89 → 93; impressions 9295 → 9865; ctr_pct 1.0 → 0.9; avg_position 23.5 → 23.2; queries_with_impressions 619 → 665; brand_clicks 35 → 40; page_one_queries 191 → 206; ga4_sessions 1073 → 1076."
  },
  "commentary_input": {
   "report": "SEO (GSC + GA4)",
   "summary": {
    "today": {
-    "clicks": 86,
-    "impressions": 9407,
+    "clicks": 93,
+    "impressions": 9865,
     "ctr_pct": 0.9,
-    "avg_position": 23.3,
-    "queries_with_impressions": 627,
-    "brand_clicks": 36,
-    "page_one_queries": 193,
-    "ga4_sessions": 1077,
+    "avg_position": 23.2,
+    "queries_with_impressions": 665,
+    "brand_clicks": 40,
+    "page_one_queries": 206,
+    "ga4_sessions": 1076,
     "ga4_users": 950,
-    "ga4_engagement_rate_pct": 27.76,
+    "ga4_engagement_rate_pct": 27.79,
     "ga4_key_events": 7,
     "ai_sessions": 0,
     "top_channels": [
      [
       "Direct",
-      611
+      610
      ],
      [
       "Organic Search",
@@ -1857,11 +1849,11 @@
     "top_clicked": [
      [
       "feeldx",
-      27
+      28
      ],
      [
       "feeldx pty ltd",
-      8
+      11
      ],
      [
       "3d visualisation",
