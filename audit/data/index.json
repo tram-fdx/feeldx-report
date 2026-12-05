@@ -127,7 +127,14 @@
    "report": "archive/2026-12-04.html",
    "label_vi": "Health 85 · 153 trang · TTFB TB 492 ms",
    "label_en": "Health 85 · 153 pages · mean TTFB 492 ms"
+  },
+  {
+   "date": "2026-12-05",
+   "data": "data/2026-12-05.json",
+   "report": "archive/2026-12-05.html",
+   "label_vi": "Health 83 · 153 trang · TTFB TB 567 ms",
+   "label_en": "Health 83 · 153 pages · mean TTFB 567 ms"
   }
  ],
- "latest": "2026-12-04"
+ "latest": "2026-12-05"
 }

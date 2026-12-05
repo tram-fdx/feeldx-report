@@ -126,7 +126,14 @@
    "report": "archive/2026-12-04.html",
    "label_vi": "GSC 93 click, 9,865 hiển thị · GA4 1076 session",
    "label_en": "GSC 93 clicks, 9,865 impressions · GA4 1076 sessions"
+  },
+  {
+   "date": "2026-12-05",
+   "data": "data/2026-12-05.json",
+   "report": "archive/2026-12-05.html",
+   "label_vi": "GSC 89 click, 9,605 hiển thị · GA4 1075 session",
+   "label_en": "GSC 89 clicks, 9,605 impressions · GA4 1075 sessions"
   }
  ],
- "latest": "2026-12-04"
+ "latest": "2026-12-05"
 }
