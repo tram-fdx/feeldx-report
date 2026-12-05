@@ -1786,13 +1786,26 @@
   }
  },
  "commentary": {
-  "vi": "clicks 93 → 89; impressions 9865 → 9605; ctr_pct 0.9 → 0.9; avg_position 23.2 → 23.2; queries_with_impressions 665 → 658; brand_clicks 40 → 38; page_one_queries 206 → 201; ga4_sessions 1076 → 1075.",
-  "en": "clicks 93 → 89; impressions 9865 → 9605; ctr_pct 0.9 → 0.9; avg_position 23.2 → 23.2; queries_with_impressions 665 → 658; brand_clicks 40 → 38; page_one_queries 206 → 201; ga4_sessions 1076 → 1075.",
-  "by": "template"
+  "vi": "Trong 28 ngày, Google cho 89 lượt nhấp (trước 93) và 9.605 lượt hiển thị (trước 9.865), vị trí trung bình giữ 23,2. GA4 giữ 1.075 phiên, key events tăng từ 7 lên 8. Lượt nhấp thương hiệu giảm từ 40 xuống 38 và truy cập AI vẫn bằng 0. Nên đẩy các trang có vị trí gần trang 1 lên để thoát mức trung bình 23,2.",
+  "en": "Over 28 days Google gave 89 clicks (from 93) and 9,605 impressions (from 9,865), with average position steady at 23.2. GA4 held at 1,075 sessions and key events rose from 7 to 8. Branded clicks dipped from 40 to 38 and AI sessions stay at 0. Push near-page-one pages up to improve on the 23.2 average position.",
+  "by": "Claude (Mac)",
+  "rating": "ok",
+  "verdict_vi": "SEO FeelDX đi ngang, chuyển đổi nhích nhẹ nhưng lượt nhấp giảm nhẹ.",
+  "verdict_en": "FeelDX SEO is flat, with a small conversion gain but slightly fewer clicks.",
+  "actions_vi": [
+   "Tối ưu nội dung cho các truy vấn đứng vị trí 11–20 trong 658 truy vấn có hiển thị.",
+   "Thêm FAQ và schema để có cơ hội xuất hiện trong câu trả lời AI (hiện 0 phiên AI).",
+   "Theo dõi Paid Search (149 phiên) so với 8 key events để tối ưu ngân sách."
+  ],
+  "actions_en": [
+   "Optimise content for queries ranking 11–20 among the 658 with impressions.",
+   "Add FAQ content and schema to earn AI answer visibility (0 AI sessions now).",
+   "Track Paid Search (149 sessions) against the 8 key events to tune budget."
+  ]
  },
  "notes": {
-  "vi": "clicks 93 → 89; impressions 9865 → 9605; ctr_pct 0.9 → 0.9; avg_position 23.2 → 23.2; queries_with_impressions 665 → 658; brand_clicks 40 → 38; page_one_queries 206 → 201; ga4_sessions 1076 → 1075.",
-  "en": "clicks 93 → 89; impressions 9865 → 9605; ctr_pct 0.9 → 0.9; avg_position 23.2 → 23.2; queries_with_impressions 665 → 658; brand_clicks 40 → 38; page_one_queries 206 → 201; ga4_sessions 1076 → 1075."
+  "vi": "Trong 28 ngày, Google cho 89 lượt nhấp (trước 93) và 9.605 lượt hiển thị (trước 9.865), vị trí trung bình giữ 23,2. GA4 giữ 1.075 phiên, key events tăng từ 7 lên 8. Lượt nhấp thương hiệu giảm từ 40 xuống 38 và truy cập AI vẫn bằng 0. Nên đẩy các trang có vị trí gần trang 1 lên để thoát mức trung bình 23,2.",
+  "en": "Over 28 days Google gave 89 clicks (from 93) and 9,605 impressions (from 9,865), with average position steady at 23.2. GA4 held at 1,075 sessions and key events rose from 7 to 8. Branded clicks dipped from 40 to 38 and AI sessions stay at 0. Push near-page-one pages up to improve on the 23.2 average position."
  },
  "commentary_input": {
   "report": "SEO (GSC + GA4)",

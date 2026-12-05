@@ -4096,9 +4096,22 @@
   }
  ],
  "commentary": {
-  "vi": "health 85 → 83; ttfb_mean 492.2 → 566.9; pages_crawled 153 → 153; words_total 177270 → 177270; orphans 0; thin_pages 7; images_without_alt 3140.",
-  "en": "health 85 → 83; ttfb_mean 492.2 → 566.9; pages_crawled 153 → 153; words_total 177270 → 177270; orphans 0; thin_pages 7; images_without_alt 3140.",
-  "by": "template"
+  "vi": "Điểm sức khoẻ giảm từ 85 xuống 83 vì hiệu năng tụt từ 85 xuống 77, TTFB trung bình tăng từ 492,2 ms lên 566,9 ms. Dữ liệu có cấu trúc vẫn chỉ 60 điểm và 3.140 ảnh thiếu alt. Trang /faq trả về 404. Nên ưu tiên giảm TTFB và sửa /faq.",
+  "en": "Health fell from 85 to 83 as performance dropped from 85 to 77, with mean TTFB up from 492.2 ms to 566.9 ms. Structured data still scores only 60 and 3,140 images lack alt text. The /faq page returns 404. Prioritise cutting TTFB and fixing /faq.",
+  "by": "Claude (Mac)",
+  "rating": "bad",
+  "verdict_vi": "Tốc độ website FeelDX xấu đi và các lỗi cũ chưa được xử lý.",
+  "verdict_en": "FeelDX site speed worsened and long-standing issues remain unfixed.",
+  "actions_vi": [
+   "Giảm TTFB (566,9 ms) bằng cache trang và kiểm tra hosting.",
+   "Khôi phục hoặc redirect trang /faq đang 404.",
+   "Bổ sung alt cho 3.140 ảnh và schema để nâng điểm structured data 60."
+  ],
+  "actions_en": [
+   "Cut TTFB (566.9 ms) with page caching and a hosting check.",
+   "Restore or redirect the 404 /faq page.",
+   "Add alt text to 3,140 images and schema to lift the structured-data score of 60."
+  ]
  },
  "commentary_input": {
   "report": "Website technical SEO audit",
@@ -4144,5 +4157,5 @@
    }
   }
  },
- "score_rationale": "health 85 → 83; ttfb_mean 492.2 → 566.9; pages_crawled 153 → 153; words_total 177270 → 177270; orphans 0; thin_pages 7; images_without_alt 3140."
+ "score_rationale": "Health fell from 85 to 83 as performance dropped from 85 to 77, with mean TTFB up from 492.2 ms to 566.9 ms. Structured data still scores only 60 and 3,140 images lack alt text. The /faq page returns 404. Prioritise cutting TTFB and fixing /faq."
 }
