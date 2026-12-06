@@ -133,7 +133,14 @@
    "report": "archive/2026-12-05.html",
    "label_vi": "Nhấp 89, key events lên 8",
    "label_en": "89 clicks, key events up to 8"
+  },
+  {
+   "date": "2026-12-06",
+   "data": "data/2026-12-06.json",
+   "report": "archive/2026-12-06.html",
+   "label_vi": "GSC 97 click, 10,251 hiển thị · GA4 1060 session",
+   "label_en": "GSC 97 clicks, 10,251 impressions · GA4 1060 sessions"
   }
  ],
- "latest": "2026-12-05"
+ "latest": "2026-12-06"
 }
