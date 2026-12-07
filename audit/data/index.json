@@ -139,8 +139,8 @@
    "date": "2026-12-06",
    "data": "data/2026-12-06.json",
    "report": "archive/2026-12-06.html",
-   "label_vi": "Health 85 · 153 trang · TTFB TB 503 ms",
-   "label_en": "Health 85 · 153 pages · mean TTFB 503 ms"
+   "label_vi": "Sức khoẻ 85, nhanh hơn, schema và alt còn yếu",
+   "label_en": "Health 85, faster, schema and alt text weak"
   }
  ],
  "latest": "2026-12-06"

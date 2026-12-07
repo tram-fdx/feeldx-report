@@ -1779,13 +1779,26 @@
   }
  },
  "commentary": {
-  "vi": "clicks 89 → 97; impressions 9605 → 10251; ctr_pct 0.9 → 0.9; avg_position 23.2 → 23.3; queries_with_impressions 658 → 685; brand_clicks 38 → 44; page_one_queries 201 → 209; ga4_sessions 1075 → 1060.",
-  "en": "clicks 89 → 97; impressions 9605 → 10251; ctr_pct 0.9 → 0.9; avg_position 23.2 → 23.3; queries_with_impressions 658 → 685; brand_clicks 38 → 44; page_one_queries 201 → 209; ga4_sessions 1075 → 1060.",
-  "by": "template"
+  "vi": "Click Google tăng từ 89 lên 97 và hiển thị từ 9.605 lên 10.251; truy vấn trang 1 lên 209. Click thương hiệu tăng lên 44 (từ 38), nên phần lớn tăng trưởng vẫn đến từ tìm tên FeelDX. Phiên GA4 giảm nhẹ còn 1.060, tỷ lệ tương tác lên 28,87%.",
+  "en": "Google clicks rose from 89 to 97 and impressions from 9,605 to 10,251; page-one queries reached 209. Brand clicks rose to 44 (from 38), so most growth still comes from FeelDX name searches. GA4 sessions dipped slightly to 1,060 while engagement rose to 28.87%.",
+  "by": "Claude (Mac)",
+  "rating": "good",
+  "verdict_vi": "SEO FeelDX tăng đều về click và hiển thị, nhưng vẫn phụ thuộc truy vấn thương hiệu.",
+  "verdict_en": "FeelDX SEO is growing in clicks and impressions but still leans on brand queries.",
+  "actions_vi": [
+   "Viết bài cho cụm từ không thương hiệu như “basis of schedule” đã có click.",
+   "Cải thiện vị trí trung bình 23,3 bằng link nội bộ tới các trang dịch vụ chính.",
+   "Kiểm tra trang đích Paid Search (149 phiên) để tăng key event từ mức 8."
+  ],
+  "actions_en": [
+   "Write content around non-brand terms like “basis of schedule” that already earn clicks.",
+   "Improve the 23.3 average position with internal links to core service pages.",
+   "Review Paid Search landing pages (149 sessions) to lift key events from 8."
+  ]
  },
  "notes": {
-  "vi": "clicks 89 → 97; impressions 9605 → 10251; ctr_pct 0.9 → 0.9; avg_position 23.2 → 23.3; queries_with_impressions 658 → 685; brand_clicks 38 → 44; page_one_queries 201 → 209; ga4_sessions 1075 → 1060.",
-  "en": "clicks 89 → 97; impressions 9605 → 10251; ctr_pct 0.9 → 0.9; avg_position 23.2 → 23.3; queries_with_impressions 658 → 685; brand_clicks 38 → 44; page_one_queries 201 → 209; ga4_sessions 1075 → 1060."
+  "vi": "Click Google tăng từ 89 lên 97 và hiển thị từ 9.605 lên 10.251; truy vấn trang 1 lên 209. Click thương hiệu tăng lên 44 (từ 38), nên phần lớn tăng trưởng vẫn đến từ tìm tên FeelDX. Phiên GA4 giảm nhẹ còn 1.060, tỷ lệ tương tác lên 28,87%.",
+  "en": "Google clicks rose from 89 to 97 and impressions from 9,605 to 10,251; page-one queries reached 209. Brand clicks rose to 44 (from 38), so most growth still comes from FeelDX name searches. GA4 sessions dipped slightly to 1,060 while engagement rose to 28.87%."
  },
  "commentary_input": {
   "report": "SEO (GSC + GA4)",

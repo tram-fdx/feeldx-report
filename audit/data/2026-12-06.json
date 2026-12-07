@@ -4096,9 +4096,22 @@
   }
  ],
  "commentary": {
-  "vi": "health 83 → 85; ttfb_mean 566.9 → 502.8; pages_crawled 153 → 153; words_total 177270 → 177270; orphans 0; thin_pages 7; images_without_alt 3140.",
-  "en": "health 83 → 85; ttfb_mean 566.9 → 502.8; pages_crawled 153 → 153; words_total 177270 → 177270; orphans 0; thin_pages 7; images_without_alt 3140.",
-  "by": "template"
+  "vi": "Điểm sức khoẻ FeelDX lên 85 (từ 83) nhờ hiệu năng tăng từ 77 lên 85 khi TTFB giảm từ 567 ms xuống 503 ms. Dữ liệu có cấu trúc vẫn chỉ 60 điểm, 3.140 ảnh thiếu alt và trang /faq trả về 404.",
+  "en": "FeelDX health rose to 85 (from 83) as performance climbed from 77 to 85 and TTFB fell from 567 ms to 503 ms. Structured data is still only 60, 3,140 images lack alt text and /faq returns a 404.",
+  "by": "Claude (Mac)",
+  "rating": "ok",
+  "verdict_vi": "Kỹ thuật FeelDX cải thiện về tốc độ nhưng schema và alt ảnh vẫn kéo điểm xuống.",
+  "verdict_en": "FeelDX tech is faster, but schema and image alt text still drag the score.",
+  "actions_vi": [
+   "Sửa hoặc chuyển hướng trang /faq đang 404.",
+   "Bổ sung schema (Organization, Service, FAQ) để nâng điểm 60.",
+   "Thêm alt tự động cho 3.140 ảnh thiếu alt."
+  ],
+  "actions_en": [
+   "Fix or redirect the 404 /faq page.",
+   "Add schema (Organization, Service, FAQ) to lift the score of 60.",
+   "Auto-fill alt text for the 3,140 images missing it."
+  ]
  },
  "commentary_input": {
   "report": "Website technical SEO audit",
@@ -4144,5 +4157,5 @@
    }
   }
  },
- "score_rationale": "health 83 → 85; ttfb_mean 566.9 → 502.8; pages_crawled 153 → 153; words_total 177270 → 177270; orphans 0; thin_pages 7; images_without_alt 3140."
+ "score_rationale": "FeelDX health rose to 85 (from 83) as performance climbed from 77 to 85 and TTFB fell from 567 ms to 503 ms. Structured data is still only 60, 3,140 images lack alt text and /faq returns a 404."
 }
