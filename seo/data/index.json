@@ -140,7 +140,14 @@
    "report": "archive/2026-12-06.html",
    "label_vi": "Click tăng lên 97, chủ yếu từ thương hiệu",
    "label_en": "Clicks up to 97, mostly from brand searches"
+  },
+  {
+   "date": "2026-12-07",
+   "data": "data/2026-12-07.json",
+   "report": "archive/2026-12-07.html",
+   "label_vi": "GSC 96 click, 10,260 hiển thị · GA4 1059 session",
+   "label_en": "GSC 96 clicks, 10,260 impressions · GA4 1059 sessions"
   }
  ],
- "latest": "2026-12-06"
+ "latest": "2026-12-07"
 }
