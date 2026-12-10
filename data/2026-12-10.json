@@ -1,0 +1,1006 @@
+{
+ "run_date": "2026-12-10",
+ "timezone": "Asia/Ho_Chi_Minh",
+ "status": "partial",
+ "notes": "Scheduled run (fired 10 Dec, Vietnam time 13:22). Browser 2 (macOS, onThisComputer). GSC, GA4, public FB/IG/YT and technical read live. LinkedIn analytics page returned a browser error page on 3 attempts - unable to read, figures retained from 2026-11-30 read. Instagram posts count not shown on logged-out profile - 492 retained. GA4 Insights: only a Search Console link recommendation, no data insights (insights: []).",
+ "window_policy": {
+  "chosen": "per-source latest",
+  "decided_by": "user, 2026-09-17",
+  "gsc": "2026-11-10..2026-12-07 (Google latest day 7 Dec); prev 2026-10-13..2026-11-09",
+  "ga4": "2026-11-13..2026-12-10 to RUN_DATE; 10 Dec part-day; prev 2026-10-16..2026-11-12",
+  "linkedin": "UNABLE TO READ 2026-12-10; figures retained from 2026-11-30 read (highlights/updates/followers/visitors/competitors 2026-10-30..2026-11-28; search appearances 2026-11-22..2026-11-28)",
+  "technical": "2026-12-10 live fetch",
+  "note": "GSC and GA4 windows deliberately DO NOT match; do not compare GSC clicks with GA4 organic sessions."
+ },
+ "gsc": {
+  "windows": {
+   "current": "2026-11-10..2026-12-07",
+   "previous": "2026-10-13..2026-11-09",
+   "latest_data_day": "2026-12-07"
+  },
+  "provenance": "read live via Chrome 2026-12-10 (date, query, page, country, device, indexing, sitemaps, CWV)",
+  "totals": {
+   "clicks": 93,
+   "impressions": 10436,
+   "ctr_pct": 0.89,
+   "position": 23.1
+  },
+  "previous_totals": {
+   "clicks": 65,
+   "impressions": 6584,
+   "ctr_pct": 0.99,
+   "position": 29.7,
+   "note": "computed from daily rows (position impression-weighted)"
+  },
+  "change": {
+   "clicks_pct": 43.1,
+   "impressions_pct": 58.5,
+   "ctr_pp": -0.1,
+   "position_delta": -6.6
+  },
+  "daily_current": [
+   [
+    "1110",
+    4,
+    379
+   ],
+   [
+    "1111",
+    8,
+    344
+   ],
+   [
+    "1112",
+    2,
+    300
+   ],
+   [
+    "1113",
+    3,
+    291
+   ],
+   [
+    "1114",
+    0,
+    277
+   ],
+   [
+    "1115",
+    3,
+    368
+   ],
+   [
+    "1116",
+    4,
+    393
+   ],
+   [
+    "1117",
+    5,
+    510
+   ],
+   [
+    "1118",
+    1,
+    376
+   ],
+   [
+    "1119",
+    3,
+    319
+   ],
+   [
+    "1120",
+    1,
+    245
+   ],
+   [
+    "1121",
+    0,
+    207
+   ],
+   [
+    "1122",
+    2,
+    338
+   ],
+   [
+    "1123",
+    2,
+    390
+   ],
+   [
+    "1124",
+    4,
+    372
+   ],
+   [
+    "1125",
+    6,
+    406
+   ],
+   [
+    "1126",
+    5,
+    518
+   ],
+   [
+    "1127",
+    1,
+    294
+   ],
+   [
+    "1128",
+    0,
+    287
+   ],
+   [
+    "1129",
+    2,
+    394
+   ],
+   [
+    "1130",
+    4,
+    471
+   ],
+   [
+    "1201",
+    4,
+    520
+   ],
+   [
+    "1202",
+    7,
+    458
+   ],
+   [
+    "1203",
+    7,
+    558
+   ],
+   [
+    "1204",
+    4,
+    327
+   ],
+   [
+    "1205",
+    1,
+    242
+   ],
+   [
+    "1206",
+    5,
+    380
+   ],
+   [
+    "1207",
+    5,
+    472
+   ]
+  ],
+  "blocks_7d_current": [
+   [
+    "2026-11-10",
+    "2026-11-16",
+    24,
+    2352
+   ],
+   [
+    "2026-11-17",
+    "2026-11-23",
+    14,
+    2385
+   ],
+   [
+    "2026-11-24",
+    "2026-11-30",
+    22,
+    2742
+   ],
+   [
+    "2026-12-01",
+    "2026-12-07",
+    33,
+    2957
+   ]
+  ],
+  "blocks_7d_previous": [
+   [
+    "2026-10-13",
+    "2026-10-19",
+    1
+   ],
+   [
+    "2026-10-20",
+    "2026-10-26",
+    9
+   ],
+   [
+    "2026-10-27",
+    "2026-11-02",
+    22
+   ],
+   [
+    "2026-11-03",
+    "2026-11-09",
+    33
+   ]
+  ],
+  "last_complete_week_sun_sat": {
+   "2026-11-29..2026-12-05": [
+    29,
+    2970
+   ],
+   "prev 2026-11-22..2026-11-28": [
+    20,
+    2605
+   ],
+   "2026-11-15..2026-11-21": [
+    17,
+    2418
+   ],
+   "2026-11-08..2026-11-14": [
+    30,
+    2267
+   ]
+  },
+  "queries_total": 725,
+  "query_table_clicks": 52,
+  "brand": {
+   "queries": 3,
+   "clicks": 48,
+   "impressions": 129,
+   "top": [
+    [
+     "feeldx",
+     30,
+     80,
+     1.0
+    ],
+    [
+     "feeldx pty ltd",
+     18,
+     38,
+     1.0
+    ],
+    [
+     "feel dx",
+     0,
+     11,
+     1.0
+    ]
+   ]
+  },
+  "nonbrand_with_clicks": [
+   [
+    "basis of schedule",
+    1,
+    29,
+    4.8
+   ],
+   [
+    "window analysis delay method",
+    1,
+    5,
+    7.2
+   ],
+   [
+    "3d visualisation",
+    1,
+    2,
+    36.5
+   ],
+   [
+    "visualisation 3d",
+    1,
+    2,
+    40.0
+   ]
+  ],
+  "top_by_impr_zero_click": [
+   [
+    "3d rendering",
+    214,
+    34.1
+   ],
+   [
+    "defense bim software",
+    214,
+    59.4
+   ],
+   [
+    "4d coordination hyperscale construction",
+    160,
+    58.2
+   ],
+   [
+    "3d model rendering",
+    137,
+    23.6
+   ],
+   [
+    "5d bim",
+    132,
+    46.0
+   ],
+   [
+    "military construction bim software",
+    113,
+    62.5
+   ],
+   [
+    "gc21",
+    87,
+    7.3
+   ]
+  ],
+  "striking_distance": [
+   [
+    "gc21",
+    87,
+    7.3
+   ],
+   [
+    "gc21 contract",
+    80,
+    9.8
+   ],
+   [
+    "3d rendering optimal 3d",
+    68,
+    9.0
+   ],
+   [
+    "5d bim software",
+    72,
+    21.3
+   ],
+   [
+    "extension of time claim analysis",
+    46,
+    18.2
+   ],
+   [
+    "construction tender animation",
+    43,
+    15.2
+   ]
+  ],
+  "pages_count": 136,
+  "pages_top": [
+   [
+    "/news/the-art-of-rendering-a-3d-model",
+    2,
+    1297,
+    23.9
+   ],
+   [
+    "/news/exploring-5d-bim-software-solutions",
+    0,
+    643,
+    37.3
+   ],
+   [
+    "/news/the-critical-role-of-project-controls-manager-in-construction",
+    0,
+    561,
+    32.8
+   ],
+   [
+    "/news/baseline-vs-current-programme-how-builders-manage-change-without-losing-the-evidence",
+    4,
+    480,
+    6.0
+   ],
+   [
+    "/news/gc21-programme-requirements-for-nsw-government-work",
+    2,
+    478,
+    7.8
+   ],
+   [
+    "/news/the-role-of-4d-simulation-in-bim-projects",
+    0,
+    450,
+    47.6
+   ],
+   [
+    "/",
+    59,
+    425,
+    7.5
+   ],
+   [
+    "/about-us",
+    5,
+    222,
+    3.1
+   ],
+   [
+    "/services",
+    2,
+    206,
+    2.6
+   ]
+  ],
+  "countries": [
+   [
+    "Australia",
+    47,
+    3178,
+    1.5,
+    16.7
+   ],
+   [
+    "Vietnam",
+    29,
+    171,
+    17.0,
+    9.4
+   ],
+   [
+    "United Kingdom",
+    3,
+    912,
+    0.3,
+    24.9
+   ],
+   [
+    "India",
+    2,
+    374,
+    0.5,
+    26.3
+   ],
+   [
+    "Philippines",
+    2,
+    119,
+    1.7,
+    10.8
+   ],
+   [
+    "Sri Lanka",
+    2,
+    18,
+    11.1,
+    4.3
+   ],
+   [
+    "United States",
+    1,
+    2065,
+    0.0,
+    31.7
+   ],
+   [
+    "Indonesia",
+    1,
+    187,
+    0.5,
+    10.9
+   ]
+  ],
+  "devices": [
+   [
+    "Desktop",
+    74,
+    7571,
+    1.0,
+    24.9
+   ],
+   [
+    "Mobile",
+    19,
+    2806,
+    0.7,
+    18.2
+   ],
+   [
+    "Tablet",
+    0,
+    59,
+    0.0,
+    25.9
+   ]
+  ],
+  "indexing": {
+   "indexed": 146,
+   "not_indexed": 13,
+   "updated": "2026-12-07",
+   "reasons": {
+    "Duplicate without user-selected canonical": 1,
+    "Alternate page with proper canonical tag": 1,
+    "Crawled - currently not indexed": 11,
+    "Discovered - currently not indexed": 0
+   }
+  },
+  "sitemaps": {
+   "submitted": 1,
+   "path": "/sitemap.xml",
+   "submitted_on": "2026-10-09",
+   "last_read": "2026-12-08",
+   "status": "Success",
+   "discovered_pages": 159
+  },
+  "core_web_vitals": "Mobile: not enough usage data. Desktop: 0 poor / 0 need improvement / 0 good (Chrome UX report, updated 2026-12-08)"
+ },
+ "ga4": {
+  "windows": {
+   "current": "2026-11-13..2026-12-10",
+   "previous": "2026-10-16..2026-11-12",
+   "note": "10 Dec partial day"
+  },
+  "provenance": "Traffic acquisition and Pages and screens read live 2026-12-10; Insights: no data insights (only Search Console link recommendation)",
+  "insights": [],
+  "totals": {
+   "sessions": 1022,
+   "sessions_prev": 880,
+   "sessions_pct": 16.14,
+   "engaged_sessions": 300,
+   "engaged_prev": 279,
+   "engaged_pct": 7.53,
+   "engagement_rate_pct": 29.35,
+   "engagement_rate_prev": 31.7,
+   "engagement_rate_pct_change": -7.41,
+   "avg_engagement_time_s": 14,
+   "avg_engagement_time_prev_s": 16,
+   "avg_engagement_time_pct": -13.83,
+   "events_per_session": 3.94,
+   "events_per_session_prev": 4.34,
+   "events": 4026,
+   "events_prev": 3816,
+   "events_pct": 5.5,
+   "key_events": 9,
+   "key_events_prev": 8,
+   "key_events_pct": 12.5,
+   "session_key_event_rate_pct": 0.68,
+   "session_key_event_rate_prev": 0.57,
+   "session_key_event_rate_pct_change": 20.55
+  },
+  "channels_sessions_current_prev": {
+   "Direct": [
+    567,
+    442
+   ],
+   "Paid Search": [
+    162,
+    138
+   ],
+   "Organic Search": [
+    147,
+    154
+   ],
+   "Display": [
+    52,
+    76
+   ],
+   "Referral": [
+    39,
+    35
+   ],
+   "Paid Video": [
+    26,
+    17
+   ],
+   "Organic Social": [
+    14,
+    14
+   ],
+   "Cross-network": [
+    13,
+    4
+   ],
+   "Unassigned": [
+    1,
+    4
+   ]
+  },
+  "channels_detail": {
+   "Direct": {
+    "eng_rate": 15.52,
+    "eng_rate_prev": 14.71,
+    "key_events": 5,
+    "key_events_prev": 2
+   },
+   "Paid Search": {
+    "eng_rate": 54.32,
+    "eng_rate_prev": 49.28,
+    "key_events": 0
+   },
+   "Organic Search": {
+    "eng_rate": 46.94,
+    "eng_rate_prev": 55.19,
+    "avg_eng_s": 44,
+    "avg_eng_prev_s": 36,
+    "key_events": 1,
+    "key_events_prev": 2
+   },
+   "Display": {
+    "eng_rate": 28.85,
+    "eng_rate_prev": 34.21
+   },
+   "Referral": {
+    "eng_rate": 66.67,
+    "eng_rate_prev": 68.57,
+    "key_events": 3,
+    "key_events_prev": 4
+   },
+   "Paid Video": {
+    "eng_rate": 34.62,
+    "eng_rate_prev": 11.76
+   },
+   "Organic Social": {
+    "eng_rate": 14.29,
+    "eng_rate_prev": 50.0
+   },
+   "Cross-network": {
+    "eng_rate": 23.08,
+    "eng_rate_prev": 50.0
+   },
+   "AI Assistant": "no row in either window (0 sessions)"
+  },
+  "pages_totals": {
+   "views": 1275,
+   "views_prev": 1268,
+   "active_users": 895,
+   "active_users_prev": 762
+  },
+  "pages_views_cur_prev": [
+   [
+    "/",
+    443,
+    413
+   ],
+   [
+    "/technology",
+    180,
+    184
+   ],
+   [
+    "/services",
+    114,
+    117
+   ],
+   [
+    "/project-control",
+    69,
+    74
+   ],
+   [
+    "/our-work",
+    44,
+    45
+   ],
+   [
+    "/about-us",
+    36,
+    63
+   ],
+   [
+    "/contact-us",
+    31,
+    46
+   ],
+   [
+    "/news",
+    30,
+    24
+   ],
+   [
+    "/studio",
+    18,
+    37
+   ],
+   [
+    "/news/design-programme-vs-construction-programme-in-dc-contracts",
+    14,
+    0
+   ]
+  ]
+ },
+ "social": {
+  "provenance": "LinkedIn UNABLE TO READ 2026-12-10 (browser error page, 3 attempts) - all LinkedIn figures retained from 2026-11-30 read; Facebook, Instagram followers and YouTube public counts read live 2026-12-10; Instagram posts count not shown logged-out - 492 retained.",
+  "windows": {
+   "linkedin_highlights_followers_visitors_competitors": "2026-10-30..2026-11-28 (retained from 2026-11-30 read)",
+   "linkedin_search_appearances": "2026-11-22..2026-11-28 (retained)",
+   "public_fb_ig_yt": "2026-12-10"
+  },
+  "facebook_followers": 391,
+  "instagram_followers": 214,
+  "instagram_followers_note": "read live 2026-12-10 from public profile",
+  "instagram_posts": "492 (retained from 2026-11-26; not shown logged-out)",
+  "youtube_subscribers": 12,
+  "youtube_videos": 14,
+  "linkedin": {
+   "impressions": 1350,
+   "impressions_pct": -36.2,
+   "reactions": 42,
+   "reactions_pct": -8.7,
+   "comments": 0,
+   "comments_pct": 0,
+   "reposts": 0,
+   "reposts_pct": 0,
+   "posts": [
+    [
+     "Great projects start with clear planning and strong c...",
+     "Video",
+     101,
+     28,
+     1,
+     "0.99%",
+     2,
+     0,
+     2,
+     "4.95%"
+    ],
+    [
+     "Onboarding external digital engineering consultant",
+     "Video",
+     89,
+     28,
+     3,
+     "3.37%",
+     3,
+     0,
+     2,
+     "8.99%"
+    ],
+    [
+     "Four basements in 40 seconds. Deep excavation on a...",
+     "Video",
+     113,
+     44,
+     3,
+     "2.65%",
+     4,
+     0,
+     4,
+     "9.73%"
+    ]
+   ],
+   "posts_cols": "title,type,impressions,views,clicks,ctr,reactions,comments,reposts,engagement_rate",
+   "total_followers": 3145,
+   "new_followers_30d": 7,
+   "new_followers_pct": -76.7,
+   "followers_location": [
+    [
+     "Greater Melbourne Area, Australia",
+     1135,
+     36.1
+    ],
+    [
+     "Greater Sydney Area, Australia",
+     254,
+     8.1
+    ],
+    [
+     "Greater Brisbane Area, Australia",
+     100,
+     3.2
+    ],
+    [
+     "Greater Perth Area, Australia",
+     92,
+     2.9
+    ],
+    [
+     "Greater Adelaide Area, Australia",
+     47,
+     1.5
+    ],
+    [
+     "Metro Manila, Philippines",
+     46,
+     1.5
+    ],
+    [
+     "Ho Chi Minh City Metropolitan Area, Vietnam",
+     39,
+     1.2
+    ],
+    [
+     "London Area, United Kingdom",
+     24,
+     null
+    ],
+    [
+     "Gold Coast, Australia",
+     23,
+     null
+    ],
+    [
+     "Geelong, Australia",
+     21,
+     null
+    ]
+   ],
+   "page_views": 91,
+   "page_views_pct": -49.4,
+   "unique_visitors": 44,
+   "unique_visitors_pct": -35.3,
+   "custom_button_clicks": 0,
+   "custom_button_pct": -100,
+   "visitors_job_function": [
+    [
+     "Business Development",
+     17,
+     18.7
+    ],
+    [
+     "Engineering",
+     12,
+     13.2
+    ],
+    [
+     "Arts and Design",
+     10,
+     11.0
+    ],
+    [
+     "Operations",
+     10,
+     11.0
+    ],
+    [
+     "Sales",
+     7,
+     7.7
+    ],
+    [
+     "Program and Project Management",
+     5,
+     5.5
+    ],
+    [
+     "Consulting",
+     3,
+     3.3
+    ],
+    [
+     "Human Resources",
+     2,
+     2.2
+    ]
+   ],
+   "visitors_desktop": 49,
+   "visitors_mobile": 42,
+   "search_appearances_7d": 229,
+   "search_appearances_pct": -20.8,
+   "top_keyword": "Feeldx",
+   "competitors_30d": [
+    [
+     "Fluor Corporation",
+     1162136,
+     "+15%",
+     "+17.1% posts"
+    ],
+    [
+     "Hickory",
+     41704,
+     "-27.5%"
+    ],
+    [
+     "Laminar Projects",
+     104747,
+     "+0.7%"
+    ],
+    [
+     "Solid Support Pty Ltd",
+     3530,
+     "+291.7%"
+    ],
+    [
+     "Water Infrastructure Services",
+     752,
+     "+23.8%"
+    ],
+    [
+     "FeelDX (you)",
+     3145,
+     "-76.7%"
+    ],
+    [
+     "DX Living",
+     143,
+     "-92.1%"
+    ],
+    [
+     "VISUAL5D GROUP (V5D)",
+     3639,
+     "+77.8% (sign not read)"
+    ]
+   ],
+   "competitors_cols": "name,followers,new_follower_change(sign from aria-label for first 7 rows only); full per-metric table: new followers, posts, comments, comments/day, reactions",
+   "competitors_rows_raw": [
+    "Fluor: new 9.5K +15%, posts 29 -17.1%, comments 293 +13.6%, reactions 12.7K +31.2%",
+    "Hickory: new 314 -27.5%, posts 3 -66.7%, comments 22 -26.7%, reactions 359 -57.1%",
+    "Laminar Projects: new 301 +0.7%, posts 5 +25%, comments 2, reactions 175 +54.9%",
+    "Solid Support: new 47 +291.7%, posts 10 +42.9%, comments 6, reactions 198 +37.5%",
+    "Water Infrastructure Services: new 26 +23.8%, posts 0, reactions 1",
+    "FeelDX: new 7 -76.7%, posts 11 (0%), comments 0, reactions 42 -8.7%",
+    "DX Living: new 3 -92.1%, posts 16 -30.4%, reactions 25 -34.2%",
+    "VISUAL5D GROUP: new 2, posts 3, reactions 22 (signs not read)"
+   ]
+  },
+  "linkedin_status": "unable to read 2026-12-01; retained from 2026-11-30"
+ },
+ "technical": {
+  "read": "2026-12-10",
+  "windows": {
+   "technical": "2026-12-10 live fetch"
+  },
+  "provenance": "fetch via javascript_tool on feeldx.com tab",
+  "http": {
+   "/faq": 404,
+   "/studio-draft": 200,
+   "/aec": 200,
+   "/services": 200,
+   "/our-work": 200,
+   "/technology": 200,
+   "/project-control": 200
+  },
+  "title_len": {
+   "/": 58,
+   "/about-us": 58,
+   "/news": 53,
+   "/contact-us": 58,
+   "/faq": 89,
+   "/studio-draft": 6,
+   "/aec": 64,
+   "/services": 54,
+   "/our-work": 60,
+   "/technology": 55,
+   "/project-control": 65
+  },
+  "meta_len": {
+   "/": 113,
+   "/about-us": 137,
+   "/news": 122,
+   "/contact-us": 158,
+   "/faq": 113,
+   "/studio-draft": 0,
+   "/aec": 178,
+   "/services": 150,
+   "/our-work": 151,
+   "/technology": 141,
+   "/project-control": 140
+  },
+  "h1_present": {
+   "/faq": false,
+   "/studio-draft": true,
+   "/aec": true,
+   "/services": true,
+   "/our-work": true,
+   "/technology": true,
+   "/project-control": true,
+   "/contact-us": false
+  },
+  "canonical_present": {
+   "/faq": true,
+   "/studio-draft": true,
+   "/aec": true,
+   "/services": true,
+   "/our-work": true,
+   "/technology": true,
+   "/project-control": true
+  },
+  "canonical_host": "https://feeldx.com (no www) on all re-read pages; sitemap host feeldx.com",
+  "sitemap": {
+   "urls": 159,
+   "broken_loc": 0,
+   "lastmod_count": 156,
+   "studio_draft_included": false,
+   "faq_in_sitemap": true,
+   "without_lastmod": [
+    "/",
+    "/aec",
+    "/capability-statement"
+   ]
+  },
+  "robots": "User-agent: * / Disallow: (empty) / Sitemap: https://www.feeldx.com/sitemap.xml",
+  "faq_note": "/faq returns real 404 (SPA shell renders homepage title/meta); not resolved. Titles on /, /about-us, /news, /contact-us, /services, /our-work, /technology shortened to 53-60 chars since 1 Dec."
+ }
+}
