@@ -1,0 +1,108 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><link rel="icon" type="image/svg+xml" href="https://tram-fdx.github.io/dxl-social-dashboard-site/fdx-favicon.svg"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FeelDX — SEO Report</title><style>
+:root{--cream:#f4f1ea;--card:#fffdf8;--ink:#2c2620;--muted:#6f665a;--accent:#b8935a;--line:#e3dccd;--green:#5a8f5a;--amber:#c99a3f;--red:#c05a4a;--blue:#5a7a9f}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.5;padding:0 0 60px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+header.top{background:linear-gradient(135deg,#2c2620,#413a2e);color:#f6f1e7;padding:28px 0 24px;border-bottom:4px solid var(--accent)}
+header.top .wrap{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:12px}
+h1{margin:0;font-size:23px}.sub{color:#cfc3ad;font-size:13px;margin-top:6px}
+.pill{display:inline-block;background:var(--accent);color:#2c2620;font-weight:700;padding:3px 11px;border-radius:20px;font-size:12px}
+.lt{display:inline-flex;border:1px solid #6b6152;border-radius:20px;overflow:hidden;margin-bottom:8px}.lt button{background:transparent;color:#cfc3ad;border:0;padding:5px 14px;font-size:12px;font-weight:700;cursor:pointer}.lt button.on{background:var(--accent);color:#2c2620}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:18px 0}
+h2{font-size:15px;margin:0 0 12px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}.lab{font-size:12px;color:var(--muted)}.val{font-size:24px;font-weight:700}.kpi .sub{color:var(--muted);font-size:11.5px;margin:0}
+table{width:100%;border-collapse:collapse;font-size:12.5px}td,th{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--muted);font-weight:600;background:var(--card)}
+td.n,th.n{text-align:right}.scroll{max-height:440px;overflow:auto}.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}@media(max-width:800px){.two{grid-template-columns:1fr}}
+.note{font-size:14px}.note small,.muted{color:var(--muted)}
+.banner{background:#fdf4e3;border-bottom:1px solid #f0dcb4;color:#b7791f;font-size:12.5px;padding:9px 18px;text-align:center;font-weight:600}
+body.en .vi,body:not(.en) .en{display:none}a{color:#96733f}
+</style></head><body><div class="banner">🗃 <span class="vi">Bản lưu 2026-12-11 — đã đóng băng.</span><span class="en">Archived copy 2026-12-11 — frozen.</span> <a href="../index.html"><span class="vi">Xem bản mới nhất</span><span class="en">Latest</span></a></div>
+<header class="top"><div class="wrap"><div><h1>FeelDX — SEO Report</h1><div class="sub">feeldx.com · <span class="vi">Cập nhật tự động</span><span class="en">Updated automatically</span></div></div>
+<div style="text-align:right"><div class="lt"><button data-l="en" class="on">EN</button><button data-l="vi">VI</button></div><br>
+<button class="dxcal" id="dxd" data-value="2026-12-11" data-max="2026-12-11" title="Pick any day">2026-12-11</button><script>/* dxCal: lịch bật ra cho ô ngày (Mon-first, mũi tên lên/xuống đổi tháng, Clear / Today).
+   Dùng: <button class="dxcal" data-value="YYYY-MM-DD" data-min=".." data-max=".."></button>
+   el.dxPick = function(dateStr){...}  (gọi khi chọn ngày) */
+(function () {
+  if (window.dxCal) return;
+  var css = '.dxcal{background:#c9a46a;color:#2c2620;border:0;border-radius:20px;padding:4px 12px;font:inherit;font-size:12px;font-weight:700;cursor:pointer}' +
+    '.dxcal:after{content:" \\25BE"}' +
+    '.dxpop{position:absolute;z-index:9999;background:#fff;color:#222;border:1px solid #d9d9d9;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:12px;width:268px;font:13px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;text-align:left}' +
+    '.dxpop .hd{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}' +
+    '.dxpop .hd b{font-size:14px;cursor:pointer}.dxpop .hd button{border:0;background:none;font-size:18px;cursor:pointer;padding:2px 8px;color:#444}' +
+    '.dxpop table{width:100%;border-collapse:collapse}.dxpop th{font-weight:600;color:#555;padding:4px 0;text-align:center;font-size:12px}' +
+    '.dxpop td{text-align:center;padding:1px}.dxpop td span{display:block;padding:6px 0;border-radius:4px;cursor:pointer;border:1px solid transparent}' +
+    '.dxpop td span:hover{background:#eef3ff}.dxpop td.o span{color:#aaa}.dxpop td.x span{color:#ccc;cursor:not-allowed;background:none}' +
+    '.dxpop td.t span{border-color:#555}.dxpop td.s span{background:#1a73e8;color:#fff}' +
+    '.dxpop .ft{display:flex;justify-content:space-between;margin-top:8px}.dxpop .ft a{color:#1a73e8;cursor:pointer;text-decoration:none}' +
+    '.dxpop select{font:inherit;margin-left:6px}';
+  var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
+  var M = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  var pad = function (n) { return (n < 10 ? '0' : '') + n; };
+  var iso = function (d) { return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); };
+  var show = function (v) { return v ? v.slice(8, 10) + '/' + v.slice(5, 7) + '/' + v.slice(0, 4) : 'Pick a date'; };
+  var pop = null;
+  function close() { if (pop) { pop.remove(); pop = null; } }
+  document.addEventListener('mousedown', function (e) { if (pop && !pop.contains(e.target) && !e.target.classList.contains('dxcal')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+  function open(el) {
+    close();
+    var val = el.dataset.value, mn = el.dataset.min || '', mx = el.dataset.max || '';
+    var cur = new Date((val || iso(new Date())) + 'T00:00:00'); cur.setDate(1);
+    pop = document.createElement('div'); pop.className = 'dxpop';
+    document.body.appendChild(pop);
+    var r = el.getBoundingClientRect();
+    pop.style.top = (window.scrollY + r.bottom + 6) + 'px';
+    pop.style.left = Math.max(8, Math.min(window.scrollX + r.right - 268, window.scrollX + document.documentElement.clientWidth - 284)) + 'px';
+    function pick(v) { el.dataset.value = v; el.textContent = show(v); close(); if (el.dxPick) el.dxPick(v); }
+    function draw() {
+      var y = cur.getFullYear(), m = cur.getMonth(), today = iso(new Date());
+      var start = new Date(y, m, 1), off = (start.getDay() + 6) % 7; start.setDate(1 - off);
+      var yrs = '', y0 = mn ? +mn.slice(0, 4) : y - 5, y1 = mx ? +mx.slice(0, 4) : y + 1;
+      for (var k = y1; k >= y0; k--) yrs += '<option' + (k === y ? ' selected' : '') + '>' + k + '</option>';
+      var h = '<div class="hd"><b>' + M[m] + '<select>' + yrs + '</select></b><span><button data-n="-1" title="Previous month">&#8593;</button><button data-n="1" title="Next month">&#8595;</button></span></div><table><tr>' +
+        ['M','T','W','T','F','S','S'].map(function (x) { return '<th>' + x + '</th>'; }).join('') + '</tr>';
+      for (var w = 0; w < 6; w++) {
+        h += '<tr>';
+        for (var i = 0; i < 7; i++) {
+          var d = new Date(start); d.setDate(start.getDate() + w * 7 + i);
+          var v = iso(d), c = [];
+          if (d.getMonth() !== m) c.push('o');
+          if ((mn && v < mn) || (mx && v > mx)) c.push('x');
+          if (v === today) c.push('t');
+          if (v === el.dataset.value) c.push('s');
+          h += '<td class="' + c.join(' ') + '"><span data-v="' + v + '">' + d.getDate() + '</span></td>';
+        }
+        h += '</tr>';
+      }
+      h += '</table><div class="ft"><a data-a="clear">Clear</a><a data-a="today">Today</a></div>';
+      pop.innerHTML = h;
+      pop.querySelector('select').onchange = function () { cur.setFullYear(+this.value); draw(); };
+      pop.querySelectorAll('.hd button').forEach(function (b) { b.onclick = function () { cur.setMonth(cur.getMonth() + (+b.dataset.n)); draw(); }; });
+      pop.querySelectorAll('td span').forEach(function (s) { s.onclick = function () { if (!s.parentNode.classList.contains('x')) pick(s.dataset.v); }; });
+      pop.querySelector('[data-a=clear]').onclick = function () { el.dataset.value = ''; el.textContent = show(''); close(); };
+      pop.querySelector('[data-a=today]').onclick = function () {
+        var t = iso(new Date()); if (mx && t > mx) t = mx; if (mn && t < mn) t = mn; pick(t);
+      };
+    }
+    draw();
+  }
+  window.dxCal = function (el) {
+    el.textContent = show(el.dataset.value);
+    el.onclick = function (e) { e.preventDefault(); pop ? close() : open(el); };
+  };
+  document.querySelectorAll('.dxcal').forEach(window.dxCal);
+})();
+</script><script>(function(){var b=document.getElementById("dxd");b.dxPick=function(v){location.href="../day.html?d="+v};fetch("../data/series.json",{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){var m=null;Object.values(j.series||{}).forEach(function(s){(s.points||[]).slice(0,1).forEach(function(p){if(!m||p.d<m)m=p.d})});if(m)b.dataset.min=m}).catch(function(){})})();</script> <a href="../history.html" style="color:#e5dcc7;font-size:12px"><span class="vi">Lịch sử</span><span class="en">History</span></a></div></div></header><div class="wrap"><section class="card note"><div style="font-weight:700;font-size:15px;margin-bottom:6px"><span class="vi">Tóm tắt hiệu quả</span><span class="en">Performance summary</span></div><span style="display:inline-block;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:700;color:#fff;background:#b7791f"><span class="vi">Trung bình</span><span class="en">Mixed</span></span> <b><span class="vi">Chỉ đọc được GA4 hôm nay</span><span class="en">Only GA4 could be read today</span></b><br><span class="vi">GA4 (13/11–10/12): 1.034 session (7/12: 1.059), 906 người dùng, tỉ lệ tương tác 29,3 %, 9 sự kiện chính, 0 session từ trợ lý AI. Search Console không đọc được: không tài khoản Google nào đăng nhập trong Chrome có quyền vào property feeldx.com. Ahrefs không đọc được: feeldx.com chưa xác minh trên gói Ahrefs miễn phí. Không có số GSC/Ahrefs nào cho ngày này.</span><span class="en">GA4 (13 Nov–10 Dec): 1,034 sessions (7 Dec: 1,059), 906 users, 29.3% engagement rate, 9 key events, 0 AI-assistant sessions. Search Console could not be read: none of the Google accounts signed in to Chrome has access to the feeldx.com property. Ahrefs could not be read: feeldx.com is not verified on the free Ahrefs plan. No GSC or Ahrefs numbers for this day.</span><div style="margin-top:10px"><b><span class="vi">Nên làm tiếp</span><span class="en">What to do next</span></b><ol style="margin:6px 0 0 18px;padding:0"><li><span class="vi">Cấp lại quyền Search Console feeldx.com cho tram@feeldx.com.au (hoặc tài khoản worker dùng).</span><span class="en">Restore Search Console access to feeldx.com for tram@feeldx.com.au (or the account the worker uses).</span></li><li><span class="vi">Xác minh feeldx.com trong Ahrefs Webmaster Tools để đọc DR, referring domains, organic keywords.</span><span class="en">Verify feeldx.com in Ahrefs Webmaster Tools so DR, referring domains and organic keywords can be read.</span></li></ol></div><div><small><span class="vi">Nhận xét bởi</span><span class="en">Commentary by</span> Claude (Chrome read)</small></div></section>
+<section class="card"><h2>Google Search Console</h2><p><b><span class="vi">Không đọc được hôm nay</span><span class="en">Could not be read today</span></b> — <span class="vi">không tài khoản nào trong Chrome có quyền vào property feeldx.com. Không có số GSC cho ngày này.</span><span class="en">no Chrome account has access to the feeldx.com property. No GSC numbers for this day.</span></p></section>
+<section class="card"><h2>Google Analytics 4 <span class="muted">· 2026-11-13 → 2026-12-10</span></h2><div class="grid">
+<div class="kpi"><div class="lab">Sessions</div><div class="val">1,034 <small style="color:var(--red)">(-25 -2%)</small></div><div class="sub"></div></div><div class="kpi"><div class="lab">Users</div><div class="val">906 <small style="color:var(--red)">(-28 -3%)</small></div><div class="sub">891 new · 45 returning</div></div>
+<div class="kpi"><div class="lab"><span class="vi">Tỉ lệ tương tác</span><span class="en">Engagement rate</span></div><div class="val">29.3 % <small style="color:var(--green)">(+0.6 +2%)</small></div><div class="sub"></div></div>
+<div class="kpi"><div class="lab">Key events</div><div class="val">9 <small style="color:var(--green)">(+1 +12%)</small></div><div class="sub">0.7 % sessions</div></div>
+<div class="kpi"><div class="lab"><span class="vi">Thời gian tương tác TB</span><span class="en">Avg engagement</span></div><div class="val">0m 15s</div><div class="sub">3.9 events/session</div></div>
+<div class="kpi"><div class="lab"><span class="vi">Phiên từ AI</span><span class="en">AI assistant sessions</span></div><div class="val">0 <small class="muted">(=)</small></div><div class="sub">0.0 % · 0 key events</div></div>
+</div><p class="muted"><span class="vi">So sánh với bản 2026-12-07 (cửa sổ 09/11–06/12).</span><span class="en">Compared with the 2026-12-07 snapshot (window 9 Nov–6 Dec).</span></p></section>
+<div class="two"><section class="card"><h2><span class="vi">Kênh</span><span class="en">Channels</span></h2><div class="scroll"><table><tr><th class=""><span class="vi">Kênh</span><span class="en">Channel</span></th><th class="n">Sessions</th><th class="n">Engaged</th><th class="n"><span class="vi">Tỉ lệ tương tác %</span><span class="en">Engagement %</span></th><th class="n">Key events</th></tr><tr><td class="">Direct</td><td class="n">574</td><td class="n">90</td><td class="n">15.7</td><td class="n">5</td></tr><tr><td class="">Paid Search</td><td class="n">163</td><td class="n">88</td><td class="n">54.0</td><td class="n">0</td></tr><tr><td class="">Organic Search</td><td class="n">151</td><td class="n">70</td><td class="n">46.4</td><td class="n">1</td></tr><tr><td class="">Display</td><td class="n">52</td><td class="n">15</td><td class="n">28.9</td><td class="n">0</td></tr><tr><td class="">Referral</td><td class="n">39</td><td class="n">26</td><td class="n">66.7</td><td class="n">3</td></tr><tr><td class="">Paid Video</td><td class="n">26</td><td class="n">9</td><td class="n">34.6</td><td class="n">0</td></tr><tr><td class="">Organic Social</td><td class="n">14</td><td class="n">2</td><td class="n">14.3</td><td class="n">0</td></tr><tr><td class="">Cross-network</td><td class="n">13</td><td class="n">3</td><td class="n">23.1</td><td class="n">0</td></tr><tr><td class="">Unassigned</td><td class="n">1</td><td class="n">0</td><td class="n">0.0</td><td class="n">0</td></tr></table></div></section>
+<section class="card"><h2>Source / medium</h2><div class="scroll"><table><tr><th class=""><span class="vi">Kênh</span><span class="en">Channel</span></th><th class="n">Sessions</th><th class="n">Engaged</th><th class="n"><span class="vi">Tỉ lệ tương tác %</span><span class="en">Engagement %</span></th><th class="n">Key events</th></tr><tr><td class="">(direct) / (none)</td><td class="n">574</td><td class="n">90</td><td class="n">15.7</td><td class="n">5</td></tr><tr><td class="">google / cpc</td><td class="n">241</td><td class="n">112</td><td class="n">46.5</td><td class="n">0</td></tr><tr><td class="">google / organic</td><td class="n">135</td><td class="n">60</td><td class="n">44.4</td><td class="n">1</td></tr><tr><td class="">topcv.vn / referral</td><td class="n">27</td><td class="n">22</td><td class="n">81.5</td><td class="n">1</td></tr><tr><td class="">bing / organic</td><td class="n">16</td><td class="n">10</td><td class="n">62.5</td><td class="n">0</td></tr><tr><td class="">(data not available)</td><td class="n">13</td><td class="n">3</td><td class="n">23.1</td><td class="n">0</td></tr><tr><td class="">linkedin / social</td><td class="n">6</td><td class="n">0</td><td class="n">0.0</td><td class="n">0</td></tr><tr><td class="">facebook / social</td><td class="n">3</td><td class="n">0</td><td class="n">0.0</td><td class="n">0</td></tr><tr><td class="">linkedin.com / referral</td><td class="n">3</td><td class="n">2</td><td class="n">66.7</td><td class="n">0</td></tr><tr><td class="">aocr.org / referral</td><td class="n">2</td><td class="n">0</td><td class="n">0.0</td><td class="n">0</td></tr><tr><td class="">marketing-hub-tram-fdx.vercel.app / referral</td><td class="n">2</td><td class="n">1</td><td class="n">50.0</td><td class="n">0</td></tr><tr><td class="">serpcraft.online / referral</td><td class="n">2</td><td class="n">0</td><td class="n">0.0</td><td class="n">0</td></tr></table></div>
+<h2 style="margin-top:16px"><span class="vi">Nguồn AI</span><span class="en">AI sources</span></h2><div class="scroll"><table><tr><th class=""><span class="vi">Kênh</span><span class="en">Channel</span></th><th class="n">Sessions</th><th class="n">Engaged</th><th class="n"><span class="vi">Tỉ lệ tương tác %</span><span class="en">Engagement %</span></th><th class="n">Key events</th></tr><tr><td>—</td></tr></table></div></section></div><section class="card"><h2><span class="vi">Từ khoá đang theo dõi</span><span class="en">Tracked keywords</span></h2><div class="scroll"><table><tr><th class="">Query</th><th class="n">Clicks</th><th class="n"><span class="vi">Hiển thị</span><span class="en">Impr.</span></th><th class="n">CTR %</th><th class="n"><span class="vi">Vị trí</span><span class="en">Pos.</span></th></tr><tr><td>—</td></tr></table></div></section><div class="two"><section class="card"><h2><span class="vi">Kỹ thuật</span><span class="en">Technical</span></h2>—</section><section class="card"><h2>Ahrefs</h2><span class="vi">Không đọc được: feeldx.com chưa xác minh trên gói Ahrefs miễn phí.</span><span class="en">Not read: feeldx.com is not verified on the free Ahrefs plan.</span></section></div></div><script>var LANG='en';function setL(l){LANG=l;localStorage.setItem('dxl-lang-v2',l);
+document.body.classList.toggle('en',l==='en');document.querySelectorAll('.lt button').forEach(function(b){b.classList.toggle('on',b.dataset.l===l)});}
+document.querySelectorAll('.lt button').forEach(function(b){b.onclick=function(){setL(b.dataset.l)}});setL(LANG);</script></body></html>
