@@ -1,0 +1,425 @@
+{
+ "date": "2026-12-12",
+ "site": "feeldx.com",
+ "provenance": {
+  "method": "Read by hand in Chrome (claude-in-chrome) by the Marketing Hub worker, job seo_report_daily; fdx-daily-report-date skill.",
+  "gsc": "GSC UI, URL-prefix property https://www.feeldx.com/ (tram@feeldx.com.au), Performance > Search results, last 28 days: totals, queries and pages tables. sc-domain:feeldx.com and https://feeldx.com/ still say 'no access'.",
+  "ga4": "GA4 UI, property 'FeelDX - GA4' (309588561): Traffic acquisition (channel group + session source/medium, all 21 rows) and User acquisition, custom range 2026-11-14 to 2026-12-11.",
+  "ahrefs": "NOT READ: the Claude in Chrome extension refuses navigation to app.ahrefs.com ('Navigation to this domain is not allowed'). Ahrefs API not tried (Insufficient plan)."
+ },
+ "windows": {
+  "gsc": "2026-11-13 → 2026-12-10",
+  "ga4": "2026-11-14 → 2026-12-11",
+  "ahrefs": null
+ },
+ "gsc_28d": {
+  "clicks": 95,
+  "impressions": 10809,
+  "ctr_pct": 0.9,
+  "avg_position": 22.8,
+  "queries_with_impressions": 741,
+  "brand_clicks": 50,
+  "brand_clicks_share_pct": 52.6,
+  "clicked_queries": [
+   {
+    "q": "feeldx",
+    "clicks": 29,
+    "impressions": 84,
+    "ctr_pct": 34.5,
+    "position": 1.0
+   },
+   {
+    "q": "feeldx pty ltd",
+    "clicks": 21,
+    "impressions": 46,
+    "ctr_pct": 45.7,
+    "position": 1.0
+   },
+   {
+    "q": "basis of schedule",
+    "clicks": 1,
+    "impressions": 28,
+    "ctr_pct": 3.6,
+    "position": 4.5
+   },
+   {
+    "q": "window analysis delay method",
+    "clicks": 1,
+    "impressions": 6,
+    "ctr_pct": 16.7,
+    "position": 8.7
+   },
+   {
+    "q": "delay analysis methods",
+    "clicks": 1,
+    "impressions": 3,
+    "ctr_pct": 33.3,
+    "position": 23.0
+   },
+   {
+    "q": "visualisation 3d",
+    "clicks": 1,
+    "impressions": 2,
+    "ctr_pct": 50.0,
+    "position": 40.0
+   }
+  ],
+  "top_queries": [
+   {
+    "q": "defense bim software",
+    "clicks": 0,
+    "impressions": 238,
+    "ctr_pct": 0,
+    "position": 60.8
+   },
+   {
+    "q": "3d rendering",
+    "clicks": 0,
+    "impressions": 162,
+    "ctr_pct": 0,
+    "position": 30.9
+   },
+   {
+    "q": "4d coordination hyperscale construction",
+    "clicks": 0,
+    "impressions": 133,
+    "ctr_pct": 0,
+    "position": 59.6
+   },
+   {
+    "q": "5d bim",
+    "clicks": 0,
+    "impressions": 132,
+    "ctr_pct": 0,
+    "position": 46.9
+   },
+   {
+    "q": "military construction bim software",
+    "clicks": 0,
+    "impressions": 124,
+    "ctr_pct": 0,
+    "position": 64.9
+   },
+   {
+    "q": "3d model rendering",
+    "clicks": 0,
+    "impressions": 113,
+    "ctr_pct": 0,
+    "position": 23.8
+   }
+  ],
+  "top_pages": [
+   {
+    "page": "/",
+    "clicks": 60,
+    "impressions": 458,
+    "ctr_pct": 13.1,
+    "position": 7.4
+   },
+   {
+    "page": "/about-us",
+    "clicks": 4,
+    "impressions": 242,
+    "ctr_pct": 1.7,
+    "position": 3.2
+   },
+   {
+    "page": "/services",
+    "clicks": 3,
+    "impressions": 217,
+    "ctr_pct": 1.4,
+    "position": 2.8
+   },
+   {
+    "page": "/news/the-art-of-rendering-a-3d-model",
+    "clicks": 2,
+    "impressions": 1170,
+    "ctr_pct": 0.2,
+    "position": 22.0
+   },
+   {
+    "page": "/news/gc21-programme-requirements-for-nsw-government-work",
+    "clicks": 2,
+    "impressions": 543,
+    "ctr_pct": 0.4,
+    "position": 8.0
+   },
+   {
+    "page": "/news/baseline-vs-current-programme-how-builders-manage-change-without-losing-the-evidence",
+    "clicks": 2,
+    "impressions": 527,
+    "ctr_pct": 0.4,
+    "position": 6.2
+   },
+   {
+    "page": "/news/float-in-a-construction-programme-who-owns-it",
+    "clicks": 2,
+    "impressions": 334,
+    "ctr_pct": 0.6,
+    "position": 10.1
+   },
+   {
+    "page": "/news/hard-constraints-in-a-construction-programme-why-they-break-your-dates",
+    "clicks": 2,
+    "impressions": 291,
+    "ctr_pct": 0.7,
+    "position": 7.8
+   },
+   {
+    "page": "/news/delay-analysis-methods-match-the-method-to-the-records-you-have",
+    "clicks": 2,
+    "impressions": 155,
+    "ctr_pct": 1.3,
+    "position": 14.2
+   },
+   {
+    "page": "/news/basis-of-schedule-what-to-include-so-assessors-trust-your-dates",
+    "clicks": 2,
+    "impressions": 135,
+    "ctr_pct": 1.5,
+    "position": 7.9
+   }
+  ],
+  "page_one_queries": null,
+  "top3_queries": null,
+  "daily": []
+ },
+ "gsc_rank_movement": null,
+ "ga4_28d": {
+  "sessions": 1039,
+  "engaged_sessions": 306,
+  "engagement_rate_pct": 29.45,
+  "key_events": 8,
+  "session_key_event_rate_pct": 0.58,
+  "users": 907,
+  "new_users": 890,
+  "returning_users": 49,
+  "avg_engagement_time": "0m 15s",
+  "events_per_session": 3.96,
+  "total_events": 4110,
+  "channel_breakdown": [
+   {
+    "name": "Direct",
+    "sessions": 588,
+    "engaged_sessions": 92,
+    "engagement_rate_pct": 15.65,
+    "key_events": 5
+   },
+   {
+    "name": "Paid Search",
+    "sessions": 164,
+    "engaged_sessions": 92,
+    "engagement_rate_pct": 56.1,
+    "key_events": 0
+   },
+   {
+    "name": "Organic Search",
+    "sessions": 154,
+    "engaged_sessions": 72,
+    "engagement_rate_pct": 46.75,
+    "key_events": 0
+   },
+   {
+    "name": "Display",
+    "sessions": 46,
+    "engaged_sessions": 12,
+    "engagement_rate_pct": 26.09,
+    "key_events": 0
+   },
+   {
+    "name": "Referral",
+    "sessions": 41,
+    "engaged_sessions": 27,
+    "engagement_rate_pct": 65.85,
+    "key_events": 3
+   },
+   {
+    "name": "Paid Video",
+    "sessions": 23,
+    "engaged_sessions": 7,
+    "engagement_rate_pct": 30.43,
+    "key_events": 0
+   },
+   {
+    "name": "Organic Social",
+    "sessions": 14,
+    "engaged_sessions": 2,
+    "engagement_rate_pct": 14.29,
+    "key_events": 0
+   },
+   {
+    "name": "Cross-network",
+    "sessions": 7,
+    "engaged_sessions": 2,
+    "engagement_rate_pct": 28.57,
+    "key_events": 0
+   },
+   {
+    "name": "Unassigned",
+    "sessions": 1,
+    "engaged_sessions": 0,
+    "engagement_rate_pct": 0.0,
+    "key_events": 0
+   }
+  ],
+  "source_medium_top": [
+   {
+    "name": "(direct) / (none)",
+    "sessions": 588,
+    "engaged_sessions": 92,
+    "engagement_rate_pct": 15.65,
+    "key_events": 5
+   },
+   {
+    "name": "google / cpc",
+    "sessions": 233,
+    "engaged_sessions": 111,
+    "engagement_rate_pct": 47.64,
+    "key_events": 0
+   },
+   {
+    "name": "google / organic",
+    "sessions": 139,
+    "engaged_sessions": 62,
+    "engagement_rate_pct": 44.6,
+    "key_events": 0
+   },
+   {
+    "name": "topcv.vn / referral",
+    "sessions": 29,
+    "engaged_sessions": 23,
+    "engagement_rate_pct": 79.31,
+    "key_events": 1
+   },
+   {
+    "name": "bing / organic",
+    "sessions": 15,
+    "engaged_sessions": 10,
+    "engagement_rate_pct": 66.67,
+    "key_events": 0
+   },
+   {
+    "name": "(data not available)",
+    "sessions": 7,
+    "engaged_sessions": 2,
+    "engagement_rate_pct": 28.57,
+    "key_events": 0
+   },
+   {
+    "name": "linkedin / social",
+    "sessions": 6,
+    "engaged_sessions": 0,
+    "engagement_rate_pct": 0.0,
+    "key_events": 0
+   },
+   {
+    "name": "facebook / social",
+    "sessions": 3,
+    "engaged_sessions": 0,
+    "engagement_rate_pct": 0.0,
+    "key_events": 0
+   },
+   {
+    "name": "linkedin.com / referral",
+    "sessions": 3,
+    "engaged_sessions": 2,
+    "engagement_rate_pct": 66.67,
+    "key_events": 0
+   },
+   {
+    "name": "aocr.org / referral",
+    "sessions": 2,
+    "engaged_sessions": 0,
+    "engagement_rate_pct": 0.0,
+    "key_events": 0
+   },
+   {
+    "name": "marketing-hub-tram-fdx.vercel.app / referral",
+    "sessions": 2,
+    "engaged_sessions": 1,
+    "engagement_rate_pct": 50.0,
+    "key_events": 0
+   },
+   {
+    "name": "serpcraft.online / referral",
+    "sessions": 2,
+    "engaged_sessions": 0,
+    "engagement_rate_pct": 0.0,
+    "key_events": 0
+   },
+   {
+    "name": "webgrity.net / referral",
+    "sessions": 1,
+    "engaged_sessions": 1,
+    "engagement_rate_pct": 100.0,
+    "key_events": 2
+   }
+  ],
+  "ai_assistant_channel": {
+   "sessions": 0,
+   "share_of_sessions_pct": 0.0,
+   "engaged_sessions": 0,
+   "engagement_rate_pct": null,
+   "key_events": 0,
+   "sources": [],
+   "note": "All 21 session source/medium rows checked; none from ChatGPT, Perplexity, Gemini, Claude or Copilot."
+  },
+  "daily": []
+ },
+ "ahrefs": null,
+ "ai_visibility": null,
+ "technical_health": null,
+ "errors": [
+  {
+   "source": "ahrefs",
+   "msg": "app.ahrefs.com blocked by the Chrome extension's site permissions; DR, referring domains, organic keywords not read"
+  },
+  {
+   "source": "gsc",
+   "msg": "Daily series, page-one/top-3 query counts and tracked-keyword movement not read today (28-day totals, queries and pages only)"
+  },
+  {
+   "source": "ga4",
+   "msg": "Daily session series not read today (28-day totals only)"
+  }
+ ],
+ "previous": {
+  "date": "2026-12-11",
+  "gsc_28d": {
+   "clicks": 96,
+   "impressions": 10260,
+   "ctr_pct": 0.9,
+   "avg_position": 23.3,
+   "queries_with_impressions": 697
+  },
+  "gsc_date": "2026-12-07",
+  "ga4_28d": {
+   "sessions": 1034,
+   "engaged_sessions": 303,
+   "engagement_rate_pct": 29.3,
+   "key_events": 9,
+   "users": 906
+  }
+ },
+ "commentary": {
+  "vi": "GSC (13/11–10/12, property https://www.feeldx.com/): 95 click (7/12: 96), 10.809 hiển thị, CTR 0,9 %, vị trí TB 22,8; 50/95 click từ tìm kiếm thương hiệu (feeldx, feeldx pty ltd). GA4 (14/11–11/12): 1.039 session (11/12: 1.034), 907 người dùng, tỉ lệ tương tác 29,45 %, 8 sự kiện chính, 0 session từ trợ lý AI. Ahrefs không đọc được: extension Chrome không cho mở app.ahrefs.com.",
+  "en": "GSC (13 Nov–10 Dec, property https://www.feeldx.com/): 95 clicks (7 Dec: 96), 10,809 impressions, 0.9% CTR, avg position 22.8; 50 of 95 clicks from brand searches (feeldx, feeldx pty ltd). GA4 (14 Nov–11 Dec): 1,039 sessions (11 Dec: 1,034), 907 users, 29.45% engagement rate, 8 key events, 0 AI-assistant sessions. Ahrefs could not be read: the Chrome extension does not allow app.ahrefs.com.",
+  "by": "Claude (Chrome read)",
+  "verdict_vi": "GSC đọc lại được qua property www; Ahrefs vẫn thiếu",
+  "verdict_en": "GSC readable again via the www property; Ahrefs still missing",
+  "rating": "ok",
+  "actions_vi": [
+   "Cho phép app.ahrefs.com trong cài đặt site của extension Claude in Chrome để đọc DR, referring domains, organic keywords.",
+   "Trang /news/the-art-of-rendering-a-3d-model có 1.170 hiển thị nhưng chỉ 2 click (CTR 0,2 %): xem lại title/meta."
+  ],
+  "actions_en": [
+   "Allow app.ahrefs.com in the Claude in Chrome extension's site settings so DR, referring domains and organic keywords can be read.",
+   "/news/the-art-of-rendering-a-3d-model has 1,170 impressions but 2 clicks (0.2% CTR): review its title and meta description."
+  ]
+ },
+ "notes": {
+  "vi": "GSC (13/11–10/12, property https://www.feeldx.com/): 95 click (7/12: 96), 10.809 hiển thị, CTR 0,9 %, vị trí TB 22,8; 50/95 click từ tìm kiếm thương hiệu (feeldx, feeldx pty ltd). GA4 (14/11–11/12): 1.039 session (11/12: 1.034), 907 người dùng, tỉ lệ tương tác 29,45 %, 8 sự kiện chính, 0 session từ trợ lý AI. Ahrefs không đọc được: extension Chrome không cho mở app.ahrefs.com.",
+  "en": "GSC (13 Nov–10 Dec, property https://www.feeldx.com/): 95 clicks (7 Dec: 96), 10,809 impressions, 0.9% CTR, avg position 22.8; 50 of 95 clicks from brand searches (feeldx, feeldx pty ltd). GA4 (14 Nov–11 Dec): 1,039 sessions (11 Dec: 1,034), 907 users, 29.45% engagement rate, 8 key events, 0 AI-assistant sessions. Ahrefs could not be read: the Chrome extension does not allow app.ahrefs.com."
+ },
+ "commentary_input": null
+}

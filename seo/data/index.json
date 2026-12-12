@@ -154,7 +154,14 @@
    "report": "archive/2026-12-11.html",
    "label_vi": "GA4 1.034 session · GSC, Ahrefs không đọc được",
    "label_en": "GA4 1,034 sessions · GSC, Ahrefs not readable"
+  },
+  {
+   "date": "2026-12-12",
+   "data": "data/2026-12-12.json",
+   "report": "archive/2026-12-12.html",
+   "label_vi": "GSC 95 click, 10.809 hiển thị · GA4 1.039 session · Ahrefs không đọc được",
+   "label_en": "GSC 95 clicks, 10,809 impressions · GA4 1,039 sessions · Ahrefs not readable"
   }
  ],
- "latest": "2026-12-11"
+ "latest": "2026-12-12"
 }
