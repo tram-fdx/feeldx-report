@@ -1,0 +1,988 @@
+{
+ "run_date": "2026-12-14",
+ "timezone": "Asia/Ho_Chi_Minh",
+ "status": "partial",
+ "notes": "Scheduled run 14 Dec 2026 via Chrome (Browser 1, macOS). GSC, GA4, LinkedIn (Highlights, Followers, Visitors, Search appearances, Competitors), public FB/IG/YT and technical checks read live. LinkedIn posts table rendered only one row (11 Dec post); other rows retained from earlier reads. GA4 Insights not opened - insights: [] (unable to read). Facebook post count not shown - not tracked. Ahrefs not used (domain not verified).",
+ "window_policy": {
+  "chosen": "per-source latest",
+  "decided_by": "user, 2026-09-17",
+  "gsc": "2026-11-14..2026-12-11 (Google latest day 11 Dec, final day not finalised); prev 2026-10-17..2026-11-13",
+  "ga4": "2026-11-17..2026-12-14 to RUN_DATE; 14 Dec part-day; prev 2026-10-19..2026-11-16",
+  "linkedin": "Highlights/followers/visitors/competitors 2026-11-12..2026-12-11; search appearances 2026-12-05..2026-12-11",
+  "technical": "2026-12-14 live fetch",
+  "note": "GSC and GA4 windows deliberately DO NOT match; do not compare GSC clicks with GA4 organic sessions."
+ },
+ "gsc": {
+  "windows": {
+   "current": "2026-11-14..2026-12-11",
+   "previous": "2026-10-17..2026-11-13",
+   "latest_data_day": "2026-12-11"
+  },
+  "provenance": "read live via Chrome 2026-12-14 (date, query, page, country, device, indexing, sitemaps, CWV)",
+  "totals": {
+   "clicks": 97,
+   "impressions": 10869,
+   "ctr_pct": 0.89,
+   "position": 22.7
+  },
+  "previous_totals": {
+   "clicks": 82,
+   "impressions": 7218,
+   "ctr_pct": 1.14,
+   "position": 27.9,
+   "note": "computed from daily rows (position impression-weighted)"
+  },
+  "change": {
+   "clicks_pct": 18.3,
+   "impressions_pct": 50.6,
+   "ctr_pp": -0.25,
+   "position_delta": -5.2
+  },
+  "daily_current": [
+   [
+    "1114",
+    0,
+    277
+   ],
+   [
+    "1115",
+    3,
+    368
+   ],
+   [
+    "1116",
+    4,
+    393
+   ],
+   [
+    "1117",
+    5,
+    510
+   ],
+   [
+    "1118",
+    1,
+    376
+   ],
+   [
+    "1119",
+    3,
+    319
+   ],
+   [
+    "1120",
+    1,
+    245
+   ],
+   [
+    "1121",
+    0,
+    207
+   ],
+   [
+    "1122",
+    2,
+    338
+   ],
+   [
+    "1123",
+    2,
+    390
+   ],
+   [
+    "1124",
+    4,
+    372
+   ],
+   [
+    "1125",
+    6,
+    406
+   ],
+   [
+    "1126",
+    5,
+    518
+   ],
+   [
+    "1127",
+    1,
+    294
+   ],
+   [
+    "1128",
+    0,
+    287
+   ],
+   [
+    "1129",
+    2,
+    394
+   ],
+   [
+    "1130",
+    4,
+    471
+   ],
+   [
+    "1201",
+    4,
+    520
+   ],
+   [
+    "1202",
+    7,
+    458
+   ],
+   [
+    "1203",
+    7,
+    558
+   ],
+   [
+    "1204",
+    4,
+    327
+   ],
+   [
+    "1205",
+    1,
+    242
+   ],
+   [
+    "1206",
+    5,
+    380
+   ],
+   [
+    "1207",
+    5,
+    472
+   ],
+   [
+    "1208",
+    6,
+    431
+   ],
+   [
+    "1209",
+    7,
+    463
+   ],
+   [
+    "1210",
+    3,
+    502
+   ],
+   [
+    "1211",
+    5,
+    351
+   ]
+  ],
+  "blocks_7d_current": [
+   [
+    "2026-11-14",
+    "2026-11-20",
+    17,
+    2488
+   ],
+   [
+    "2026-11-21",
+    "2026-11-27",
+    20,
+    2525
+   ],
+   [
+    "2026-11-28",
+    "2026-12-04",
+    28,
+    3015
+   ],
+   [
+    "2026-12-05",
+    "2026-12-11",
+    32,
+    2841
+   ]
+  ],
+  "blocks_7d_previous": [
+   [
+    "2026-10-17",
+    "2026-10-23",
+    4,
+    1208
+   ],
+   [
+    "2026-10-24",
+    "2026-10-30",
+    20,
+    1486
+   ],
+   [
+    "2026-10-31",
+    "2026-11-06",
+    26,
+    2301
+   ],
+   [
+    "2026-11-07",
+    "2026-11-13",
+    32,
+    2223
+   ]
+  ],
+  "rolling_window_note": "+50.6% impressions is inflated by a very low start of the previous window (4 clicks/1,208 impressions in its first week). Last week of each window: 32 vs 32 clicks, 2,841 vs 2,223 impressions (+27.8%).",
+  "last_complete_week_sun_sat": {
+   "2026-11-29..2026-12-05": [
+    29,
+    2970
+   ],
+   "prev 2026-11-22..2026-11-28": [
+    20,
+    2605
+   ],
+   "2026-11-15..2026-11-21": [
+    17,
+    2418
+   ],
+   "2026-11-08..2026-11-14": [
+    30,
+    2267
+   ]
+  },
+  "week_to_date_2026-12-06..12-11": [
+   31,
+   2599
+  ],
+  "queries_total": 759,
+  "query_table_clicks": 55,
+  "brand": {
+   "queries": 3,
+   "clicks": 51,
+   "impressions": 143,
+   "top": [
+    [
+     "feeldx",
+     29,
+     83,
+     1.0
+    ],
+    [
+     "feeldx pty ltd",
+     22,
+     49,
+     2.6
+    ],
+    [
+     "feel dx",
+     0,
+     11,
+     null
+    ]
+   ]
+  },
+  "nonbrand_with_clicks": [
+   [
+    "basis of schedule",
+    1,
+    26,
+    4.7
+   ],
+   [
+    "window analysis delay method",
+    1,
+    6,
+    8.7
+   ],
+   [
+    "delay analysis methods",
+    1,
+    3,
+    23.0
+   ],
+   [
+    "visualisation 3d",
+    1,
+    2,
+    40.0
+   ]
+  ],
+  "top_by_impr_zero_click": [
+   [
+    "defense bim software",
+    230,
+    63.2
+   ],
+   [
+    "3d rendering",
+    140,
+    31.4
+   ],
+   [
+    "5d bim",
+    135,
+    47.0
+   ],
+   [
+    "4d coordination hyperscale construction",
+    123,
+    59.8
+   ],
+   [
+    "military construction bim software",
+    120,
+    66.2
+   ],
+   [
+    "3d model rendering",
+    111,
+    23.5
+   ]
+  ],
+  "striking_distance": [
+   [
+    "3d rendering optimal 3d",
+    96,
+    8.7
+   ],
+   [
+    "gc21 contract",
+    95,
+    10.1
+   ],
+   [
+    "extension of time claim analysis",
+    48,
+    17.8
+   ],
+   [
+    "construction tender animation",
+    45,
+    15.2
+   ],
+   [
+    "ai-accelerated rendering",
+    39,
+    13.9
+   ],
+   [
+    "rendering art",
+    28,
+    10.0
+   ]
+  ],
+  "pages_count": 136,
+  "pages_top": [
+   [
+    "/news/the-art-of-rendering-a-3d-model",
+    2,
+    1133,
+    21.2
+   ],
+   [
+    "/news/exploring-5d-bim-software-solutions",
+    0,
+    673,
+    39.1
+   ],
+   [
+    "/news/gc21-programme-requirements-for-nsw-government-work",
+    2,
+    550,
+    8.0
+   ],
+   [
+    "/news/baseline-vs-current-programme-how-builders-manage-change-without-losing-the-evidence",
+    2,
+    538,
+    6.3
+   ],
+   [
+    "/",
+    60,
+    459,
+    7.5
+   ],
+   [
+    "/news/the-critical-role-of-project-controls-manager-in-construction",
+    0,
+    453,
+    40.6
+   ],
+   [
+    "/news/understanding-the-components-of-a-project-control-plan",
+    0,
+    428,
+    46.2
+   ],
+   [
+    "/news/the-role-of-4d-simulation-in-bim-projects",
+    0,
+    422,
+    46.4
+   ],
+   [
+    "/news/bim-and-4d-modelling-revolutionise-australian-defence-construction",
+    0,
+    404,
+    64.9
+   ],
+   [
+    "/about-us",
+    4,
+    240,
+    3.2
+   ],
+   [
+    "/services",
+    3,
+    217,
+    2.9
+   ]
+  ],
+  "countries": [
+   [
+    "Australia",
+    48,
+    3456,
+    1.4,
+    17.4
+   ],
+   [
+    "Vietnam",
+    32,
+    183,
+    17.5,
+    10.7
+   ],
+   [
+    "United Kingdom",
+    3,
+    950,
+    0.3,
+    23.5
+   ],
+   [
+    "India",
+    3,
+    400,
+    0.8,
+    25.9
+   ],
+   [
+    "Sri Lanka",
+    2,
+    21,
+    9.5,
+    4.5
+   ],
+   [
+    "United States",
+    1,
+    1973,
+    0.1,
+    31.0
+   ],
+   [
+    "Indonesia",
+    1,
+    137,
+    0.7,
+    11.7
+   ],
+   [
+    "Philippines",
+    1,
+    122,
+    0.8,
+    10.6
+   ]
+  ],
+  "devices": [
+   [
+    "Desktop",
+    81,
+    7655,
+    1.1,
+    24.4
+   ],
+   [
+    "Mobile",
+    16,
+    3152,
+    0.5,
+    18.4
+   ],
+   [
+    "Tablet",
+    0,
+    62,
+    0.0,
+    31.5
+   ]
+  ],
+  "indexing": {
+   "indexed": 146,
+   "not_indexed": 13,
+   "updated": "2026-12-07",
+   "reasons": {
+    "Duplicate without user-selected canonical": 1,
+    "Alternate page with proper canonical tag": 1,
+    "Crawled - currently not indexed": 11,
+    "Discovered - currently not indexed": 0
+   }
+  },
+  "sitemaps": {
+   "submitted": 1,
+   "path": "/sitemap.xml",
+   "submitted_on": "2026-10-09",
+   "last_read": "2026-12-13",
+   "status": "Success",
+   "discovered_pages": 163
+  },
+  "core_web_vitals": {
+   "mobile": "not enough usage data",
+   "desktop": "0 poor / 0 need improvement / 0 good",
+   "updated": "2026-12-12"
+  }
+ },
+ "ga4": {
+  "windows": {
+   "current": "2026-11-17..2026-12-14",
+   "previous": "2026-10-19..2026-11-16",
+   "note": "14 Dec part-day"
+  },
+  "provenance": "Traffic acquisition and Pages and screens read live 2026-12-14; Insights not opened (unable to read)",
+  "insights": [],
+  "totals": {
+   "sessions": 1047,
+   "sessions_prev": 912,
+   "sessions_pct": 14.8,
+   "engaged_sessions": 311,
+   "engaged_prev": 277,
+   "engaged_pct": 12.27,
+   "engagement_rate_pct": 29.7,
+   "engagement_rate_prev": 30.37,
+   "engagement_rate_pct_change": -2.2,
+   "avg_engagement_time_s": 18,
+   "avg_engagement_time_prev_s": 15,
+   "events": 4197,
+   "events_prev": 3850,
+   "events_pct": 9.01,
+   "key_events": 8,
+   "key_events_prev": 8,
+   "session_key_event_rate_pct": 0.57,
+   "session_key_event_rate_prev": 0.55
+  },
+  "channels_sessions_current_prev": {
+   "Direct": [
+    595,
+    464
+   ],
+   "Paid Search": [
+    169,
+    134
+   ],
+   "Organic Search": [
+    160,
+    152
+   ],
+   "Display": [
+    38,
+    79
+   ],
+   "Referral": [
+    44,
+    36
+   ],
+   "Paid Video": [
+    17,
+    26
+   ],
+   "Organic Social": [
+    14,
+    14
+   ],
+   "Cross-network": [
+    8,
+    8
+   ],
+   "Unassigned": [
+    1,
+    4
+   ]
+  },
+  "channels_detail": {
+   "Direct": {
+    "eng_rate": 15.97,
+    "avg_eng": "6s",
+    "key_events": 5
+   },
+   "Paid Search": {
+    "eng_rate": 55.03,
+    "avg_eng": "19s",
+    "key_events": 0
+   },
+   "Organic Search": {
+    "eng_rate": 46.88,
+    "avg_eng": "1m08s",
+    "key_events": 0,
+    "prev_eng_rate": 56.58,
+    "prev_avg_eng": "37s",
+    "prev_key_events": 3
+   },
+   "Display": {
+    "eng_rate": 28.95,
+    "avg_eng": "7s",
+    "key_events": 0
+   },
+   "Referral": {
+    "eng_rate": 61.36,
+    "avg_eng": "18s",
+    "key_events": 3
+   },
+   "Paid Video": {
+    "eng_rate": 35.29,
+    "avg_eng": "5s",
+    "key_events": 0
+   },
+   "Organic Social": {
+    "eng_rate": 14.29,
+    "avg_eng": "3s",
+    "key_events": 0
+   },
+   "Cross-network": {
+    "eng_rate": 25.0,
+    "avg_eng": "4s",
+    "key_events": 0
+   },
+   "Unassigned": {
+    "eng_rate": 0,
+    "avg_eng": "35s",
+    "key_events": 0
+   }
+  },
+  "channels_note": "Direct +28.2% is the main driver; Display fell 79 -> 38. AI Assistant: no row in either window (0 sessions).",
+  "pages_views_cur_prev": [
+   [
+    "/",
+    502,
+    420
+   ],
+   [
+    "/technology",
+    184,
+    174
+   ],
+   [
+    "/services",
+    98,
+    137
+   ],
+   [
+    "/project-control",
+    63,
+    72
+   ],
+   [
+    "/our-work",
+    49,
+    41
+   ],
+   [
+    "/about-us",
+    38,
+    55
+   ],
+   [
+    "/news",
+    34,
+    22
+   ],
+   [
+    "/contact-us",
+    33,
+    42
+   ],
+   [
+    "/studio",
+    31,
+    35
+   ],
+   [
+    "/news/design-programme-vs-construction-programme-in-dc-contracts",
+    14,
+    0
+   ]
+  ],
+  "pages_total_views": [
+   1344,
+   1259
+  ]
+ },
+ "social": {
+  "provenance": "LinkedIn read live 2026-12-14 (Highlights, followers, visitors, search appearances, competitors). Posts table rendered 1 row; other rows retained from 2026-11-30 / 2026-11-26. Facebook, Instagram, YouTube public counts read live 2026-12-14.",
+  "windows": {
+   "linkedin_highlights_followers_visitors_competitors": "2026-11-12..2026-12-11",
+   "linkedin_search_appearances": "2026-12-05..2026-12-11",
+   "public_fb_ig_yt": "2026-12-14"
+  },
+  "facebook_followers": 391,
+  "instagram_followers": 214,
+  "instagram_posts": 495,
+  "youtube_subscribers": 12,
+  "youtube_videos": 14,
+  "linkedin": {
+   "impressions": 1080,
+   "impressions_pct": -29.4,
+   "reactions": 26,
+   "reactions_pct": -39.5,
+   "comments": 0,
+   "reposts": 1,
+   "total_followers": 3146,
+   "new_followers_30d": 6,
+   "new_followers_pct": -62.5,
+   "posts_30d_benchmark": 5,
+   "posts_pct": -61.5,
+   "posts_new": [
+    [
+     "Securing the early works and site establishment package...",
+     "Document",
+     47,
+     18,
+     "38.3%",
+     1,
+     0,
+     "40.43%",
+     "posted 2026-12-11"
+    ]
+   ],
+   "followers_location": [
+    [
+     "Greater Melbourne Area, Australia",
+     1141,
+     36.3
+    ],
+    [
+     "Greater Sydney Area, Australia",
+     250,
+     7.9
+    ],
+    [
+     "Greater Brisbane Area, Australia",
+     98,
+     3.1
+    ],
+    [
+     "Greater Perth Area, Australia",
+     94,
+     3.0
+    ],
+    [
+     "Greater Adelaide Area, Australia",
+     47,
+     1.5
+    ],
+    [
+     "Metro Manila, Philippines",
+     46,
+     1.5
+    ],
+    [
+     "Ho Chi Minh City Metropolitan Area, Vietnam",
+     39,
+     1.2
+    ]
+   ],
+   "page_views": 155,
+   "page_views_pct": 40.9,
+   "unique_visitors": 51,
+   "unique_visitors_pct": 8.5,
+   "custom_button_clicks": 0,
+   "visitors_job_function": [
+    [
+     "Business Development",
+     26,
+     16.8
+    ],
+    [
+     "Engineering",
+     23,
+     14.8
+    ],
+    [
+     "Customer Success and Support",
+     14,
+     9.0
+    ],
+    [
+     "Sales",
+     12,
+     7.7
+    ],
+    [
+     "Human Resources",
+     11,
+     7.1
+    ],
+    [
+     "Arts and Design",
+     10,
+     6.5
+    ],
+    [
+     "Operations",
+     8,
+     5.2
+    ],
+    [
+     "Marketing",
+     2,
+     1.3
+    ]
+   ],
+   "visitors_desktop": 100,
+   "visitors_mobile": 55,
+   "search_appearances_7d": 391,
+   "search_appearances_pct": 34.4,
+   "top_keyword": "Feeldx Au",
+   "competitors_30d": [
+    [
+     "Laminar Projects",
+     104876,
+     "new 333",
+     "posts 3",
+     "comments 1",
+     "reactions 160"
+    ],
+    [
+     "VISUAL5D GROUP",
+     3639,
+     "new 3",
+     "posts 4",
+     "comments 0",
+     "reactions 27"
+    ],
+    [
+     "Solid Support Pty Ltd",
+     3529,
+     "new 55",
+     "posts 8",
+     "comments 5",
+     "reactions 162"
+    ],
+    [
+     "FeelDX",
+     3146,
+     "new 6 -62.5%",
+     "posts 5 -61.5%",
+     "comments 0",
+     "reactions 26 -39.5%"
+    ],
+    [
+     "Water Infrastructure Services",
+     762,
+     "new 24",
+     "posts 0",
+     "comments 0",
+     "reactions 0"
+    ],
+    [
+     "Time Planning & Programming",
+     646,
+     "new 2",
+     "posts 1",
+     "comments 0",
+     "reactions 3"
+    ],
+    [
+     "XL CONSULTING AU",
+     453,
+     "new 8",
+     "posts 0",
+     "comments 0",
+     "reactions 0"
+    ],
+    [
+     "Greenwich Planning",
+     186,
+     "new 1",
+     "posts 0",
+     "comments 0",
+     "reactions 0"
+    ],
+    [
+     "DX Living",
+     143,
+     "new 2",
+     "posts 9",
+     "comments 0",
+     "reactions 25"
+    ]
+   ]
+  }
+ },
+ "technical": {
+  "read": "2026-12-14",
+  "windows": {
+   "technical": "2026-12-14 live fetch"
+  },
+  "provenance": "fetch via javascript_tool on feeldx.com tab (7 pages + sitemap + robots; /, /about-us, /news, /contact-us not re-fetched - 2026-12-10 values hold)",
+  "http": {
+   "/faq": 404,
+   "/studio-draft": 200,
+   "/aec": 200,
+   "/services": 200,
+   "/our-work": 200,
+   "/technology": 200,
+   "/project-control": 200
+  },
+  "title_len": {
+   "/faq": 89,
+   "/studio-draft": 6,
+   "/aec": 64,
+   "/services": 54,
+   "/our-work": 60,
+   "/technology": 55,
+   "/project-control": 65
+  },
+  "meta_len": {
+   "/faq": 113,
+   "/studio-draft": 0,
+   "/aec": 178,
+   "/services": 150,
+   "/our-work": 151,
+   "/technology": 141,
+   "/project-control": 140
+  },
+  "h1_present": {
+   "/faq": false,
+   "/studio-draft": true,
+   "/aec": true,
+   "/services": true,
+   "/our-work": true,
+   "/technology": true,
+   "/project-control": true
+  },
+  "canonical_present": {
+   "/faq": true,
+   "/studio-draft": true,
+   "/aec": true,
+   "/services": true,
+   "/our-work": true,
+   "/technology": true,
+   "/project-control": true
+  },
+  "sitemap": {
+   "urls": 163,
+   "broken_loc": 0,
+   "lastmod_present": true,
+   "urls_without_lastmod": 3,
+   "studio_draft_included": false,
+   "faq_in_sitemap": true
+  },
+  "robots": "User-agent: * / Disallow: (empty) / Sitemap: https://www.feeldx.com/sitemap.xml",
+  "faq_note": "/faq returns real 404 (SPA shell); not resolved."
+ }
+}
