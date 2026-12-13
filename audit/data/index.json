@@ -146,8 +146,8 @@
    "date": "2026-12-07",
    "data": "data/2026-12-07.json",
    "report": "archive/2026-12-07.html",
-   "label_vi": "Health 84 · 159 trang · TTFB TB 561 ms",
-   "label_en": "Health 84 · 159 pages · mean TTFB 561 ms"
+   "label_vi": "Giảm 1 điểm vì máy chủ chậm hơn",
+   "label_en": "Down 1 point on slower server response"
   }
  ],
  "latest": "2026-12-07"
