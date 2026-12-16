@@ -1,0 +1,643 @@
+{
+ "date": "2026-12-17",
+ "site": "feeldx.com",
+ "provenance": {
+  "method": "Read by hand in Chrome (claude-in-chrome) by the Marketing Hub worker, job seo_report_daily; fdx-daily-report-date skill.",
+  "gsc": "GSC UI, URL-prefix property https://www.feeldx.com/, Performance > Search results, last 28 days (UI: 17 Nov–14 Dec 2026), all four metrics on: totals card (98 clicks, 11.1K impressions, 0.9% CTR, 22.3 position), full queries table (775 rows; top-10/top-3/brand counts computed from it), pages table (142 rows) and Dates table (28 rows; impressions total 11,140 = sum of daily rows).",
+  "ga4": "GA4 UI, property 'FeelDX - GA4' (309588561), custom range 2026-11-19 to 2026-12-16: Traffic acquisition (channel group, 10 rows; session source/medium, 23 rows) and User acquisition totals. avg_engagement_time = 'Average online session engagement' from Traffic acquisition.",
+  "ahrefs": "NOT READ: app.ahrefs.com Site Explorer (feeldx.com, subdomains) showed 'Domain not verified' (free plan only covers verified domains). Ahrefs API not tried (Insufficient plan)."
+ },
+ "windows": {
+  "gsc": "2026-11-17 → 2026-12-14",
+  "ga4": "2026-11-19 → 2026-12-16",
+  "ahrefs": null
+ },
+ "gsc_28d": {
+  "clicks": 98,
+  "impressions": 11140,
+  "ctr_pct": 0.9,
+  "avg_position": 22.3,
+  "queries_with_impressions": 775,
+  "brand_clicks": 56,
+  "brand_clicks_share_pct": 57.1,
+  "clicked_queries": [
+   {
+    "q": "feeldx",
+    "clicks": 32,
+    "impressions": 86,
+    "ctr_pct": 37.2,
+    "position": 1.0
+   },
+   {
+    "q": "feeldx pty ltd",
+    "clicks": 23,
+    "impressions": 50,
+    "ctr_pct": 46.0,
+    "position": 2.6
+   },
+   {
+    "q": "basis of schedule",
+    "clicks": 1,
+    "impressions": 24,
+    "ctr_pct": 4.2,
+    "position": 3.9
+   },
+   {
+    "q": "feel dx",
+    "clicks": 1,
+    "impressions": 12,
+    "ctr_pct": 8.3,
+    "position": 1.0
+   },
+   {
+    "q": "window analysis delay method",
+    "clicks": 1,
+    "impressions": 6,
+    "ctr_pct": 16.7,
+    "position": 8.7
+   },
+   {
+    "q": "delay analysis methods",
+    "clicks": 1,
+    "impressions": 3,
+    "ctr_pct": 33.3,
+    "position": 27.7
+   },
+   {
+    "q": "visualisation 3d",
+    "clicks": 1,
+    "impressions": 2,
+    "ctr_pct": 50.0,
+    "position": 40.0
+   }
+  ],
+  "top_queries": [
+   {
+    "q": "defense bim software",
+    "clicks": 0,
+    "impressions": 224,
+    "ctr_pct": 0,
+    "position": 68.4
+   },
+   {
+    "q": "5d bim",
+    "clicks": 0,
+    "impressions": 130,
+    "ctr_pct": 0,
+    "position": 48.7
+   },
+   {
+    "q": "3d rendering",
+    "clicks": 0,
+    "impressions": 112,
+    "ctr_pct": 0,
+    "position": 30.6
+   },
+   {
+    "q": "gc21 contract",
+    "clicks": 0,
+    "impressions": 110,
+    "ctr_pct": 0,
+    "position": 11.4
+   },
+   {
+    "q": "military construction bim software",
+    "clicks": 0,
+    "impressions": 109,
+    "ctr_pct": 0,
+    "position": 73.2
+   },
+   {
+    "q": "3d model rendering",
+    "clicks": 0,
+    "impressions": 101,
+    "ctr_pct": 0,
+    "position": 22.1
+   }
+  ],
+  "top_pages": [
+   {
+    "page": "/",
+    "clicks": 62,
+    "impressions": 453,
+    "ctr_pct": 13.7,
+    "position": 7.6
+   },
+   {
+    "page": "/about-us",
+    "clicks": 4,
+    "impressions": 240,
+    "ctr_pct": 1.7,
+    "position": 3.2
+   },
+   {
+    "page": "/news/the-art-of-rendering-a-3d-model",
+    "clicks": 2,
+    "impressions": 989,
+    "ctr_pct": 0.2,
+    "position": 20.0
+   },
+   {
+    "page": "/news/gc21-programme-requirements-for-nsw-government-work",
+    "clicks": 2,
+    "impressions": 611,
+    "ctr_pct": 0.3,
+    "position": 8.4
+   },
+   {
+    "page": "/news/hard-constraints-in-a-construction-programme-why-they-break-your-dates",
+    "clicks": 2,
+    "impressions": 335,
+    "ctr_pct": 0.6,
+    "position": 8.0
+   },
+   {
+    "page": "/news/float-in-a-construction-programme-who-owns-it",
+    "clicks": 2,
+    "impressions": 331,
+    "ctr_pct": 0.6,
+    "position": 10.5
+   },
+   {
+    "page": "/services",
+    "clicks": 2,
+    "impressions": 211,
+    "ctr_pct": 0.9,
+    "position": 3.0
+   },
+   {
+    "page": "/contact-us",
+    "clicks": 2,
+    "impressions": 177,
+    "ctr_pct": 1.1,
+    "position": 2.2
+   },
+   {
+    "page": "/news/delay-analysis-methods-match-the-method-to-the-records-you-have",
+    "clicks": 2,
+    "impressions": 146,
+    "ctr_pct": 1.4,
+    "position": 13.4
+   },
+   {
+    "page": "/news/how-to-write-a-construction-methodology-statement-for-a-tender",
+    "clicks": 2,
+    "impressions": 134,
+    "ctr_pct": 1.5,
+    "position": 4.5
+   }
+  ],
+  "page_one_queries": 243,
+  "top3_queries": 45,
+  "daily": [
+   {
+    "d": "2026-11-17",
+    "clicks": 5,
+    "impressions": 510,
+    "ctr_pct": 1.0,
+    "position": 27.5
+   },
+   {
+    "d": "2026-11-18",
+    "clicks": 1,
+    "impressions": 376,
+    "ctr_pct": 0.3,
+    "position": 18.7
+   },
+   {
+    "d": "2026-11-19",
+    "clicks": 3,
+    "impressions": 319,
+    "ctr_pct": 0.9,
+    "position": 22.3
+   },
+   {
+    "d": "2026-11-20",
+    "clicks": 1,
+    "impressions": 245,
+    "ctr_pct": 0.4,
+    "position": 22.6
+   },
+   {
+    "d": "2026-11-21",
+    "clicks": 0,
+    "impressions": 207,
+    "ctr_pct": 0.0,
+    "position": 28.8
+   },
+   {
+    "d": "2026-11-22",
+    "clicks": 2,
+    "impressions": 338,
+    "ctr_pct": 0.6,
+    "position": 22.2
+   },
+   {
+    "d": "2026-11-23",
+    "clicks": 2,
+    "impressions": 390,
+    "ctr_pct": 0.5,
+    "position": 19.7
+   },
+   {
+    "d": "2026-11-24",
+    "clicks": 4,
+    "impressions": 372,
+    "ctr_pct": 1.1,
+    "position": 19.7
+   },
+   {
+    "d": "2026-11-25",
+    "clicks": 6,
+    "impressions": 406,
+    "ctr_pct": 1.5,
+    "position": 19.6
+   },
+   {
+    "d": "2026-11-26",
+    "clicks": 5,
+    "impressions": 518,
+    "ctr_pct": 1.0,
+    "position": 29.4
+   },
+   {
+    "d": "2026-11-27",
+    "clicks": 1,
+    "impressions": 294,
+    "ctr_pct": 0.3,
+    "position": 27.3
+   },
+   {
+    "d": "2026-11-28",
+    "clicks": 0,
+    "impressions": 287,
+    "ctr_pct": 0.0,
+    "position": 27.7
+   },
+   {
+    "d": "2026-11-29",
+    "clicks": 2,
+    "impressions": 394,
+    "ctr_pct": 0.5,
+    "position": 22.5
+   },
+   {
+    "d": "2026-11-30",
+    "clicks": 4,
+    "impressions": 471,
+    "ctr_pct": 0.8,
+    "position": 19.2
+   },
+   {
+    "d": "2026-12-01",
+    "clicks": 4,
+    "impressions": 520,
+    "ctr_pct": 0.8,
+    "position": 19.3
+   },
+   {
+    "d": "2026-12-02",
+    "clicks": 7,
+    "impressions": 458,
+    "ctr_pct": 1.5,
+    "position": 22.1
+   },
+   {
+    "d": "2026-12-03",
+    "clicks": 7,
+    "impressions": 558,
+    "ctr_pct": 1.3,
+    "position": 25.3
+   },
+   {
+    "d": "2026-12-04",
+    "clicks": 4,
+    "impressions": 327,
+    "ctr_pct": 1.2,
+    "position": 23.9
+   },
+   {
+    "d": "2026-12-05",
+    "clicks": 1,
+    "impressions": 242,
+    "ctr_pct": 0.4,
+    "position": 28.1
+   },
+   {
+    "d": "2026-12-06",
+    "clicks": 5,
+    "impressions": 380,
+    "ctr_pct": 1.3,
+    "position": 23.2
+   },
+   {
+    "d": "2026-12-07",
+    "clicks": 5,
+    "impressions": 472,
+    "ctr_pct": 1.1,
+    "position": 17.4
+   },
+   {
+    "d": "2026-12-08",
+    "clicks": 6,
+    "impressions": 431,
+    "ctr_pct": 1.4,
+    "position": 17.8
+   },
+   {
+    "d": "2026-12-09",
+    "clicks": 7,
+    "impressions": 463,
+    "ctr_pct": 1.5,
+    "position": 16.3
+   },
+   {
+    "d": "2026-12-10",
+    "clicks": 3,
+    "impressions": 502,
+    "ctr_pct": 0.6,
+    "position": 25.7
+   },
+   {
+    "d": "2026-12-11",
+    "clicks": 5,
+    "impressions": 351,
+    "ctr_pct": 1.4,
+    "position": 20.7
+   },
+   {
+    "d": "2026-12-12",
+    "clicks": 2,
+    "impressions": 317,
+    "ctr_pct": 0.6,
+    "position": 23.0
+   },
+   {
+    "d": "2026-12-13",
+    "clicks": 1,
+    "impressions": 521,
+    "ctr_pct": 0.2,
+    "position": 24.2
+   },
+   {
+    "d": "2026-12-14",
+    "clicks": 5,
+    "impressions": 471,
+    "ctr_pct": 1.1,
+    "position": 17.6
+   }
+  ]
+ },
+ "gsc_rank_movement": null,
+ "ga4_28d": {
+  "sessions": 1129,
+  "engaged_sessions": 321,
+  "engagement_rate_pct": 28.43,
+  "key_events": 6,
+  "session_key_event_rate_pct": 0.44,
+  "users": 967,
+  "new_users": 947,
+  "returning_users": 60,
+  "avg_engagement_time": "0m 17s",
+  "events_per_session": 3.92,
+  "total_events": 4427,
+  "channel_breakdown": [
+   {
+    "name": "Direct",
+    "sessions": 655,
+    "engaged_sessions": 94,
+    "engagement_rate_pct": 14.35,
+    "key_events": 5
+   },
+   {
+    "name": "Paid Search",
+    "sessions": 173,
+    "engaged_sessions": 98,
+    "engagement_rate_pct": 56.65,
+    "key_events": 0
+   },
+   {
+    "name": "Organic Search",
+    "sessions": 169,
+    "engaged_sessions": 80,
+    "engagement_rate_pct": 47.34,
+    "key_events": 0
+   },
+   {
+    "name": "Referral",
+    "sessions": 57,
+    "engaged_sessions": 31,
+    "engagement_rate_pct": 54.39,
+    "key_events": 1
+   },
+   {
+    "name": "Display",
+    "sessions": 33,
+    "engaged_sessions": 9,
+    "engagement_rate_pct": 27.27,
+    "key_events": 0
+   },
+   {
+    "name": "Paid Video",
+    "sessions": 17,
+    "engaged_sessions": 6,
+    "engagement_rate_pct": 35.29,
+    "key_events": 0
+   },
+   {
+    "name": "Organic Social",
+    "sessions": 14,
+    "engaged_sessions": 1,
+    "engagement_rate_pct": 7.14,
+    "key_events": 0
+   },
+   {
+    "name": "Cross-network",
+    "sessions": 7,
+    "engaged_sessions": 1,
+    "engagement_rate_pct": 14.29,
+    "key_events": 0
+   },
+   {
+    "name": "AI Assistant",
+    "sessions": 2,
+    "engaged_sessions": 1,
+    "engagement_rate_pct": 50.0,
+    "key_events": 0
+   },
+   {
+    "name": "Unassigned",
+    "sessions": 1,
+    "engaged_sessions": 0,
+    "engagement_rate_pct": 0.0,
+    "key_events": 0
+   }
+  ],
+  "source_medium_top": [
+   {
+    "name": "(direct) / (none)",
+    "sessions": 655,
+    "engaged_sessions": 94,
+    "engagement_rate_pct": 14.35,
+    "key_events": null
+   },
+   {
+    "name": "google / cpc",
+    "sessions": 223,
+    "engaged_sessions": 113,
+    "engagement_rate_pct": 50.67,
+    "key_events": null
+   },
+   {
+    "name": "google / organic",
+    "sessions": 155,
+    "engaged_sessions": 71,
+    "engagement_rate_pct": 45.81,
+    "key_events": null
+   },
+   {
+    "name": "topcv.vn / referral",
+    "sessions": 38,
+    "engaged_sessions": 25,
+    "engagement_rate_pct": 65.79,
+    "key_events": null
+   },
+   {
+    "name": "bing / organic",
+    "sessions": 14,
+    "engaged_sessions": 9,
+    "engagement_rate_pct": 64.29,
+    "key_events": null
+   },
+   {
+    "name": "(data not available)",
+    "sessions": 7,
+    "engaged_sessions": 1,
+    "engagement_rate_pct": 14.29,
+    "key_events": null
+   },
+   {
+    "name": "linkedin / social",
+    "sessions": 5,
+    "engaged_sessions": 0,
+    "engagement_rate_pct": 0.0,
+    "key_events": null
+   },
+   {
+    "name": "l.facebook.com / referral",
+    "sessions": 4,
+    "engaged_sessions": 1,
+    "engagement_rate_pct": 25.0,
+    "key_events": null
+   },
+   {
+    "name": "facebook / social",
+    "sessions": 3,
+    "engaged_sessions": 0,
+    "engagement_rate_pct": 0.0,
+    "key_events": null
+   },
+   {
+    "name": "marketing-hub-tram-fdx.vercel.app / referral",
+    "sessions": 3,
+    "engaged_sessions": 1,
+    "engagement_rate_pct": 33.33,
+    "key_events": null
+   },
+   {
+    "name": "marketplace.zoom.us / referral",
+    "sessions": 3,
+    "engaged_sessions": 3,
+    "engagement_rate_pct": 100.0,
+    "key_events": 0
+   },
+   {
+    "name": "chatgpt.com / ai-assistant",
+    "sessions": 2,
+    "engaged_sessions": 1,
+    "engagement_rate_pct": 50.0,
+    "key_events": 0
+   }
+  ],
+  "ai_assistant_channel": {
+   "sessions": 2,
+   "share_of_sessions_pct": 0.18,
+   "engaged_sessions": 1,
+   "engagement_rate_pct": 50.0,
+   "avg_time": "46s",
+   "events_per_session": 2.5,
+   "key_events": 0,
+   "referrer": "chatgpt.com",
+   "sources": [
+    {
+     "name": "chatgpt.com / ai-assistant",
+     "sessions": 2,
+     "engaged_sessions": 1,
+     "engagement_rate_pct": 50.0,
+     "key_events": 0
+    }
+   ],
+   "note": "GA4 'AI Assistant' channel row: 2 sessions, all from chatgpt.com / ai-assistant."
+  },
+  "daily": []
+ },
+ "ahrefs": null,
+ "ai_visibility": null,
+ "technical_health": null,
+ "errors": [
+  {
+   "source": "ahrefs",
+   "msg": "Ahrefs Site Explorer says feeldx.com is not verified on the free plan; DR, referring domains, organic keywords not read"
+  },
+  {
+   "source": "gsc",
+   "msg": "Tracked-keyword movement not read today"
+  },
+  {
+   "source": "ga4",
+   "msg": "Daily session series not read today (28-day totals only); key events per source/medium read only for rows 11+ (rows 1-10 left null)"
+  }
+ ],
+ "previous": {
+  "date": "2026-12-13",
+  "gsc_28d": {
+   "clicks": 97,
+   "impressions": 10869,
+   "ctr_pct": 0.9,
+   "avg_position": 22.7,
+   "queries_with_impressions": 759,
+   "brand_clicks": 51
+  },
+  "gsc_date": "2026-12-13",
+  "ga4_28d": {
+   "sessions": 1068,
+   "engaged_sessions": 312,
+   "engagement_rate_pct": 29.21,
+   "key_events": 8,
+   "users": 930
+  }
+ },
+ "commentary": {
+  "vi": "GSC (17/11–14/12, property https://www.feeldx.com/): 98 click (13/12: 97), 11.140 hiển thị, CTR 0,9 %, vị trí TB 22,3; 775 truy vấn, 243 ở top 10, 45 ở top 3; 56/98 click từ tìm kiếm thương hiệu (feeldx, feeldx pty ltd, feel dx). GA4 (19/11–16/12): 1.129 session (13/12: 1.068), 967 người dùng, tỉ lệ tương tác 28,43 %, 6 sự kiện chính (13/12: 8), 2 session từ ChatGPT (chatgpt.com / ai-assistant). Ahrefs không đọc được: feeldx.com chưa xác minh trên gói Ahrefs miễn phí.",
+  "en": "GSC (17 Nov–14 Dec, property https://www.feeldx.com/): 98 clicks (13 Dec: 97), 11,140 impressions, 0.9% CTR, avg position 22.3; 775 queries, 243 in the top 10, 45 in the top 3; 56 of 98 clicks from brand searches (feeldx, feeldx pty ltd, feel dx). GA4 (19 Nov–16 Dec): 1,129 sessions (13 Dec: 1,068), 967 users, 28.43% engagement rate, 6 key events (13 Dec: 8), 2 sessions from ChatGPT (chatgpt.com / ai-assistant). Ahrefs could not be read: feeldx.com is not verified on the free Ahrefs plan.",
+  "by": "Claude (Chrome read)",
+  "verdict_vi": "Session tăng, có 2 session từ ChatGPT; Ahrefs vẫn thiếu",
+  "verdict_en": "Sessions up, 2 sessions from ChatGPT; Ahrefs still missing",
+  "rating": "ok",
+  "actions_vi": [
+   "Xác minh feeldx.com trong Ahrefs (Ahrefs Webmaster Tools) để đọc được DR, referring domains, organic keywords trên gói miễn phí.",
+   "/news/the-art-of-rendering-a-3d-model có 989 hiển thị nhưng chỉ 2 click (CTR 0,2 %): xem lại title/meta.",
+   "'gc21 contract' có 110 hiển thị ở vị trí 11,4 mà 0 click: đẩy trang GC21 lên trang 1 bằng internal link."
+  ],
+  "actions_en": [
+   "Verify feeldx.com in Ahrefs (Ahrefs Webmaster Tools) so DR, referring domains and organic keywords can be read on the free plan.",
+   "/news/the-art-of-rendering-a-3d-model has 989 impressions but 2 clicks (0.2% CTR): review its title and meta description.",
+   "'gc21 contract' has 110 impressions at position 11.4 and 0 clicks: add internal links to push the GC21 article onto page one."
+  ]
+ },
+ "notes": {
+  "vi": "GSC (17/11–14/12, property https://www.feeldx.com/): 98 click (13/12: 97), 11.140 hiển thị, CTR 0,9 %, vị trí TB 22,3; 775 truy vấn, 243 ở top 10, 45 ở top 3; 56/98 click từ tìm kiếm thương hiệu (feeldx, feeldx pty ltd, feel dx). GA4 (19/11–16/12): 1.129 session (13/12: 1.068), 967 người dùng, tỉ lệ tương tác 28,43 %, 6 sự kiện chính (13/12: 8), 2 session từ ChatGPT (chatgpt.com / ai-assistant). Ahrefs không đọc được: feeldx.com chưa xác minh trên gói Ahrefs miễn phí.",
+  "en": "GSC (17 Nov–14 Dec, property https://www.feeldx.com/): 98 clicks (13 Dec: 97), 11,140 impressions, 0.9% CTR, avg position 22.3; 775 queries, 243 in the top 10, 45 in the top 3; 56 of 98 clicks from brand searches (feeldx, feeldx pty ltd, feel dx). GA4 (19 Nov–16 Dec): 1,129 sessions (13 Dec: 1,068), 967 users, 28.43% engagement rate, 6 key events (13 Dec: 8), 2 sessions from ChatGPT (chatgpt.com / ai-assistant). Ahrefs could not be read: feeldx.com is not verified on the free Ahrefs plan."
+ },
+ "commentary_input": null
+}
