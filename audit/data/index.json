@@ -148,7 +148,14 @@
    "report": "archive/2026-12-07.html",
    "label_vi": "Giảm 1 điểm vì máy chủ chậm hơn",
    "label_en": "Down 1 point on slower server response"
+  },
+  {
+   "date": "2027-01-01",
+   "data": "data/2027-01-01.json",
+   "report": "archive/2027-01-01.html",
+   "label_vi": "Health 85 · 170 trang · TTFB TB 501 ms",
+   "label_en": "Health 85 · 170 pages · mean TTFB 501 ms"
   }
  ],
- "latest": "2026-12-07"
+ "latest": "2027-01-01"
 }

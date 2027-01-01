@@ -175,7 +175,14 @@
    "report": "archive/2026-12-17.html",
    "label_vi": "GSC 98 click, 11.140 hiển thị · GA4 1.129 session · 2 session ChatGPT · Ahrefs không đọc được",
    "label_en": "GSC 98 clicks, 11,140 impressions · GA4 1,129 sessions · 2 ChatGPT sessions · Ahrefs not readable"
+  },
+  {
+   "date": "2027-01-01",
+   "data": "data/2027-01-01.json",
+   "report": "archive/2027-01-01.html",
+   "label_vi": "GSC 84 click, 9,822 hiển thị · GA4 1550 session",
+   "label_en": "GSC 84 clicks, 9,822 impressions · GA4 1550 sessions"
   }
  ],
- "latest": "2026-12-17"
+ "latest": "2027-01-01"
 }
