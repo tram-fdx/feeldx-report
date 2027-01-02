@@ -182,7 +182,14 @@
    "report": "archive/2027-01-01.html",
    "label_vi": "GSC 84 click, 9,822 hiển thị · GA4 1550 session",
    "label_en": "GSC 84 clicks, 9,822 impressions · GA4 1550 sessions"
+  },
+  {
+   "date": "2027-01-02",
+   "data": "data/2027-01-02.json",
+   "report": "archive/2027-01-02.html",
+   "label_vi": "GSC 77 click, 9,431 hiển thị · GA4 1549 session",
+   "label_en": "GSC 77 clicks, 9,431 impressions · GA4 1549 sessions"
   }
  ],
- "latest": "2027-01-01"
+ "latest": "2027-01-02"
 }
